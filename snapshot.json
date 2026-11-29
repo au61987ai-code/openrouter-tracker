@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026/11/29 17:59:59",
-  "timestamp": 1795975199034,
+  "savedAt": "2026/11/29 23:44:33",
+  "timestamp": 1795995873717,
   "models": {
     "inclusionai/lingsante-3.1-air-vl": {
       "id": "inclusionai/lingsante-3.1-air-vl",
@@ -1994,8 +1994,8 @@
       "id": "~z-ai/glm-latest",
       "name": "Z.ai: GLM Latest",
       "created": 1787151053,
-      "prompt_price": 6.99e-8,
-      "completion_price": 0.0000014,
+      "prompt_price": 6.98e-8,
+      "completion_price": 0.00000132,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "This model always redirects to the latest GLM model from Z.ai.",
@@ -2176,14 +2176,14 @@
       "id": "nvidia/nemotron-3.5-lightning",
       "name": "NVIDIA: Nemotron 3.5 Lightning",
       "created": 1786452751,
-      "prompt_price": 5e-8,
+      "prompt_price": 7e-8,
       "completion_price": 2e-7,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
       "last_updated": 1790165464834,
       "last_updated_str": "2026/9/23 20:11:04",
-      "last_change_reason": "價格調降 📉",
+      "last_change_reason": "價格調漲 📈",
       "first_seen": 1790165464834
     },
     "nvidia/nemotron-3.5-lightning:free": {
@@ -2288,14 +2288,14 @@
       "id": "~deepseek/deepseek-v4-flash-latest",
       "name": "DeepSeek: DeepSeek V4 Flash Latest",
       "created": 1785606009,
-      "prompt_price": 4.532e-8,
-      "completion_price": 1.3596e-7,
+      "prompt_price": 4.56e-8,
+      "completion_price": 2.7e-7,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "This model always redirects to the latest model in the DeepSeek V4 Flash family.",
       "last_updated": 1790165464834,
       "last_updated_str": "2026/9/23 20:11:04",
-      "last_change_reason": "價格調降 📉",
+      "last_change_reason": "價格調漲 📈",
       "first_seen": 1790165464834
     },
     "deepseek/deepseek-v4-flash-0731": {
@@ -3842,14 +3842,14 @@
       "id": "qwen/qwen3.5-9b",
       "name": "Qwen: Qwen3.5-9B",
       "created": 1773152396,
-      "prompt_price": 8.5e-8,
-      "completion_price": 1.25e-7,
+      "prompt_price": 8.2e-8,
+      "completion_price": 1.21e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "last_updated": 1790165464834,
       "last_updated_str": "2026/9/23 20:11:04",
-      "last_change_reason": "價格調漲 📈",
+      "last_change_reason": "價格調降 📉",
       "first_seen": 1790165464834
     },
     "openai/gpt-5.4-pro": {
