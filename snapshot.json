@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026/11/29 01:27:43",
-  "timestamp": 1795915663554,
+  "savedAt": "2026/11/29 09:00:19",
+  "timestamp": 1795942819272,
   "models": {
     "inclusionai/lingsante-3.1-air-vl": {
       "id": "inclusionai/lingsante-3.1-air-vl",
@@ -3842,14 +3842,14 @@
       "id": "qwen/qwen3.5-9b",
       "name": "Qwen: Qwen3.5-9B",
       "created": 1773152396,
-      "prompt_price": 8.5e-8,
-      "completion_price": 1.25e-7,
+      "prompt_price": 8.1e-8,
+      "completion_price": 1.2e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "last_updated": 1790165464834,
       "last_updated_str": "2026/9/23 20:11:04",
-      "last_change_reason": "價格調漲 📈",
+      "last_change_reason": "價格調降 📉",
       "first_seen": 1790165464834
     },
     "openai/gpt-5.4-pro": {
@@ -5363,20 +5363,6 @@
       "last_updated_str": "2026/9/23 20:11:04",
       "last_change_reason": "價格調漲 📈",
       "first_seen": 1790165464834
-    },
-    "moonshotai/kimi-k2": {
-      "id": "moonshotai/kimi-k2",
-      "name": "MoonshotAI: Kimi K2 0711",
-      "created": 1752263252,
-      "prompt_price": 5.7e-7,
-      "completion_price": 0.0000023,
-      "context_length": 131072,
-      "modalities": "text->text",
-      "description": "Kimi K2 Instruct is a large-scale Mixture-of-Experts (MoE) language model developed by Moonshot AI, featuring 1 trillion total parameters with 32 billion active per forward pass. It is optimized for...",
-      "last_updated": 1795725408015,
-      "last_updated_str": "2026/11/26 20:36:48",
-      "last_change_reason": "新模型上架",
-      "first_seen": 1795725408015
     },
     "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
       "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
