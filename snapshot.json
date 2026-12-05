@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026/12/5 03:41:49",
-  "timestamp": 1796442109160,
+  "savedAt": "2026/12/5 12:43:32",
+  "timestamp": 1796474612877,
   "models": {
     "stealth/tinsel-alpha": {
       "id": "stealth/tinsel-alpha",
@@ -3492,8 +3492,8 @@
       "id": "qwen/qwen3.6-35b-a3b",
       "name": "Qwen: Qwen3.6 35B A3B",
       "created": 1777260255,
-      "prompt_price": 1.11e-7,
-      "completion_price": 8.35e-7,
+      "prompt_price": 1.09e-7,
+      "completion_price": 8.15e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
@@ -3576,14 +3576,14 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "created": 1777000679,
-      "prompt_price": 5.139e-7,
-      "completion_price": 0.0000015639,
+      "prompt_price": 2.7054e-7,
+      "completion_price": 0.0000015638,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "last_updated": 1790165464834,
       "last_updated_str": "2026/9/23 20:11:04",
-      "last_change_reason": "價格調漲 📈",
+      "last_change_reason": "價格調降 📉",
       "first_seen": 1790165464834
     },
     "deepseek/deepseek-v4-flash": {
@@ -3982,14 +3982,14 @@
       "id": "qwen/qwen3.5-9b",
       "name": "Qwen: Qwen3.5-9B",
       "created": 1773152396,
-      "prompt_price": 7.9e-8,
-      "completion_price": 1.16e-7,
+      "prompt_price": 8.5e-8,
+      "completion_price": 1.25e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "last_updated": 1790165464834,
       "last_updated_str": "2026/9/23 20:11:04",
-      "last_change_reason": "價格調降 📉",
+      "last_change_reason": "價格調漲 📈",
       "first_seen": 1790165464834
     },
     "openai/gpt-5.4-pro": {
