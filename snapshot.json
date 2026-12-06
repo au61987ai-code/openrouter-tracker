@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026/12/6 02:01:27",
-  "timestamp": 1796522487993,
+  "savedAt": "2026/12/6 10:37:32",
+  "timestamp": 1796553452993,
   "models": {
     "stealth/tinsel-alpha": {
       "id": "stealth/tinsel-alpha",
@@ -3492,14 +3492,14 @@
       "id": "qwen/qwen3.6-35b-a3b",
       "name": "Qwen: Qwen3.6 35B A3B",
       "created": 1777260255,
-      "prompt_price": 1.16e-7,
-      "completion_price": 8.67e-7,
+      "prompt_price": 1.13e-7,
+      "completion_price": 8.5e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "last_updated": 1790165464834,
       "last_updated_str": "2026/9/23 20:11:04",
-      "last_change_reason": "價格調漲 📈",
+      "last_change_reason": "價格調降 📉",
       "first_seen": 1790165464834
     },
     "qwen/qwen3.6-27b": {
@@ -4696,14 +4696,14 @@
       "id": "deepseek/deepseek-v3.2",
       "name": "DeepSeek: DeepSeek V3.2",
       "created": 1764594642,
-      "prompt_price": 2.59e-7,
-      "completion_price": 8e-7,
+      "prompt_price": 2.8e-7,
+      "completion_price": 4.2e-7,
       "context_length": 163840,
       "modalities": "text->text",
       "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
       "last_updated": 1790165464834,
       "last_updated_str": "2026/9/23 20:11:04",
-      "last_change_reason": "價格調漲 📈",
+      "last_change_reason": "價格調降 📉",
       "first_seen": 1790165464834
     },
     "anthropic/claude-opus-4.5": {
