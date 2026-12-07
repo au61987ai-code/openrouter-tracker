@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026/12/7 24:47:27",
-  "timestamp": 1796604447150,
+  "savedAt": "2026/12/7 09:08:02",
+  "timestamp": 1796634482822,
   "models": {
     "stealth/tinsel-alpha": {
       "id": "stealth/tinsel-alpha",
@@ -244,14 +244,14 @@
       "id": "xiaomi/mimo-v2.6-flash-mopd",
       "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
       "created": 1795456634,
-      "prompt_price": 2.5e-7,
-      "completion_price": 5e-7,
+      "prompt_price": 5e-7,
+      "completion_price": 0.000001,
       "context_length": 1048576,
       "modalities": "text+image+audio+video->text",
       "description": "MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and native multimodal input. It adds a multi-teacher...",
       "last_updated": 1795568965040,
       "last_updated_str": "2026/11/25 01:09:25",
-      "last_change_reason": "價格調降 📉",
+      "last_change_reason": "價格調漲 📈",
       "first_seen": 1795568965040
     },
     "thinkingmachines/inkling-2-mini": {
@@ -492,19 +492,19 @@
       "last_change_reason": "新模型上架",
       "first_seen": 1794522703903
     },
-    "baidu/ernie-5.5-flash-preview:free": {
-      "id": "baidu/ernie-5.5-flash-preview:free",
-      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+    "baidu/ernie-5.5-flash-preview": {
+      "id": "baidu/ernie-5.5-flash-preview",
+      "name": "Baidu: ERNIE-5.5-Flash-Preview",
       "created": 1794333533,
-      "prompt_price": 0,
-      "completion_price": 0,
+      "prompt_price": 2.8e-7,
+      "completion_price": 0.00000113,
       "context_length": 1024000,
       "modalities": "text->text",
       "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
-      "last_updated": 1794395718547,
-      "last_updated_str": "2026/11/11 11:15:18",
+      "last_updated": 1796634482822,
+      "last_updated_str": "2026/12/7 09:08:02",
       "last_change_reason": "新模型上架",
-      "first_seen": 1794395718547
+      "first_seen": 1796634482822
     },
     "baidu/ernie-light-dt-1.0-intl": {
       "id": "baidu/ernie-light-dt-1.0-intl",
@@ -902,14 +902,14 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "created": 1792379569,
-      "prompt_price": 7.5e-8,
-      "completion_price": 3e-7,
+      "prompt_price": 1.5e-7,
+      "completion_price": 6e-7,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "last_updated": 1792689747898,
       "last_updated_str": "2026/10/22 17:22:27",
-      "last_change_reason": "價格調降 📉",
+      "last_change_reason": "價格調漲 📈",
       "first_seen": 1792689747898
     },
     "deepseek/deepseek-v4.1-flash-1017": {
@@ -3492,8 +3492,8 @@
       "id": "qwen/qwen3.6-35b-a3b",
       "name": "Qwen: Qwen3.6 35B A3B",
       "created": 1777260255,
-      "prompt_price": 1.17e-7,
-      "completion_price": 8.75e-7,
+      "prompt_price": 1.2e-7,
+      "completion_price": 9e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
@@ -3688,14 +3688,14 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "created": 1775227989,
-      "prompt_price": 6.75e-8,
-      "completion_price": 2.25e-7,
+      "prompt_price": 9e-8,
+      "completion_price": 3e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "last_updated": 1790165464834,
       "last_updated_str": "2026/9/23 20:11:04",
-      "last_change_reason": "價格調降 📉",
+      "last_change_reason": "價格調漲 📈",
       "first_seen": 1790165464834
     },
     "google/gemma-4-26b-a4b-it:free": {
@@ -3982,14 +3982,14 @@
       "id": "qwen/qwen3.5-9b",
       "name": "Qwen: Qwen3.5-9B",
       "created": 1773152396,
-      "prompt_price": 8.3e-8,
-      "completion_price": 1.22e-7,
+      "prompt_price": 8.5e-8,
+      "completion_price": 1.25e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "last_updated": 1790165464834,
       "last_updated_str": "2026/9/23 20:11:04",
-      "last_change_reason": "價格調降 📉",
+      "last_change_reason": "價格調漲 📈",
       "first_seen": 1790165464834
     },
     "openai/gpt-5.4-pro": {
