@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026/12/20 18:57:35",
-  "timestamp": 1797793055451,
+  "savedAt": "2026/12/20 22:03:20",
+  "timestamp": 1797804200447,
   "models": {
     "prime-intellect/intellect-4": {
       "id": "prime-intellect/intellect-4",
@@ -189,13 +189,13 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "created": 1797250980,
       "prompt_price": 4.5e-8,
-      "completion_price": 2e-7,
+      "completion_price": 1.09e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "last_updated": 1797349731796,
       "last_updated_str": "2026/12/15 15:48:51",
-      "last_change_reason": "價格調漲 📈",
+      "last_change_reason": "價格調降 📉",
       "first_seen": 1797349731796
     },
     "deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -3828,14 +3828,14 @@
       "id": "qwen/qwen3.6-35b-a3b",
       "name": "Qwen: Qwen3.6 35B A3B",
       "created": 1777260255,
-      "prompt_price": 1.2e-7,
-      "completion_price": 9e-7,
+      "prompt_price": 1.11e-7,
+      "completion_price": 8.35e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "last_updated": 1790165464834,
       "last_updated_str": "2026/9/23 20:11:04",
-      "last_change_reason": "價格調漲 📈",
+      "last_change_reason": "價格調降 📉",
       "first_seen": 1790165464834
     },
     "qwen/qwen3.6-27b": {
