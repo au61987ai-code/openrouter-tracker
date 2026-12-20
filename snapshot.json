@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026/12/20 14:55:40",
-  "timestamp": 1797778540960,
+  "savedAt": "2026/12/20 18:57:35",
+  "timestamp": 1797793055451,
   "models": {
     "prime-intellect/intellect-4": {
       "id": "prime-intellect/intellect-4",
@@ -188,14 +188,14 @@
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "created": 1797250980,
-      "prompt_price": 5e-8,
-      "completion_price": 1.5e-7,
+      "prompt_price": 4.5e-8,
+      "completion_price": 2e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "last_updated": 1797349731796,
       "last_updated_str": "2026/12/15 15:48:51",
-      "last_change_reason": "價格調降 📉",
+      "last_change_reason": "價格調漲 📈",
       "first_seen": 1797349731796
     },
     "deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -1210,14 +1210,14 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "created": 1792379569,
-      "prompt_price": 1.5e-7,
-      "completion_price": 6e-7,
+      "prompt_price": 7.5e-8,
+      "completion_price": 3e-7,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "last_updated": 1792689747898,
       "last_updated_str": "2026/10/22 17:22:27",
-      "last_change_reason": "價格調漲 📈",
+      "last_change_reason": "價格調降 📉",
       "first_seen": 1792689747898
     },
     "deepseek/deepseek-v4.1-flash-1017": {
@@ -6012,14 +6012,14 @@
       "id": "google/gemma-3-4b-it",
       "name": "Google: Gemma 3 4B",
       "created": 1741905510,
-      "prompt_price": 5e-8,
-      "completion_price": 1e-7,
+      "prompt_price": 4e-8,
+      "completion_price": 5e-8,
       "context_length": 131072,
       "modalities": "text+image->text",
       "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
       "last_updated": 1790165464834,
       "last_updated_str": "2026/9/23 20:11:04",
-      "last_change_reason": "價格調漲 📈",
+      "last_change_reason": "價格調降 📉",
       "first_seen": 1790165464834
     },
     "google/gemma-3-12b-it": {
