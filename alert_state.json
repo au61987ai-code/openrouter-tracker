@@ -1,0 +1,14 @@
+{
+  "expiry_alerted": {},
+  "last_run_at": null,
+  "price_state": {},
+  "regime_stopped": {},
+  "stealth_entries": [
+    {"slug": "stealth/tinsel-alpha", "name": "Tinsel Alpha"},
+    {"slug": "stealth/crouton-alpha", "name": "Crouton Alpha"},
+    {"slug": "stealth/space-bunny-alpha", "name": "Space Bunny Alpha"},
+    {"slug": "stealth/union-alpha", "name": "Union Alpha"},
+    {"slug": "stealth/ox-alpha", "name": "Ox Alpha"}
+  ],
+  "version": 1
+}
