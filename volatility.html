@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenRouter 價格波動分析</title>
+<style>
+  :root{
+    --bg:#0b1220; --panel:#111a2e; --panel2:#16223c; --line:#243355;
+    --text:#e6edf7; --muted:#93a4c3; --accent:#4da3ff; --green:#2ecc71;
+    --red:#ff6b6b; --amber:#ffb84d; --chip:#1b2a47;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;}
+  header{padding:20px 16px 8px;max-width:1200px;margin:0 auto}
+  h1{font-size:22px;margin:0 0 6px}
+  .sub{color:var(--muted);font-size:13px;line-height:1.6}
+  main{max-width:1200px;margin:0 auto;padding:12px 16px 40px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:14px 0}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+  .card .k{color:var(--muted);font-size:12px}
+  .card .v{font-size:26px;font-weight:700;margin-top:4px}
+  .card .d{color:var(--muted);font-size:12px;margin-top:4px;line-height:1.5}
+  section{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+    padding:16px;margin:14px 0}
+  h2{font-size:16px;margin:0 0 10px}
+  .note{color:var(--muted);font-size:12.5px;line-height:1.7}
+  .controls{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+  .controls input,.controls select{background:var(--panel2);color:var(--text);
+    border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:14px}
+  .controls input{flex:1 1 200px}
+  .tablewrap{overflow-x:auto}
+  table{border-collapse:collapse;width:100%;min-width:900px;font-size:13px}
+  th,td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+  th{color:var(--muted);font-weight:600;cursor:pointer;user-select:none}
+  th:hover{color:var(--text)}
+  td:first-child,th:first-child{text-align:left}
+  tbody tr.model{cursor:pointer}
+  tbody tr.model:hover{background:var(--panel2)}
+  .mid{color:var(--muted);font-size:11px;display:block}
+  .chip{display:inline-block;background:var(--chip);border:1px solid var(--line);
+    border-radius:999px;padding:1px 8px;font-size:11.5px}
+  .low{color:var(--green);font-weight:700}
+  .high{color:var(--red);font-weight:700}
+  .midstate{color:var(--amber)}
+  .up{color:var(--red)} .down{color:var(--green)}
+  .detail td{background:var(--panel2);text-align:left;white-space:normal}
+  .detail ul{margin:8px 0;padding-left:18px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  .err{background:#3a1620;border:1px solid #7a2b3d;border-radius:12px;padding:16px;line-height:1.7}
+  code{background:var(--chip);padding:1px 6px;border-radius:6px;font-size:12px}
+  .hourchart{display:flex;align-items:flex-end;gap:3px;height:150px;margin-top:10px}
+  .hourbar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+  .hourbar .bar{width:100%;background:var(--accent);border-radius:3px 3px 0 0;min-height:2px}
+  .hourbar.night .bar{background:var(--green)}
+  .hourbar .hl{font-size:10px;color:var(--muted);margin-top:4px}
+  .legend{font-size:12px;color:var(--muted);margin-top:8px}
+  .freshness{margin-top:10px;padding:10px 12px;border:1px solid var(--line);
+    border-radius:10px;background:var(--panel);font-size:13px;line-height:1.6}
+  .freshness.stale{border-color:var(--amber);background:#3a2a16;color:#ffd9a0}
+  .freshness .warn{color:var(--amber);font-weight:700}
+  .routing-tier{margin-top:20px}
+  .routing-tier h3{font-size:15px;margin:0 0 4px}
+  .routing-tier h4{font-size:13px;margin:14px 0 6px}
+  .routing-tier h4.free-label{color:var(--green)}
+  .routing-tier h4.paid-label{color:var(--amber)}
+  table.routing-table{min-width:760px}
+  .routing-table td.modelcell{text-align:left;word-break:break-all;white-space:normal}
+  .routing-table td.quality,.routing-table th.quality{
+    text-align:left;white-space:normal;min-width:180px;line-height:1.5}
+  .routing-empty{color:var(--muted);font-size:12.5px;padding:6px 0}
+  @media (max-width:640px){h1{font-size:19px}.card .v{font-size:22px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>OpenRouter 價格波動分析</h1>
+  <div class="sub" id="subtitle">載入 change_history.json 與 snapshot.json 中…</div>
+  <div class="freshness" id="freshness" hidden></div>
+</header>
+<main>
+  <div id="error"></div>
+  <div class="cards" id="cards"></div>
+
+  <section id="routingSection">
+    <h2>性價比路由表</h2>
+    <div class="note">依任務分級列出推薦模型，免費與付費分開呈現，避免 fallback 誤用付費模型。價格單位為美元／每百萬 tokens。資料來源為同目錄的 <code>routing.json</code>（<code>?data=github</code> 預覽模式時同樣改讀 GitHub raw）。</div>
+    <div id="routingContent"><div class="note">載入 routing.json 中…</div></div>
+  </section>
+
+  <section id="hourSection" hidden>
+    <h2>日夜規律：各小時降價占比（台灣時間）</h2>
+    <div class="note">長條高度＝該小時偵測到的價格事件中，降價（PRICE_DROP）所占比例。綠色為台灣時間 00–07 時。時間為 tracker 偵測時間，非價格實際切換時間。</div>
+    <div class="hourchart" id="hourChart"></div>
+    <div class="legend" id="hourLegend"></div>
+  </section>
+
+  <section id="tableSection" hidden>
+    <h2>常波動模型排行榜</h2>
+    <div class="controls">
+      <input id="search" type="search" placeholder="搜尋模型名稱或 ID…">
+      <select id="catFilter">
+        <option value="">全部分類</option>
+        <option value="兩態切換型">兩態切換型</option>
+        <option value="多價位競價型">多價位競價型</option>
+        <option value="別名型">別名型</option>
+        <option value="其他">其他</option>
+      </select>
+      <select id="stateFilter">
+        <option value="">全部狀態</option>
+        <option value="低價">目前低價</option>
+        <option value="中間">目前中間</option>
+        <option value="高價">目前高價</option>
+      </select>
+    </div>
+    <div class="note" id="tableNote"></div>
+    <div class="tablewrap"><table id="rankTable">
+      <thead><tr id="headRow"></tr></thead>
+      <tbody id="tbody"></tbody>
+    </table></div>
+    <div class="note">點模型列可展開近 30 天輸入價走勢與最近 10 筆價格事件。價格單位為美元／每百萬 tokens（輸入價）。</div>
+  </section>
+
+  <section>
+    <h2>方法與限制</h2>
+    <div class="note">
+      <p><b>資料來源</b>：同目錄的 <code>change_history.json</code>、<code>snapshot.json</code> 與 <code>routing.json</code>；本機預覽可加 <code>?data=github</code> 改讀 GitHub raw 檔案。頁首新鮮度以 <code>snapshot.json</code> 的 <code>timestamp</code>／<code>savedAt</code> 為準，超過 6 小時顯示過期警告；<code>routing.json</code> 載入失敗只影響路由表區塊，不影響波動分析。</p>
+      <p><b>近 14 天中位輸入價</b>：以資料中最後一筆事件時間為基準，取近 14 天輸入價（prompt_price）事件的 newVal 序列，再加上 snapshot 現價，計算中位數。這是「事件點」中位數，不是時間加權中位數；事件密集的時段權重較高。</p>
+      <p><b>目前狀態</b>：現價（snapshot）落在近 14 天輸入價區間（min–max，含現價）的位置；≤25% 為低價、≥75% 為高價、其餘為中間。近 14 天無事件時改用全期區間，並在展開明細中註明。</p>
+      <p><b>夜間低價機率</b>：該模型「降至低位」的降價事件（輸入價降價且 newVal ≤ 全期輸入價中位數）中，在台灣時間 00–07 時被偵測到的比例。無此類事件時顯示 —。</p>
+      <p><b>反轉率</b>：同一模型、同一欄位（輸入／輸出）相鄰價格事件方向相反的比例。反轉率高代表價格來回跳動，而非單向趨勢。</p>
+      <p><b>分類</b>：ID 以 <code>~</code> 開頭為「別名型」（底層模型可能切換，長期比較需謹慎）；輸入價 distinct 價位 ≤3 且反轉率 ≥80% 且事件 ≥6 筆為「兩態切換型」；distinct 價位 ≥8 為「多價位競價型」；其餘為「其他」。</p>
+      <p><b>限制</b>：事件時間是 tracker 偵測時間，不是價格實際切換時間；GitHub Actions 排程可能延遲數小時，短暫的低價可能被漏掉。目錄價格的跳動多半反映供應端點進出或折扣狀態，不等於模型官方定價改變。價格接近零時百分比會失真（例如 +9,900%），請看絕對金額。本頁只看輸入／輸出 token 價，不含快取、圖片、每請求等其他計價欄位。</p>
+    </div>
+  </section>
+</main>
+
+<script>
+// === CORE START ===
+// 純計算函式：瀏覽器與 node 共用（node 測試時抽取此區段）。
+function parseMoney(s){
+  if(typeof s === 'number') return s;
+  if(!s) return null;
+  var v = parseFloat(String(s).replace(/[$,]/g,''));
+  return isNaN(v) ? null : v;
+}
+function taipeiHour(ts){ return new Date(ts + 8*3600*1000).getUTCHours(); }
+function median(arr){
+  if(!arr.length) return null;
+  var a = arr.slice().sort(function(x,y){return x-y;});
+  var m = Math.floor(a.length/2);
+  return a.length % 2 ? a[m] : (a[m-1]+a[m])/2;
+}
+function reversalRate(events){
+  // events: 同一模型價格事件（已依時間排序）；分欄位計算方向反轉比例
+  var flips = 0, transitions = 0, lastDir = {};
+  events.forEach(function(e){
+    var dir = e.changeType === 'PRICE_HIKE' ? 1 : -1;
+    if(lastDir[e.field] !== undefined){
+      transitions++;
+      if(lastDir[e.field] !== dir) flips++;
+    }
+    lastDir[e.field] = dir;
+  });
+  return transitions ? flips/transitions : 0;
+}
+function classifyModel(id, distinctLevels, revRate, eventCount){
+  if(id && id.charAt(0) === '~') return '別名型';
+  if(distinctLevels <= 3 && revRate >= 0.8 && eventCount >= 6) return '兩態切換型';
+  if(distinctLevels >= 8) return '多價位競價型';
+  return '其他';
+}
+function priceState(current, lo, hi){
+  if(current == null || lo == null || hi == null) return '未知';
+  if(hi - lo <= 1e-9) return '中間';
+  var pos = (current - lo) / (hi - lo);
+  if(pos <= 0.25) return '低價';
+  if(pos >= 0.75) return '高價';
+  return '中間';
+}
+function nightLowProbability(promptEvents, promptMedian){
+  // 降至低位事件：輸入價降價且 newVal <= 全期輸入價中位數
+  var lowDrops = promptEvents.filter(function(e){
+    return e.changeType === 'PRICE_DROP' && parseMoney(e.newVal) != null &&
+      promptMedian != null && parseMoney(e.newVal) <= promptMedian;
+  });
+  if(!lowDrops.length) return null;
+  var night = lowDrops.filter(function(e){
+    var h = taipeiHour(e.timestamp); return h >= 0 && h < 8;
+  }).length;
+  return night / lowDrops.length;
+}
+function analyze(history, snapshot){
+  var price = (history || []).filter(function(e){
+    return e.changeType === 'PRICE_HIKE' || e.changeType === 'PRICE_DROP';
+  }).slice().sort(function(a,b){return a.timestamp - b.timestamp;});
+  var refTs = price.length ? price[price.length-1].timestamp : Date.now();
+  var snapModels = (snapshot && snapshot.models) || {};
+  var byModel = {};
+  price.forEach(function(e){
+    if(!byModel[e.modelId]) byModel[e.modelId] = [];
+    byModel[e.modelId].push(e);
+  });
+  var models = Object.keys(byModel).map(function(id){
+    var es = byModel[id];
+    var promptEs = es.filter(function(e){return e.field === 'prompt_price';});
+    var levels = {};
+    var allPromptVals = [];
+    promptEs.forEach(function(e){
+      [parseMoney(e.oldVal), parseMoney(e.newVal)].forEach(function(v){
+        if(v != null){ levels[v.toFixed(6)] = true; allPromptVals.push(v); }
+      });
+    });
+    var distinct = Object.keys(levels).length;
+    var rev = reversalRate(es);
+    var snap = snapModels[id];
+    var current = snap && typeof snap.prompt_price === 'number'
+      ? Math.round(snap.prompt_price * 1e12) / 1e6 : null;
+    var cutoff14 = refTs - 14*86400*1000;
+    var recentVals = promptEs.filter(function(e){return e.timestamp >= cutoff14;})
+      .map(function(e){return parseMoney(e.newVal);})
+      .filter(function(v){return v != null;});
+    var recentFallback = false;
+    if(!recentVals.length && allPromptVals.length){
+      recentVals = promptEs.map(function(e){return parseMoney(e.newVal);})
+        .filter(function(v){return v != null;});
+      recentFallback = true;
+    }
+    var medianVals = recentVals.slice();
+    if(current != null) medianVals.push(current);
+    var rangeVals = medianVals.length ? medianVals : allPromptVals;
+    var lo = rangeVals.length ? Math.min.apply(null, rangeVals) : null;
+    var hi = rangeVals.length ? Math.max.apply(null, rangeVals) : null;
+    var promptMedianAll = median(promptEs.map(function(e){return parseMoney(e.newVal);})
+      .filter(function(v){return v != null;}));
+    return {
+      id: id,
+      name: (snap && snap.name) || es[es.length-1].modelName || id,
+      events: es.length,
+      hikes: es.filter(function(e){return e.changeType==='PRICE_HIKE';}).length,
+      drops: es.filter(function(e){return e.changeType==='PRICE_DROP';}).length,
+      reversalRate: rev,
+      distinctLevels: distinct,
+      median14: median(medianVals),
+      rangeMin: allPromptVals.length ? Math.min.apply(null, allPromptVals) : null,
+      rangeMax: allPromptVals.length ? Math.max.apply(null, allPromptVals) : null,
+      current: current,
+      state: priceState(current, lo, hi),
+      recentFallback: recentFallback,
+      nightLowProb: nightLowProbability(promptEs, promptMedianAll),
+      category: classifyModel(id, distinct, rev, es.length),
+      lastChange: es[es.length-1].timestamp,
+      promptEvents: promptEs,
+      allEvents: es
+    };
+  }).sort(function(a,b){return b.events - a.events;});
+  var top10 = models.slice(0,10).reduce(function(s,m){return s+m.events;},0);
+  function dropShare(h0,h1){
+    var es = price.filter(function(e){
+      var h = taipeiHour(e.timestamp); return h >= h0 && h < h1; });
+    if(!es.length) return null;
+    return es.filter(function(e){return e.changeType==='PRICE_DROP';}).length / es.length;
+  }
+  var hours = [];
+  for(var h=0; h<24; h++){
+    var hes = price.filter(function(e){return taipeiHour(e.timestamp) === h;});
+    hours.push({hour:h, total:hes.length,
+      dropShare: hes.length
+        ? hes.filter(function(e){return e.changeType==='PRICE_DROP';}).length/hes.length
+        : null});
+  }
+  return {
+    refTs: refTs,
+    totalPriceEvents: price.length,
+    modelCount: models.length,
+    top10Share: price.length ? top10/price.length : 0,
+    nightDropShare: dropShare(0,8),
+    morningDropShare: dropShare(8,16),
+    lowStateCount: models.filter(function(m){return m.state==='低價';}).length,
+    hours: hours,
+    models: models
+  };
+}
+if(typeof module !== 'undefined' && module.exports){
+  module.exports = {parseMoney:parseMoney, taipeiHour:taipeiHour, median:median,
+    reversalRate:reversalRate, classifyModel:classifyModel, priceState:priceState,
+    nightLowProbability:nightLowProbability, analyze:analyze};
+}
+// === CORE END ===
+</script>
+
+<script>
+(function(){
+  var params = new URLSearchParams(location.search);
+  var base = params.get('data') === 'github'
+    ? 'https://raw.githubusercontent.com/au61987ai-code/openrouter-tracker/main/'
+    : './';
+  var state = {result:null, sortKey:'events', sortDir:-1, expanded:{}};
+
+  function fmtMoney(v){
+    if(v == null) return '—';
+    if(v === 0) return '$0';
+    return '$' + (v < 0.01 ? v.toFixed(4) : v < 1 ? v.toFixed(3) : v.toFixed(2));
+  }
+  function fmtPct(v){ return v == null ? '—' : Math.round(v*100) + '%'; }
+  function fmtTime(ts){
+    var d = new Date(ts + 8*3600*1000);
+    function p(n){return (n<10?'0':'')+n;}
+    return d.getUTCFullYear() + '-' + p(d.getUTCMonth()+1) + '-' + p(d.getUTCDate()) +
+      ' ' + p(d.getUTCHours()) + ':' + p(d.getUTCMinutes());
+  }
+  function esc(s){
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  function parseTimestamp(v){
+    if(v == null || v === '') return null;
+    if(typeof v === 'number'){
+      if(!isFinite(v) || v <= 0) return null;
+      return v < 1e12 ? v * 1000 : v; // 秒 -> 毫秒
+    }
+    var s = String(v).trim();
+    if(/^\d+(\.\d+)?$/.test(s)){
+      var n = parseFloat(s);
+      return n < 1e12 ? n * 1000 : n;
+    }
+    var t = Date.parse(s);
+    return isNaN(t) ? null : t;
+  }
+
+  function renderFreshness(snapshot){
+    var el = document.getElementById('freshness');
+    var raw = snapshot ? (snapshot.timestamp != null ? snapshot.timestamp : snapshot.savedAt) : null;
+    var ts = parseTimestamp(raw);
+    el.hidden = false;
+    if(ts == null){
+      el.className = 'freshness stale';
+      el.innerHTML = '<span class="warn">⚠ 無法確認資料新鮮度</span>：' +
+        'snapshot.json 缺少可解析的 timestamp／savedAt，價格與路由建議可能不是最新狀態。';
+      return;
+    }
+    var ageHours = (Date.now() - ts) / 3600000;
+    var ageText = ageHours < 0
+      ? '時間在未來（時鐘或資料時間異常）'
+      : '距今 ' + ageHours.toFixed(1) + ' 小時';
+    if(ageHours > 6){
+      el.className = 'freshness stale';
+      el.innerHTML = '<span class="warn">⚠ 資料已過期（超過 6 小時）</span>：' +
+        '最後更新 ' + fmtTime(ts) + '（Asia/Taipei），' + ageText +
+        '。排程可能延遲或失敗，價格與路由建議可能不是最新狀態。';
+    } else {
+      el.className = 'freshness';
+      el.innerHTML = '資料最後更新：' + fmtTime(ts) + '（Asia/Taipei），' + ageText +
+        '（6 小時內）。';
+    }
+  }
+
+  var ROUTING_TIERS = [
+    ['classification_summary', '分類／摘要'],
+    ['chat', '對話'],
+    ['coding', '程式'],
+    ['long_agent', '長程 Agent'],
+    ['decision_scoring', '決策評分']
+  ];
+
+  function pick(obj, keys){
+    if(!obj || typeof obj !== 'object') return null;
+    for(var i=0;i<keys.length;i++){
+      if(obj[keys[i]] != null && obj[keys[i]] !== '') return obj[keys[i]];
+    }
+    return null;
+  }
+  function asArray(v){
+    if(v == null) return [];
+    return Array.isArray(v) ? v : [v];
+  }
+  function routingPrice(entry, perMillionKeys, genericKeys){
+    var v = parseMoney(pick(entry, perMillionKeys));
+    if(v != null) return v;
+    v = parseMoney(pick(entry, genericKeys));
+    if(v == null) return null;
+    // 通用欄位若是每 token 價（極小值），換算為每百萬；每百萬價不會低到此量級
+    if(v > 0 && v < 0.001) return v * 1e6;
+    return v;
+  }
+  function routingModelId(entry){
+    return pick(entry, ['model_id','modelId','id','model','slug','name']);
+  }
+  function routingIsFree(entry){
+    var flag = pick(entry, ['is_free','isFree','free']);
+    if(typeof flag === 'boolean') return flag;
+    var id = routingModelId(entry);
+    if(id && /:free$/.test(String(id))) return true;
+    var inp = routingPrice(entry,
+      ['input_price_per_million','prompt_price_per_million','input_per_million','prompt_per_million','inputPricePerMillion','promptPricePerMillion'],
+      ['input_price','prompt_price','inputPrice','promptPrice']);
+    var out = routingPrice(entry,
+      ['output_price_per_million','completion_price_per_million','output_per_million','completion_per_million','outputPricePerMillion','completionPricePerMillion'],
+      ['output_price','completion_price','outputPrice','completionPrice']);
+    return inp === 0 && out === 0;
+  }
+  function splitTier(tier){
+    var free = [], paid = [];
+    if(!tier) return {free:free, paid:paid};
+    if(Array.isArray(tier)){
+      tier.forEach(function(e){ (routingIsFree(e) ? free : paid).push(e); });
+      return {free:free, paid:paid};
+    }
+    free = asArray(pick(tier, ['free','free_models','freeModels']));
+    paid = asArray(pick(tier, ['paid','paid_models','paidModels']));
+    if(!free.length && !paid.length){
+      var list = pick(tier, ['models','recommendations','items','entries']);
+      if(list != null){
+        asArray(list).forEach(function(e){ (routingIsFree(e) ? free : paid).push(e); });
+      } else if(routingModelId(tier)){
+        (routingIsFree(tier) ? free : paid).push(tier);
+      }
+    }
+    return {free:free, paid:paid};
+  }
+  function getTierData(routing, key){
+    if(!routing || typeof routing !== 'object') return null;
+    var roots = [routing.tiers, routing.tasks, routing.routes,
+      routing.routing, routing.recommendations, routing];
+    for(var i=0;i<roots.length;i++){
+      var root = roots[i];
+      if(!root || typeof root !== 'object') continue;
+      if(Array.isArray(root)){
+        for(var j=0;j<root.length;j++){
+          var item = root[j];
+          if(item && (item.tier === key || item.task === key ||
+              item.task_type === key || item.id === key || item.key === key)){
+            return item;
+          }
+        }
+      } else if(root[key] != null){
+        return root[key];
+      }
+    }
+    return null;
+  }
+  function fmtContext(v){
+    if(v == null) return '—';
+    var n = typeof v === 'number' ? v : parseFloat(String(v).replace(/[,]/g,''));
+    if(isNaN(n)) return esc(v);
+    if(n >= 1e6) return (Math.round(n/1e5)/10) + 'M';
+    if(n >= 1000) return Math.round(n/1000) + 'k';
+    return String(n);
+  }
+  function fmtTools(entry){
+    var v = pick(entry, ['tools','supports_tools','supportsTools','tool_calling','toolCalling','tools_supported']);
+    if(typeof v === 'boolean') return v ? '✓' : '—';
+    if(Array.isArray(v)){
+      return v.some(function(x){ return /tool|function/i.test(String(x)); }) ? '✓' : '—';
+    }
+    if(v != null) return esc(v);
+    var params = pick(entry, ['supported_parameters','supportedParameters','capabilities']);
+    if(Array.isArray(params)){
+      return params.some(function(x){ return /tool|function/i.test(String(x)); }) ? '✓' : '—';
+    }
+    return '—';
+  }
+  function fmtPriceState(entry){
+    var v = pick(entry, ['price_state','priceState','state','status']);
+    if(v == null) return '—';
+    var map = {low:'低價', high:'高價', mid:'中間', medium:'中間',
+      normal:'中間', free:'免費', '低價':'低價', '高價':'高價', '中間':'中間'};
+    var label = map[String(v).toLowerCase()] || map[String(v)] || String(v);
+    var cls = label === '低價' ? 'low' : label === '高價' ? 'high' : 'midstate';
+    return '<span class="' + cls + '">' + esc(label) + '</span>';
+  }
+  function routingTable(entries){
+    if(!entries.length) return '<div class="routing-empty">暫無推薦。</div>';
+    var rows = entries.map(function(e){
+      var inp = routingPrice(e,
+        ['input_price_per_million','prompt_price_per_million','input_per_million','prompt_per_million','inputPricePerMillion','promptPricePerMillion','input_usd_per_million'],
+        ['input_price','prompt_price','inputPrice','promptPrice']);
+      var out = routingPrice(e,
+        ['output_price_per_million','completion_price_per_million','output_per_million','completion_per_million','outputPricePerMillion','completionPricePerMillion','output_usd_per_million'],
+        ['output_price','completion_price','outputPrice','completionPrice']);
+      var ctx = pick(e, ['context','context_length','contextLength','context_window','max_context']);
+      var quality = pick(e, ['quality_note','qualityNote','quality','note','notes','rationale']);
+      return '<tr><td class="modelcell">' + esc(routingModelId(e) || '—') + '</td>' +
+        '<td>' + fmtMoney(inp) + '</td><td>' + fmtMoney(out) + '</td>' +
+        '<td>' + fmtContext(ctx) + '</td><td>' + fmtTools(e) + '</td>' +
+        '<td>' + fmtPriceState(e) + '</td>' +
+        '<td class="quality">' + esc(quality == null ? '—' : quality) + '</td></tr>';
+    }).join('');
+    return '<div class="tablewrap"><table class="routing-table"><thead><tr>' +
+      '<th>模型</th><th>輸入價／百萬</th><th>輸出價／百萬</th><th>Context</th>' +
+      '<th>Tools</th><th>價格狀態</th><th class="quality">品質備註</th>' +
+      '</tr></thead><tbody>' + rows + '</tbody></table></div>';
+  }
+  function renderRouting(routing){
+    var metaTs = parseTimestamp(routing && pick(routing,
+      ['generated_at','generatedAt','timestamp','savedAt','updated_at','updatedAt']));
+    var html = metaTs != null
+      ? '<div class="note">路由表產生時間：' + fmtTime(metaTs) + '（Asia/Taipei）。</div>' : '';
+    ROUTING_TIERS.forEach(function(t){
+      var split = splitTier(getTierData(routing, t[0]));
+      html += '<div class="routing-tier"><h3>' + esc(t[1]) +
+        ' <span class="chip">' + esc(t[0]) + '</span></h3>' +
+        '<h4 class="free-label">免費</h4>' + routingTable(split.free) +
+        '<h4 class="paid-label">付費</h4>' + routingTable(split.paid) + '</div>';
+    });
+    document.getElementById('routingContent').innerHTML = html;
+  }
+  function loadRouting(){
+    fetch(base + 'routing.json').then(function(r){
+      if(!r.ok) throw new Error('routing.json HTTP ' + r.status);
+      return r.json();
+    }).then(renderRouting).catch(function(err){
+      document.getElementById('routingContent').innerHTML =
+        '<div class="note">⚠ 性價比路由表載入失敗（<code>routing.json</code> 尚未產生或讀取失敗），' +
+        '不影響下方波動分析。' +
+        '<span class="note">錯誤訊息：' + esc(err && err.message ? err.message : err) + '</span></div>';
+    });
+  }
+
+  function renderCards(r){
+    var cards = [
+      ['價格事件總數', r.totalPriceEvents.toLocaleString(), '漲價＋降價事件'],
+      ['波動模型數', r.modelCount.toLocaleString(), '至少出現一次價格事件'],
+      ['前 10 名集中度', fmtPct(r.top10Share), '前 10 個模型占全部價格事件'],
+      ['夜間降價占比', fmtPct(r.nightDropShare),
+        '台灣時間 00–07 偵測事件中降價比例；上午 08–15 為 ' + fmtPct(r.morningDropShare)],
+      ['目前低價模型', r.lowStateCount.toLocaleString(),
+        '現價位於近 14 天區間下四分位']
+    ];
+    document.getElementById('cards').innerHTML = cards.map(function(c){
+      return '<div class="card"><div class="k">' + c[0] + '</div>' +
+        '<div class="v">' + c[1] + '</div><div class="d">' + c[2] + '</div></div>';
+    }).join('');
+  }
+
+  function renderHours(r){
+    document.getElementById('hourSection').hidden = false;
+    document.getElementById('hourChart').innerHTML = r.hours.map(function(h){
+      var pct = h.dropShare == null ? 0 : Math.round(h.dropShare*100);
+      return '<div class="hourbar' + (h.hour < 8 ? ' night' : '') + '" title="' +
+        h.hour + ' 時：降價占比 ' + pct + '%（' + h.total + ' 筆）">' +
+        '<div class="bar" style="height:' + Math.max(2,pct) + '%"></div>' +
+        '<div class="hl">' + h.hour + '</div></div>';
+    }).join('');
+    document.getElementById('hourLegend').textContent =
+      '夜間（00–07）降價占比 ' + fmtPct(r.nightDropShare) +
+      '，上午（08–15）' + fmtPct(r.morningDropShare) +
+      '。低價多在夜間出現、上午回漲，是目前最穩定的規律。';
+  }
+
+  var COLUMNS = [
+    ['name','模型'],['category','分類'],['events','事件'],['hikes','漲'],
+    ['drops','跌'],['reversalRate','反轉率'],['distinctLevels','價位數'],
+    ['current','現價'],['median14','近14天中位'],['range','全期區間'],
+    ['state','狀態'],['nightLowProb','夜間低價機率'],['lastChange','最後變動']
+  ];
+
+  function sparkline(m, refTs){
+    var cutoff = refTs - 30*86400*1000;
+    var pts = m.promptEvents.filter(function(e){return e.timestamp >= cutoff;})
+      .map(function(e){return {t:e.timestamp, v:parseMoney(e.newVal)};})
+      .filter(function(p){return p.v != null;});
+    if(m.current != null) pts.push({t:refTs, v:m.current});
+    if(pts.length < 2) return '<div class="note">近 30 天輸入價事件不足，無法繪圖。</div>';
+    var W=640,H=140,PAD=8;
+    var t0=pts[0].t, t1=pts[pts.length-1].t;
+    var vals=pts.map(function(p){return p.v;});
+    var lo=Math.min.apply(null,vals), hi=Math.max.apply(null,vals);
+    if(hi<=lo){hi=lo+1;}
+    function x(t){return PAD + (t1>t0 ? (t-t0)/(t1-t0) : 0) * (W-2*PAD);}
+    function y(v){return H-PAD - (v-lo)/(hi-lo) * (H-2*PAD);}
+    var d='M'+x(pts[0].t).toFixed(1)+' '+y(pts[0].v).toFixed(1);
+    for(var i=1;i<pts.length;i++){
+      d+=' H'+x(pts[i].t).toFixed(1)+' V'+y(pts[i].v).toFixed(1);
+    }
+    return '<svg viewBox="0 0 '+W+' '+H+'" width="100%" height="140" role="img" ' +
+      'aria-label="近30天輸入價走勢">' +
+      '<path d="'+d+'" fill="none" stroke="#4da3ff" stroke-width="2"/></svg>' +
+      '<div class="note">近 30 天輸入價區間 ' + fmtMoney(lo) + ' – ' + fmtMoney(hi) +
+      '（階梯圖，事件點連接；水平段不代表價格全程不變，只是期間未偵測到變動）</div>';
+  }
+
+  function detailHtml(m, refTs){
+    var recent = m.allEvents.slice(-10).reverse().map(function(e){
+      var cls = e.changeType==='PRICE_HIKE' ? 'up' : 'down';
+      var arrow = e.changeType==='PRICE_HIKE' ? '▲ 漲' : '▼ 跌';
+      return '<li>' + fmtTime(e.timestamp) + '（台灣） ' +
+        (e.field==='prompt_price' ? '輸入價' : '輸出價') + ' ' +
+        esc(e.oldVal) + ' → ' + esc(e.newVal) +
+        ' <span class="'+cls+'">' + arrow + ' ' + esc(e.percentStr||'') + '</span></li>';
+    }).join('');
+    return sparkline(m, refTs) +
+      (m.recentFallback ? '<div class="note">近 14 天無輸入價事件，中位數與狀態改用全期資料近似。</div>' : '') +
+      '<ul>' + recent + '</ul>';
+  }
+
+  function currentRows(){
+    var q = document.getElementById('search').value.trim().toLowerCase();
+    var cat = document.getElementById('catFilter').value;
+    var st = document.getElementById('stateFilter').value;
+    var rows = state.result.models.filter(function(m){
+      if(q && (m.name+' '+m.id).toLowerCase().indexOf(q) < 0) return false;
+      if(cat && m.category !== cat) return false;
+      if(st && m.state !== st) return false;
+      return true;
+    });
+    var key = state.sortKey, dir = state.sortDir;
+    rows.sort(function(a,b){
+      var va = key==='range' ? (a.rangeMax-a.rangeMin) : a[key];
+      var vb = key==='range' ? (b.rangeMax-b.rangeMin) : b[key];
+      if(va == null && vb == null) return 0;
+      if(va == null) return 1;
+      if(vb == null) return -1;
+      if(typeof va === 'string') return dir * va.localeCompare(vb);
+      return dir * (va - vb);
+    });
+    return rows;
+  }
+
+  function renderTable(){
+    var r = state.result;
+    document.getElementById('tableSection').hidden = false;
+    document.getElementById('headRow').innerHTML = COLUMNS.map(function(c){
+      var arrow = state.sortKey===c[0] ? (state.sortDir<0 ? ' ▼' : ' ▲') : '';
+      return '<th data-key="'+c[0]+'">' + c[1] + arrow + '</th>';
+    }).join('');
+    Array.prototype.forEach.call(document.querySelectorAll('#headRow th'), function(th){
+      th.addEventListener('click', function(){
+        var k = th.getAttribute('data-key');
+        if(state.sortKey === k) state.sortDir *= -1;
+        else { state.sortKey = k; state.sortDir = (k==='name'||k==='category') ? 1 : -1; }
+        renderTable();
+      });
+    });
+    var rows = currentRows();
+    document.getElementById('tableNote').textContent =
+      '符合條件 ' + rows.length + ' 個模型，顯示前 ' + Math.min(50, rows.length) + ' 名。點欄位標題排序。';
+    var html = '';
+    rows.slice(0,50).forEach(function(m){
+      var stateCls = m.state==='低價' ? 'low' : m.state==='高價' ? 'high' : 'midstate';
+      html += '<tr class="model" data-id="'+esc(m.id)+'">' +
+        '<td>' + esc(m.name) + '<span class="mid">' + esc(m.id) + '</span></td>' +
+        '<td><span class="chip">' + esc(m.category) + '</span></td>' +
+        '<td>' + m.events + '</td><td class="up">' + m.hikes + '</td>' +
+        '<td class="down">' + m.drops + '</td>' +
+        '<td>' + fmtPct(m.reversalRate) + '</td>' +
+        '<td>' + m.distinctLevels + '</td>' +
+        '<td>' + fmtMoney(m.current) + '</td>' +
+        '<td>' + fmtMoney(m.median14) + '</td>' +
+        '<td>' + fmtMoney(m.rangeMin) + ' – ' + fmtMoney(m.rangeMax) + '</td>' +
+        '<td class="'+stateCls+'">' + m.state + '</td>' +
+        '<td>' + fmtPct(m.nightLowProb) + '</td>' +
+        '<td>' + fmtTime(m.lastChange) + '</td></tr>';
+      if(state.expanded[m.id]){
+        html += '<tr class="detail"><td colspan="' + COLUMNS.length + '">' +
+          detailHtml(m, r.refTs) + '</td></tr>';
+      }
+    });
+    document.getElementById('tbody').innerHTML =
+      html || '<tr><td colspan="' + COLUMNS.length + '">沒有符合條件的模型。</td></tr>';
+    Array.prototype.forEach.call(document.querySelectorAll('tr.model'), function(tr){
+      tr.addEventListener('click', function(){
+        var id = tr.getAttribute('data-id');
+        state.expanded[id] = !state.expanded[id];
+        renderTable();
+      });
+    });
+  }
+
+  function showError(err){
+    document.getElementById('subtitle').textContent = '資料載入失敗';
+    document.getElementById('error').innerHTML =
+      '<div class="err"><b>無法載入價格資料。</b><br>' +
+      '本頁預設讀取同目錄的 <code>change_history.json</code> 與 <code>snapshot.json</code>。' +
+      '若你是直接開啟本機檔案（file://），瀏覽器會擋下讀取，請改用 ' +
+      '<code>volatility.html?data=github</code> 從 GitHub raw 讀取，' +
+      '或把本檔放進 repo 根目錄後用 GitHub Pages 開啟。<br>' +
+      '<span class="note">錯誤訊息：' + esc(err && err.message ? err.message : err) + '</span></div>';
+  }
+
+  ['search','catFilter','stateFilter'].forEach(function(id){
+    document.getElementById(id).addEventListener('input', function(){
+      if(state.result) renderTable();
+    });
+  });
+
+  loadRouting();
+
+  var snapshotPromise = fetch(base + 'snapshot.json').then(function(r){
+    if(!r.ok) throw new Error('snapshot.json HTTP ' + r.status);
+    return r.json();
+  });
+  snapshotPromise.then(renderFreshness).catch(function(){
+    renderFreshness(null);
+  });
+
+  Promise.all([
+    fetch(base + 'change_history.json').then(function(r){
+      if(!r.ok) throw new Error('change_history.json HTTP ' + r.status);
+      return r.json();
+    }),
+    snapshotPromise
+  ]).then(function(data){
+    var r = analyze(data[0], data[1]);
+    state.result = r;
+    document.getElementById('subtitle').textContent =
+      '資料截至 ' + fmtTime(r.refTs) + '（台灣時間，最後一筆價格事件）・' +
+      '價格單位：美元／每百萬 tokens';
+    renderCards(r);
+    renderHours(r);
+    renderTable();
+  }).catch(showError);
+})();
+</script>
+</body>
+</html>
