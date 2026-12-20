@@ -1,0 +1,27 @@
+{
+  "models": {
+    "langchain/raven-1:free": {
+      "data_policy": "ZDR（供應商文件宣稱，呼叫前再確認）",
+      "free_until": "2027-01-01T00:00:00Z",
+      "tags": [
+        "limited-free",
+        "beta",
+        "decision"
+      ],
+      "watchlist": true
+    },
+    "prime-intellect/intellect-4:free": {
+      "data_policy": "traces 用於訓練後續版本",
+      "free_until": null,
+      "tags": [
+        "limited-free",
+        "data-exchange"
+      ],
+      "watchlist": true
+    }
+  },
+  "watchlist": [
+    "langchain/raven-1:free",
+    "prime-intellect/intellect-4:free"
+  ]
+}
