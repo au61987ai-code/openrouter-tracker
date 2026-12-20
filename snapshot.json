@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026/12/20 02:32:15",
-  "timestamp": 1797733935459,
+  "savedAt": "2026/12/20 08:48:07",
+  "timestamp": 1797756487488,
   "models": {
     "prime-intellect/intellect-4": {
       "id": "prime-intellect/intellect-4",
@@ -4472,14 +4472,14 @@
       "id": "qwen/qwen3.5-35b-a3b",
       "name": "Qwen: Qwen3.5-35B-A3B",
       "created": 1772053822,
-      "prompt_price": 1.5e-7,
-      "completion_price": 0.000001,
+      "prompt_price": 6.5e-8,
+      "completion_price": 7.5e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model, achieving higher inference efficiency. Its overall...",
       "last_updated": 1790165464834,
       "last_updated_str": "2026/9/23 20:11:04",
-      "last_change_reason": "價格調漲 📈",
+      "last_change_reason": "價格調降 📉",
       "first_seen": 1790165464834
     },
     "qwen/qwen3.5-27b": {

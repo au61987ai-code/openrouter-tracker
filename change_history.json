@@ -1,5 +1,35 @@
 [
   {
+    "id": "evt_1797756487488_z6o4y4",
+    "timestamp": 1797756487488,
+    "timeStr": "2026/12/20 08:48:07",
+    "modelId": "qwen/qwen3.5-35b-a3b",
+    "modelName": "Qwen: Qwen3.5-35B-A3B",
+    "provider": "qwen",
+    "changeType": "PRICE_DROP",
+    "field": "prompt_price",
+    "fieldName": "輸入價格 (Prompt)",
+    "oldVal": "$0.1500",
+    "newVal": "$0.0650",
+    "diffStr": "$-0.0850",
+    "percentStr": "-56.7%"
+  },
+  {
+    "id": "evt_1797756487488_ilzv17",
+    "timestamp": 1797756487488,
+    "timeStr": "2026/12/20 08:48:07",
+    "modelId": "qwen/qwen3.5-35b-a3b",
+    "modelName": "Qwen: Qwen3.5-35B-A3B",
+    "provider": "qwen",
+    "changeType": "PRICE_DROP",
+    "field": "completion_price",
+    "fieldName": "輸出價格 (Completion)",
+    "oldVal": "$1.0000",
+    "newVal": "$0.7500",
+    "diffStr": "$-0.2500",
+    "percentStr": "-25.0%"
+  },
+  {
     "id": "evt_1797733935459_9ixr29",
     "timestamp": 1797733935459,
     "timeStr": "2026/12/20 02:32:15",
