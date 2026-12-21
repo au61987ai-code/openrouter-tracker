@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026-12-21T01:23:06.523Z",
-  "timestamp": 1797816186523,
+  "savedAt": "2026-12-21T07:26:43.271Z",
+  "timestamp": 1797838003271,
   "models": {
     "prime-intellect/intellect-4": {
       "id": "prime-intellect/intellect-4",
@@ -742,12 +742,12 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "created": 1797250980,
       "prompt_price": 4.5e-8,
-      "completion_price": 1.64e-7,
+      "completion_price": 1.91e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "last_updated": 1797816186523,
-      "last_updated_str": "2026-12-21 09:23:06 (Asia/Taipei)",
+      "last_updated": 1797838003271,
+      "last_updated_str": "2026-12-21 15:26:43 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797349731796,
       "expiration_date": null,
@@ -782,7 +782,7 @@
       ],
       "pricing": {
         "prompt": "0.000000045",
-        "completion": "0.000000164",
+        "completion": "0.000000191",
         "input_cache_read": "0.000000002"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -1876,8 +1876,8 @@
       },
       "canonical_slug": "~moonshotai/kimi-pro-latest",
       "top_provider": {
-        "context_length": 770000,
-        "max_completion_tokens": 693000,
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "tags": [
@@ -3621,6 +3621,55 @@
       "is_free": false,
       "provider": "thinkingmachines"
     },
+    "thinkingmachines/inkling-2-small:tee": {
+      "id": "thinkingmachines/inkling-2-small:tee",
+      "name": "Thinking Machines: Inkling 2 Small (TEE)",
+      "created": 1794261847,
+      "prompt_price": 3e-7,
+      "completion_price": 0.000001,
+      "context_length": 524288,
+      "modalities": "text+image->text",
+      "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second...",
+      "last_updated": 1797838003271,
+      "last_updated_str": "2026-12-21 15:26:43 (Asia/Taipei)",
+      "last_change_reason": "new_model",
+      "first_seen": 1797838003271,
+      "expiration_date": null,
+      "description_hash": "5bb8d22da6a72bd065ae176af1b593468e5f1c8005fc7b8bcd00c2c269b524fe",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "top_logprobs"
+      ],
+      "pricing": {
+        "prompt": "0.0000003",
+        "completion": "0.000001",
+        "input_cache_read": "0.00000003"
+      },
+      "canonical_slug": "thinkingmachines/inkling-2-small-20261107",
+      "top_provider": {
+        "context_length": 524288,
+        "max_completion_tokens": 471859,
+        "is_moderated": false
+      },
+      "tags": [],
+      "is_free": false,
+      "provider": "thinkingmachines"
+    },
     "anthropic/claude-fable-5.2": {
       "id": "anthropic/claude-fable-5.2",
       "name": "Anthropic: Claude Fable 5.2",
@@ -4854,8 +4903,8 @@
       },
       "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
       "top_provider": {
-        "context_length": 770000,
-        "max_completion_tokens": 693000,
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "tags": [],
@@ -10545,14 +10594,14 @@
       "id": "qwen/qwen3.8-27b:tee",
       "name": "Qwen: Qwen3.8 27B (TEE)",
       "created": 1786722910,
-      "prompt_price": 7.5e-8,
-      "completion_price": 0.00000156,
+      "prompt_price": 4e-8,
+      "completion_price": 0.00000125,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
-      "last_updated": 1796762306255,
-      "last_updated_str": "2026-12-09 04:38:26 (Asia/Taipei)",
-      "last_change_reason": "價格調漲 📈",
+      "last_updated": 1797838003271,
+      "last_updated_str": "2026-12-21 15:26:43 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1796762306255,
       "expiration_date": null,
       "description_hash": "c6ab259fb7ac1f27bb33acf8bafd14ba4da620a94cead5f765c27bb31a26f34d",
@@ -10586,15 +10635,15 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.00000156",
-        "input_cache_read": "0.0000000204"
+        "prompt": "0.00000004",
+        "completion": "0.00000125",
+        "input_cache_read": "0.00000001632"
       },
       "canonical_slug": "qwen/qwen3.8-27b-20260814",
       "top_provider": {
         "context_length": 262144,
         "max_completion_tokens": 65536,
-        "is_moderated": false
+        "is_moderated": true
       },
       "tags": [],
       "is_free": false,
@@ -15879,13 +15928,13 @@
       "id": "qwen/qwen3.6-35b-a3b",
       "name": "Qwen: Qwen3.6 35B A3B",
       "created": 1777260255,
-      "prompt_price": 1.17e-7,
-      "completion_price": 8.78e-7,
+      "prompt_price": 1.2e-7,
+      "completion_price": 9e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
-      "last_updated": 1797816186523,
-      "last_updated_str": "2026-12-21 09:23:06 (Asia/Taipei)",
+      "last_updated": 1797838003271,
+      "last_updated_str": "2026-12-21 15:26:43 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -15921,9 +15970,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000117",
-        "completion": "0.000000878",
-        "input_cache_read": "0.000000105"
+        "prompt": "0.00000012",
+        "completion": "0.0000009",
+        "input_cache_read": "0.000000108"
       },
       "canonical_slug": "qwen/qwen3.6-35b-a3b-20260415",
       "top_provider": {
@@ -16292,14 +16341,14 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "created": 1777000679,
-      "prompt_price": 8.81228e-7,
+      "prompt_price": 8.88188e-7,
       "completion_price": 0.0000015082,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "價格調降 📉",
+      "last_updated": 1797838003271,
+      "last_updated_str": "2026-12-21 15:26:43 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
       "description_hash": "ecd2f68981b9a1a2189301ffe97c994cb7d583089a9ee1cf62169b438dda7dc5",
@@ -16334,7 +16383,7 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000881228",
+        "prompt": "0.000000888188",
         "completion": "0.0000015082",
         "input_cache_read": "0.0000002"
       },
@@ -16800,14 +16849,14 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "created": 1775227989,
-      "prompt_price": 5.625e-8,
-      "completion_price": 1.6875e-7,
+      "prompt_price": 7.5e-8,
+      "completion_price": 2.25e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "價格調漲 📈",
+      "last_updated": 1797838003271,
+      "last_updated_str": "2026-12-21 15:26:43 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
       "description_hash": "73e8a7d06fc6deec64ecfd1f295d43bde596b9895afe1ddf01e97e49f8091dc3",
@@ -16843,9 +16892,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000005625",
-        "completion": "0.00000016875",
-        "input_cache_read": "0.000000028125"
+        "prompt": "0.000000075",
+        "completion": "0.000000225",
+        "input_cache_read": "0.0000000375"
       },
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
       "top_provider": {
