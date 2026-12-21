@@ -330,7 +330,14 @@ function normalizeModel(model, prev, now, registry) {
   const modalities =
     modalityStringOf(model) ||
     `${inputModalities.join('+') || 'text'}->${outputModalities.join('+') || 'text'}`;
-  const expirationDate = model.expiration_date != null ? model.expiration_date : null;
+  const registryInfo =
+    registryEntry(registry, id) || registryEntry(registry, id.replace(/:(free|batch)$/, ''));
+  const expirationDate =
+    model.expiration_date != null
+      ? model.expiration_date
+      : registryInfo && registryInfo.free_until
+        ? registryInfo.free_until
+        : null;
   const canonicalSlug =
     model.canonical_slug || id.replace(/^~/, '').replace(/:(free|batch)$/, '');
   const contextLength = num(model.context_length, null);
