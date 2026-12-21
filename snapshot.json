@@ -1,7 +1,224 @@
 {
-  "savedAt": "2026-12-21T17:00:07.654Z",
-  "timestamp": 1797872407654,
+  "savedAt": "2026-12-21T23:27:54.068Z",
+  "timestamp": 1797895674068,
   "models": {
+    "openai/gpt-6.2-cyber": {
+      "id": "openai/gpt-6.2-cyber",
+      "name": "OpenAI: GPT-6.2 Cyber",
+      "created": 1797888342,
+      "prompt_price": 0.00004,
+      "completion_price": 0.0002,
+      "context_length": 1050000,
+      "modalities": "text->text",
+      "description": "GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research. It can help maintainers review code, write patches, and verify that fixes address reported vulnerabilities. Access is limited...",
+      "last_updated": 1797895674068,
+      "last_updated_str": "2026-12-22 07:27:54 (Asia/Taipei)",
+      "last_change_reason": "new_model",
+      "first_seen": 1797895674068,
+      "expiration_date": null,
+      "description_hash": "c05ad2fc9b084205d3d05850e17ce098c9178b2b6a18cb268b1572f8b466070f",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "response_format",
+        "seed",
+        "structured_outputs"
+      ],
+      "pricing": {
+        "prompt": "0.00004",
+        "completion": "0.0002",
+        "input_cache_read": "0.000002",
+        "input_cache_write": "0.00005",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.00008",
+            "completion": "0.0003",
+            "input_cache_read": "0.000004",
+            "input_cache_write": "0.0001"
+          }
+        ]
+      },
+      "canonical_slug": "openai/gpt-6.2-cyber-20261221",
+      "top_provider": {
+        "context_length": 1050000,
+        "max_completion_tokens": 128000,
+        "is_moderated": true
+      },
+      "tags": [],
+      "is_free": false,
+      "provider": "openai"
+    },
+    "anthropic/claude-opus-5.6": {
+      "id": "anthropic/claude-opus-5.6",
+      "name": "Anthropic: Claude Opus 5.6",
+      "created": 1797877359,
+      "prompt_price": 0.000004,
+      "completion_price": 0.00002,
+      "context_length": 1000000,
+      "modalities": "text+image+file->text",
+      "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a large jump in coding,...",
+      "last_updated": 1797895674068,
+      "last_updated_str": "2026-12-22 07:27:54 (Asia/Taipei)",
+      "last_change_reason": "new_model",
+      "first_seen": 1797895674068,
+      "expiration_date": null,
+      "description_hash": "73208a952201abd7f0540b3319f3948ab6dd069dd78dfa593585170fe7cec8b1",
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "include_reasoning",
+        "max_completion_tokens",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "stop",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ],
+      "pricing": {
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "web_search": "0.01",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000005",
+        "input_cache_write_1h": "0.000008"
+      },
+      "canonical_slug": "anthropic/claude-opus-5.6-20261221",
+      "top_provider": {
+        "context_length": 1000000,
+        "max_completion_tokens": 128000,
+        "is_moderated": true
+      },
+      "tags": [],
+      "is_free": false,
+      "provider": "anthropic"
+    },
+    "anthropic/claude-sonnet-5.6": {
+      "id": "anthropic/claude-sonnet-5.6",
+      "name": "Anthropic: Claude Sonnet 5.6",
+      "created": 1797877358,
+      "prompt_price": 0.000002,
+      "completion_price": 0.00001,
+      "context_length": 1000000,
+      "modalities": "text+image+file->text",
+      "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropic reports it is more intelligent...",
+      "last_updated": 1797895674068,
+      "last_updated_str": "2026-12-22 07:27:54 (Asia/Taipei)",
+      "last_change_reason": "new_model",
+      "first_seen": 1797895674068,
+      "expiration_date": null,
+      "description_hash": "08c0987dfd940ba8ea1176ac663bc862eaf314a01441b0be17c9da34a247a78f",
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "include_reasoning",
+        "max_completion_tokens",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "stop",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ],
+      "pricing": {
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "web_search": "0.01",
+        "input_cache_read": "0.0000001",
+        "input_cache_write": "0.0000025",
+        "input_cache_write_1h": "0.000004"
+      },
+      "canonical_slug": "anthropic/claude-sonnet-5.6-20261221",
+      "top_provider": {
+        "context_length": 1000000,
+        "max_completion_tokens": 128000,
+        "is_moderated": true
+      },
+      "tags": [],
+      "is_free": false,
+      "provider": "anthropic"
+    },
+    "subquadratic/subq-savant-1.5": {
+      "id": "subquadratic/subq-savant-1.5",
+      "name": "Subquadratic: SubQ Savant 1.5",
+      "created": 1797869677,
+      "prompt_price": 5e-8,
+      "completion_price": 2.5e-7,
+      "context_length": 4194304,
+      "modalities": "text+image+file->text",
+      "description": "SubQ Savant 1.5 is a long-context reasoning model from Subquadratic. It can trace dependencies across a codebase, answer questions about large document collections, and call tools over multiple steps to...",
+      "last_updated": 1797895674068,
+      "last_updated_str": "2026-12-22 07:27:54 (Asia/Taipei)",
+      "last_change_reason": "new_model",
+      "first_seen": 1797895674068,
+      "expiration_date": null,
+      "description_hash": "c8af8992d65c0f8fc073c948dd14d9f5eaf43a3b603e98f22a309ebbe21026f3",
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "pricing": {
+        "prompt": "0.00000005",
+        "completion": "0.00000025",
+        "image_token": "0.0000001",
+        "input_cache_read": "0.000000005"
+      },
+      "canonical_slug": "subquadratic/subq-savant-1.5-20261221",
+      "top_provider": {
+        "context_length": 4194304,
+        "max_completion_tokens": 32768,
+        "is_moderated": false
+      },
+      "tags": [],
+      "is_free": false,
+      "provider": "subquadratic"
+    },
     "prime-intellect/intellect-4": {
       "id": "prime-intellect/intellect-4",
       "name": "Prime Intellect: INTELLECT-4",
@@ -1317,8 +1534,8 @@
       },
       "canonical_slug": "minimax/minimax-m4-20261203",
       "top_provider": {
-        "context_length": 1000000,
-        "max_completion_tokens": 524288,
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "tags": [],
@@ -7781,7 +7998,6 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
-        "logprobs",
         "max_tokens",
         "min_p",
         "presence_penalty",
@@ -7796,7 +8012,6 @@
         "tool_choice",
         "tools",
         "top_k",
-        "top_logprobs",
         "top_p"
       ],
       "pricing": {
@@ -16541,13 +16756,13 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "created": 1777000679,
-      "prompt_price": 8.7725e-7,
-      "completion_price": 0.0000015082,
+      "prompt_price": 6.9473e-7,
+      "completion_price": 0.000001531,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
-      "last_updated": 1797872407654,
-      "last_updated_str": "2026-12-22 01:00:07 (Asia/Taipei)",
+      "last_updated": 1797895674068,
+      "last_updated_str": "2026-12-22 07:27:54 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -16583,9 +16798,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000087725",
-        "completion": "0.0000015082",
-        "input_cache_read": "0.0000002"
+        "prompt": "0.00000069473",
+        "completion": "0.000001531",
+        "input_cache_read": "0.00000021"
       },
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
       "top_provider": {
@@ -17049,13 +17264,13 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "created": 1775227989,
-      "prompt_price": 7.5e-8,
-      "completion_price": 2.25e-7,
+      "prompt_price": 6.375e-8,
+      "completion_price": 1.9125e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
-      "last_updated": 1797838003271,
-      "last_updated_str": "2026-12-21 15:26:43 (Asia/Taipei)",
+      "last_updated": 1797895674068,
+      "last_updated_str": "2026-12-22 07:27:54 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17092,9 +17307,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.000000225",
-        "input_cache_read": "0.0000000375"
+        "prompt": "0.00000006375",
+        "completion": "0.00000019125",
+        "input_cache_read": "0.000000031875"
       },
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
       "top_provider": {
@@ -18241,14 +18456,14 @@
       "id": "qwen/qwen3.5-9b",
       "name": "Qwen: Qwen3.5-9B",
       "created": 1773152396,
-      "prompt_price": 8.5e-8,
-      "completion_price": 1.25e-7,
+      "prompt_price": 8.3e-8,
+      "completion_price": 1.22e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "價格調漲 📈",
+      "last_updated": 1797895674068,
+      "last_updated_str": "2026-12-22 07:27:54 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
       "description_hash": "114a71e1d92d27d013a8aef6b36ff571ac64d4fff0c6d4b15d3339a3e52f91ab",
@@ -18283,9 +18498,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000085",
-        "completion": "0.000000125",
-        "input_cache_read": "0.0000000765"
+        "prompt": "0.000000083",
+        "completion": "0.000000122",
+        "input_cache_read": "0.000000075"
       },
       "canonical_slug": "qwen/qwen3.5-9b-20260310",
       "top_provider": {
@@ -23492,14 +23707,14 @@
       "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
       "name": "Venice: Uncensored",
       "created": 1752094966,
-      "prompt_price": 2e-7,
-      "completion_price": 9e-7,
+      "prompt_price": 1e-7,
+      "completion_price": 4.5e-7,
       "context_length": 128000,
       "modalities": "text->text",
       "description": "Venice Uncensored Dolphin Mistral 24B Venice Edition is a fine-tuned variant of Mistral-Small-24B-Instruct-2501, developed by dphn.ai in collaboration with Venice.ai. This model is designed as an “uncensored” instruct-tuned LLM, preserving...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "新模型上架",
+      "last_updated": 1797895674068,
+      "last_updated_str": "2026-12-22 07:27:54 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
       "description_hash": "eb3434c6e5b006dbae812756def1190bf019157b6ba48455dc63392295da0d67",
@@ -23520,8 +23735,8 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.0000002",
-        "completion": "0.0000009"
+        "prompt": "0.0000001",
+        "completion": "0.00000045"
       },
       "canonical_slug": "venice/uncensored",
       "top_provider": {
