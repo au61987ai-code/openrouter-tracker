@@ -1,0 +1,484 @@
+{
+  "generated_at": "2026-12-21T01:23:06.523Z",
+  "tasks": {
+    "classification_summary": {
+      "free": [
+        {
+          "model_id": "langchain/raven-1:free",
+          "name": "LangChain: raven-1 (free)",
+          "prompt_per_m": 0,
+          "completion_per_m": 0,
+          "context_length": 5000000,
+          "tools": false,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [
+            "decision",
+            "limited-free",
+            "watchlist",
+            "beta"
+          ],
+          "expiration_date": null
+        },
+        {
+          "model_id": "prime-intellect/intellect-4:free",
+          "name": "Prime Intellect: INTELLECT-4 (free)",
+          "prompt_per_m": 0,
+          "completion_per_m": 0,
+          "context_length": 1048576,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [
+            "data-exchange",
+            "limited-free",
+            "watchlist"
+          ],
+          "expiration_date": null
+        },
+        {
+          "model_id": "z-ai/glm-5.3:free",
+          "name": "Z.ai: GLM 5.3 (free)",
+          "prompt_per_m": 0,
+          "completion_per_m": 0,
+          "context_length": 1048576,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [
+            "regular-free"
+          ],
+          "expiration_date": null
+        }
+      ],
+      "paid": [
+        {
+          "model_id": "openrouter/auto",
+          "name": "Auto Router",
+          "prompt_per_m": -1000000,
+          "completion_per_m": -1000000,
+          "context_length": 2000000,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [],
+          "expiration_date": null
+        },
+        {
+          "model_id": "openrouter/auto-code",
+          "name": "Auto Code",
+          "prompt_per_m": -1000000,
+          "completion_per_m": -1000000,
+          "context_length": 2000000,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [],
+          "expiration_date": null
+        },
+        {
+          "model_id": "openrouter/auto-beta",
+          "name": "Auto Router (Beta)",
+          "prompt_per_m": -1000000,
+          "completion_per_m": -1000000,
+          "context_length": 2000000,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [
+            "beta",
+            "experimental"
+          ],
+          "expiration_date": null
+        }
+      ],
+      "schedule_advice": "批次分類/摘要優先排台灣夜間批次（約 00:00–06:00 Asia/Taipei 較易碰到低價）；即時任務用目前低價狀態模型並備妥備援鏈。"
+    },
+    "chat": {
+      "free": [
+        {
+          "model_id": "prime-intellect/intellect-4:free",
+          "name": "Prime Intellect: INTELLECT-4 (free)",
+          "prompt_per_m": 0,
+          "completion_per_m": 0,
+          "context_length": 1048576,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [
+            "data-exchange",
+            "limited-free",
+            "watchlist"
+          ],
+          "expiration_date": null
+        },
+        {
+          "model_id": "z-ai/glm-5.3:free",
+          "name": "Z.ai: GLM 5.3 (free)",
+          "prompt_per_m": 0,
+          "completion_per_m": 0,
+          "context_length": 1048576,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [
+            "regular-free"
+          ],
+          "expiration_date": null
+        },
+        {
+          "model_id": "scaledown/toolcall:free",
+          "name": "ScaleDown: Toolcall (free)",
+          "prompt_per_m": 0,
+          "completion_per_m": 0,
+          "context_length": 1000000,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [
+            "regular-free"
+          ],
+          "expiration_date": null
+        }
+      ],
+      "paid": [
+        {
+          "model_id": "openrouter/auto",
+          "name": "Auto Router",
+          "prompt_per_m": -1000000,
+          "completion_per_m": -1000000,
+          "context_length": 2000000,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [],
+          "expiration_date": null
+        },
+        {
+          "model_id": "openrouter/auto-code",
+          "name": "Auto Code",
+          "prompt_per_m": -1000000,
+          "completion_per_m": -1000000,
+          "context_length": 2000000,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [],
+          "expiration_date": null
+        },
+        {
+          "model_id": "openrouter/auto-beta",
+          "name": "Auto Router (Beta)",
+          "prompt_per_m": -1000000,
+          "completion_per_m": -1000000,
+          "context_length": 2000000,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [
+            "beta",
+            "experimental"
+          ],
+          "expiration_date": null
+        }
+      ],
+      "schedule_advice": "即時對話用目前低價狀態的模型與備援鏈；可延後的對話摘要改排台灣夜間批次。"
+    },
+    "coding": {
+      "free": [
+        {
+          "model_id": "prime-intellect/intellect-4:free",
+          "name": "Prime Intellect: INTELLECT-4 (free)",
+          "prompt_per_m": 0,
+          "completion_per_m": 0,
+          "context_length": 1048576,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [
+            "data-exchange",
+            "limited-free",
+            "watchlist"
+          ],
+          "expiration_date": null
+        },
+        {
+          "model_id": "z-ai/glm-5.3:free",
+          "name": "Z.ai: GLM 5.3 (free)",
+          "prompt_per_m": 0,
+          "completion_per_m": 0,
+          "context_length": 1048576,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [
+            "regular-free"
+          ],
+          "expiration_date": null
+        },
+        {
+          "model_id": "scaledown/toolcall:free",
+          "name": "ScaleDown: Toolcall (free)",
+          "prompt_per_m": 0,
+          "completion_per_m": 0,
+          "context_length": 1000000,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [
+            "regular-free"
+          ],
+          "expiration_date": null
+        }
+      ],
+      "paid": [
+        {
+          "model_id": "openrouter/auto",
+          "name": "Auto Router",
+          "prompt_per_m": -1000000,
+          "completion_per_m": -1000000,
+          "context_length": 2000000,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [],
+          "expiration_date": null
+        },
+        {
+          "model_id": "openrouter/auto-code",
+          "name": "Auto Code",
+          "prompt_per_m": -1000000,
+          "completion_per_m": -1000000,
+          "context_length": 2000000,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [],
+          "expiration_date": null
+        },
+        {
+          "model_id": "openrouter/auto-beta",
+          "name": "Auto Router (Beta)",
+          "prompt_per_m": -1000000,
+          "completion_per_m": -1000000,
+          "context_length": 2000000,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [
+            "beta",
+            "experimental"
+          ],
+          "expiration_date": null
+        }
+      ],
+      "schedule_advice": "互動式程式協助即時使用；大量批次改版/掃描排台灣夜間批次，並先確認模型仍在低價狀態。"
+    },
+    "long_agent": {
+      "free": [
+        {
+          "model_id": "prime-intellect/intellect-4:free",
+          "name": "Prime Intellect: INTELLECT-4 (free)",
+          "prompt_per_m": 0,
+          "completion_per_m": 0,
+          "context_length": 1048576,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [
+            "data-exchange",
+            "limited-free",
+            "watchlist"
+          ],
+          "expiration_date": null
+        },
+        {
+          "model_id": "z-ai/glm-5.3:free",
+          "name": "Z.ai: GLM 5.3 (free)",
+          "prompt_per_m": 0,
+          "completion_per_m": 0,
+          "context_length": 1048576,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [
+            "regular-free"
+          ],
+          "expiration_date": null
+        },
+        {
+          "model_id": "scaledown/toolcall:free",
+          "name": "ScaleDown: Toolcall (free)",
+          "prompt_per_m": 0,
+          "completion_per_m": 0,
+          "context_length": 1000000,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [
+            "regular-free"
+          ],
+          "expiration_date": null
+        }
+      ],
+      "paid": [
+        {
+          "model_id": "openrouter/auto",
+          "name": "Auto Router",
+          "prompt_per_m": -1000000,
+          "completion_per_m": -1000000,
+          "context_length": 2000000,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [],
+          "expiration_date": null
+        },
+        {
+          "model_id": "openrouter/auto-code",
+          "name": "Auto Code",
+          "prompt_per_m": -1000000,
+          "completion_per_m": -1000000,
+          "context_length": 2000000,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [],
+          "expiration_date": null
+        },
+        {
+          "model_id": "openrouter/auto-beta",
+          "name": "Auto Router (Beta)",
+          "prompt_per_m": -1000000,
+          "completion_per_m": -1000000,
+          "context_length": 2000000,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [
+            "beta",
+            "experimental"
+          ],
+          "expiration_date": null
+        }
+      ],
+      "schedule_advice": "長程 Agent 任務優先排台灣夜間批次啟動，避開高價時段；啟動前確認工具支援與上下文足夠，並設成本上限。"
+    },
+    "decision_scoring": {
+      "free": [
+        {
+          "model_id": "langchain/raven-1:free",
+          "name": "LangChain: raven-1 (free)",
+          "prompt_per_m": 0,
+          "completion_per_m": 0,
+          "context_length": 5000000,
+          "tools": false,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [
+            "decision",
+            "limited-free",
+            "watchlist",
+            "beta"
+          ],
+          "expiration_date": null
+        }
+      ],
+      "paid": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "name": "OpenAI: GPT-6 Luna",
+          "prompt_per_m": 0.09999999999999999,
+          "completion_per_m": 0.5,
+          "context_length": 1050000,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [],
+          "expiration_date": null
+        },
+        {
+          "model_id": "openai/gpt-oss-safeguard-20b",
+          "name": "OpenAI: gpt-oss-safeguard-20b",
+          "prompt_per_m": 0.16999999999999998,
+          "completion_per_m": 0.36,
+          "context_length": 131072,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [],
+          "expiration_date": null
+        },
+        {
+          "model_id": "meta-llama/llama-guard-4-12b",
+          "name": "Meta: Llama Guard 4 12B",
+          "prompt_per_m": 0.18,
+          "completion_per_m": 0.18,
+          "context_length": 163840,
+          "tools": false,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [],
+          "expiration_date": null
+        }
+      ],
+      "schedule_advice": "決策評分多為批次，排台灣夜間批次；限時免費模型到期前先切換備援，不要等到期才換。"
+    }
+  }
+}
