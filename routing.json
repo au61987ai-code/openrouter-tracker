@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:23:06.523Z",
+  "generated_at": "2026-12-21T17:00:07.654Z",
   "tasks": {
     "classification_summary": {
       "free": [
@@ -20,7 +20,7 @@
             "watchlist",
             "beta"
           ],
-          "expiration_date": null
+          "expiration_date": "2027-01-01T00:00:00Z"
         },
         {
           "model_id": "prime-intellect/intellect-4:free",
@@ -431,7 +431,7 @@
             "watchlist",
             "beta"
           ],
-          "expiration_date": null
+          "expiration_date": "2027-01-01T00:00:00Z"
         }
       ],
       "paid": [

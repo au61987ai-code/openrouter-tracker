@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026-12-21T07:26:43.271Z",
-  "timestamp": 1797838003271,
+  "savedAt": "2026-12-21T17:00:07.654Z",
+  "timestamp": 1797872407654,
   "models": {
     "prime-intellect/intellect-4": {
       "id": "prime-intellect/intellect-4",
@@ -520,11 +520,11 @@
       "context_length": 5000000,
       "modalities": "text->decisions",
       "description": "raven-1 is LangChain's trajectory model. It takes an agent trajectory (the messages, tool calls, and tool results from an agent run) and returns scores and labels for it rather than...",
-      "last_updated": 1797816186523,
-      "last_updated_str": "2026-12-21 09:23:06 (Asia/Taipei)",
-      "last_change_reason": "new_model",
+      "last_updated": 1797872407654,
+      "last_updated_str": "2026-12-22 01:00:07 (Asia/Taipei)",
+      "last_change_reason": "expiration_change",
       "first_seen": 1797816186523,
-      "expiration_date": null,
+      "expiration_date": "2027-01-01T00:00:00Z",
       "description_hash": "8caa601aaef9838ad67b666613d1ebd93ba0b01b088e0df4d721067dba8b125d",
       "input_modalities": [
         "text"
@@ -742,12 +742,12 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "created": 1797250980,
       "prompt_price": 4.5e-8,
-      "completion_price": 1.91e-7,
+      "completion_price": 1.96e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "last_updated": 1797838003271,
-      "last_updated_str": "2026-12-21 15:26:43 (Asia/Taipei)",
+      "last_updated": 1797872407654,
+      "last_updated_str": "2026-12-22 01:00:07 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797349731796,
       "expiration_date": null,
@@ -782,7 +782,7 @@
       ],
       "pricing": {
         "prompt": "0.000000045",
-        "completion": "0.000000191",
+        "completion": "0.000000196",
         "input_cache_read": "0.000000002"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -1826,14 +1826,14 @@
       "id": "~moonshotai/kimi-pro-latest",
       "name": "MoonshotAI: Kimi Pro Latest",
       "created": 1796047803,
-      "prompt_price": 2.07e-7,
-      "completion_price": 0.0000081,
+      "prompt_price": 2.298e-7,
+      "completion_price": 0.000008991,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "This model always redirects to the latest model in the Kimi Pro family.",
-      "last_updated": 1796055559418,
-      "last_updated_str": "2026-12-01 00:19:19 (Asia/Taipei)",
-      "last_change_reason": "價格調漲 📈",
+      "last_updated": 1797872407654,
+      "last_updated_str": "2026-12-22 01:00:07 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1796055559418,
       "expiration_date": null,
       "description_hash": "23cb981a914fc496870840e71fcfc50d76e2874cf8016a008630cfa2ff8f12b7",
@@ -1870,9 +1870,61 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000207",
-        "completion": "0.0000081",
-        "input_cache_read": "0.000000155"
+        "prompt": "0.0000002298",
+        "completion": "0.000008991",
+        "input_cache_read": "0.00000017205"
+      },
+      "canonical_slug": "~moonshotai/kimi-pro-latest",
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      },
+      "tags": [
+        "alias"
+      ],
+      "is_free": false,
+      "provider": "moonshotai"
+    },
+    "~moonshotai/kimi-pro-latest:tee": {
+      "id": "~moonshotai/kimi-pro-latest:tee",
+      "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+      "created": 1796047803,
+      "prompt_price": 0.000004,
+      "completion_price": 0.00002,
+      "context_length": 1048576,
+      "modalities": "text+image+video->text",
+      "description": "This model always redirects to the latest model in the Kimi Pro family.",
+      "last_updated": 1797872407654,
+      "last_updated_str": "2026-12-22 01:00:07 (Asia/Taipei)",
+      "last_change_reason": "new_model",
+      "first_seen": 1797872407654,
+      "expiration_date": null,
+      "description_hash": "23cb981a914fc496870840e71fcfc50d76e2874cf8016a008630cfa2ff8f12b7",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "top_logprobs"
+      ],
+      "pricing": {
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "input_cache_read": "0.0000004"
       },
       "canonical_slug": "~moonshotai/kimi-pro-latest",
       "top_provider": {
@@ -4853,14 +4905,14 @@
       "id": "moonshotai/kimi-k3.1-pro",
       "name": "MoonshotAI: Kimi K3.1 Pro",
       "created": 1792778188,
-      "prompt_price": 2.07e-7,
-      "completion_price": 0.0000081,
+      "prompt_price": 2.298e-7,
+      "completion_price": 0.000008991,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
-      "last_updated": 1792788130770,
-      "last_updated_str": "2026-10-24 04:42:10 (Asia/Taipei)",
-      "last_change_reason": "價格調漲 📈",
+      "last_updated": 1797872407654,
+      "last_updated_str": "2026-12-22 01:00:07 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1792788130770,
       "expiration_date": null,
       "description_hash": "7ac61b842ed8e9e778a3205580758d705bdce551275c53a4aa51f08ec1527b7b",
@@ -4897,9 +4949,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000207",
-        "completion": "0.0000081",
-        "input_cache_read": "0.000000155"
+        "prompt": "0.0000002298",
+        "completion": "0.000008991",
+        "input_cache_read": "0.00000017205"
       },
       "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
       "top_provider": {
@@ -4972,17 +5024,67 @@
       "is_free": false,
       "provider": "moonshotai"
     },
+    "moonshotai/kimi-k3.1-pro:tee": {
+      "id": "moonshotai/kimi-k3.1-pro:tee",
+      "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+      "created": 1792778188,
+      "prompt_price": 0.000004,
+      "completion_price": 0.00002,
+      "context_length": 1048576,
+      "modalities": "text+image+video->text",
+      "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
+      "last_updated": 1797872407654,
+      "last_updated_str": "2026-12-22 01:00:07 (Asia/Taipei)",
+      "last_change_reason": "new_model",
+      "first_seen": 1797872407654,
+      "expiration_date": null,
+      "description_hash": "7ac61b842ed8e9e778a3205580758d705bdce551275c53a4aa51f08ec1527b7b",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "top_logprobs"
+      ],
+      "pricing": {
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "input_cache_read": "0.0000004"
+      },
+      "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      },
+      "tags": [],
+      "is_free": false,
+      "provider": "moonshotai"
+    },
     "minimax/minimax-m3.1-flash": {
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "created": 1792379569,
-      "prompt_price": 1.5e-7,
-      "completion_price": 6e-7,
+      "prompt_price": 7.5e-8,
+      "completion_price": 3e-7,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
-      "last_updated": 1797816186523,
-      "last_updated_str": "2026-12-21 09:23:06 (Asia/Taipei)",
+      "last_updated": 1797872407654,
+      "last_updated_str": "2026-12-22 01:00:07 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1792689747898,
       "expiration_date": null,
@@ -5019,9 +5121,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075",
         "overrides": [
           {
             "utc_start": 1500,
@@ -8069,13 +8171,13 @@
       "id": "~deepseek/deepseek-pro-latest",
       "name": "DeepSeek: DeepSeek Pro Latest",
       "created": 1789399174,
-      "prompt_price": 0.00000132,
-      "completion_price": 0.00000396,
+      "prompt_price": 6.6e-7,
+      "completion_price": 0.00000198,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
-      "last_updated": 1797816186523,
-      "last_updated_str": "2026-12-21 09:23:06 (Asia/Taipei)",
+      "last_updated": 1797872407654,
+      "last_updated_str": "2026-12-22 01:00:07 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -8110,9 +8212,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000132",
-        "completion": "0.00000396",
-        "input_cache_read": "0.000000044",
+        "prompt": "0.00000066",
+        "completion": "0.00000198",
+        "input_cache_read": "0.000000022",
         "overrides": [
           {
             "utc_days": [
@@ -10245,6 +10347,56 @@
       "is_free": true,
       "provider": "z-ai"
     },
+    "~z-ai/glm-latest:tee": {
+      "id": "~z-ai/glm-latest:tee",
+      "name": "Z.ai: GLM Latest (TEE)",
+      "created": 1787151053,
+      "prompt_price": 0.0000018,
+      "completion_price": 0.00000575,
+      "context_length": 1048576,
+      "modalities": "text->text",
+      "description": "This model always redirects to the latest GLM model from Z.ai.",
+      "last_updated": 1797872407654,
+      "last_updated_str": "2026-12-22 01:00:07 (Asia/Taipei)",
+      "last_change_reason": "new_model",
+      "first_seen": 1797872407654,
+      "expiration_date": null,
+      "description_hash": "c890f7bccc2f33b64c36ece2d9da2e080409a1c830e56882a1d3f9df13811574",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "top_logprobs"
+      ],
+      "pricing": {
+        "prompt": "0.0000018",
+        "completion": "0.00000575",
+        "input_cache_read": "0.00000045"
+      },
+      "canonical_slug": "~z-ai/glm-latest",
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      },
+      "tags": [
+        "alias"
+      ],
+      "is_free": false,
+      "provider": "z-ai"
+    },
     "tencent/hy-mt2-7b": {
       "id": "tencent/hy-mt2-7b",
       "name": "Tencent: Hy-MT2-7B",
@@ -10292,14 +10444,14 @@
       "id": "z-ai/glm-5.3",
       "name": "Z.ai: GLM 5.3",
       "created": 1787086655,
-      "prompt_price": 6.97e-8,
-      "completion_price": 0.0000014,
+      "prompt_price": 7.74e-8,
+      "completion_price": 0.000001554,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "價格調降 📉",
+      "last_updated": 1797872407654,
+      "last_updated_str": "2026-12-22 01:00:07 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
       "description_hash": "965a8a63da4812f6e6f6eedd51d24b100e97efcd245c675640f25352de46aece",
@@ -10334,9 +10486,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.0000000697",
-        "completion": "0.0000014",
-        "input_cache_read": "0.0000000689"
+        "prompt": "0.0000000774",
+        "completion": "0.000001554",
+        "input_cache_read": "0.0000000765"
       },
       "canonical_slug": "z-ai/glm-5.3-20260816",
       "top_provider": {
@@ -10463,6 +10615,54 @@
         "regular-free"
       ],
       "is_free": true,
+      "provider": "z-ai"
+    },
+    "z-ai/glm-5.3:tee": {
+      "id": "z-ai/glm-5.3:tee",
+      "name": "Z.ai: GLM 5.3 (TEE)",
+      "created": 1787086655,
+      "prompt_price": 0.0000018,
+      "completion_price": 0.00000575,
+      "context_length": 1048576,
+      "modalities": "text->text",
+      "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
+      "last_updated": 1797872407654,
+      "last_updated_str": "2026-12-22 01:00:07 (Asia/Taipei)",
+      "last_change_reason": "new_model",
+      "first_seen": 1797872407654,
+      "expiration_date": null,
+      "description_hash": "965a8a63da4812f6e6f6eedd51d24b100e97efcd245c675640f25352de46aece",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "top_logprobs"
+      ],
+      "pricing": {
+        "prompt": "0.0000018",
+        "completion": "0.00000575",
+        "input_cache_read": "0.00000045"
+      },
+      "canonical_slug": "z-ai/glm-5.3-20260816",
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      },
+      "tags": [],
+      "is_free": false,
       "provider": "z-ai"
     },
     "qwen/qwen3.8-27b": {
@@ -10880,13 +11080,13 @@
       "id": "deepseek/deepseek-v4-pro-0813",
       "name": "DeepSeek: DeepSeek V4 Pro 0813",
       "created": 1786549364,
-      "prompt_price": 0.00000132,
-      "completion_price": 0.00000396,
+      "prompt_price": 6.6e-7,
+      "completion_price": 0.00000198,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
-      "last_updated": 1797816186523,
-      "last_updated_str": "2026-12-21 09:23:06 (Asia/Taipei)",
+      "last_updated": 1797872407654,
+      "last_updated_str": "2026-12-22 01:00:07 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -10921,9 +11121,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000132",
-        "completion": "0.00000396",
-        "input_cache_read": "0.000000044",
+        "prompt": "0.00000066",
+        "completion": "0.00000198",
+        "input_cache_read": "0.000000022",
         "overrides": [
           {
             "utc_days": [
@@ -15928,13 +16128,13 @@
       "id": "qwen/qwen3.6-35b-a3b",
       "name": "Qwen: Qwen3.6 35B A3B",
       "created": 1777260255,
-      "prompt_price": 1.2e-7,
-      "completion_price": 9e-7,
+      "prompt_price": 1.17e-7,
+      "completion_price": 8.78e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
-      "last_updated": 1797838003271,
-      "last_updated_str": "2026-12-21 15:26:43 (Asia/Taipei)",
+      "last_updated": 1797872407654,
+      "last_updated_str": "2026-12-22 01:00:07 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -15970,9 +16170,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000012",
-        "completion": "0.0000009",
-        "input_cache_read": "0.000000108"
+        "prompt": "0.000000117",
+        "completion": "0.000000878",
+        "input_cache_read": "0.000000105"
       },
       "canonical_slug": "qwen/qwen3.6-35b-a3b-20260415",
       "top_provider": {
@@ -16341,13 +16541,13 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "created": 1777000679,
-      "prompt_price": 8.88188e-7,
+      "prompt_price": 8.7725e-7,
       "completion_price": 0.0000015082,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
-      "last_updated": 1797838003271,
-      "last_updated_str": "2026-12-21 15:26:43 (Asia/Taipei)",
+      "last_updated": 1797872407654,
+      "last_updated_str": "2026-12-22 01:00:07 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -16383,7 +16583,7 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000888188",
+        "prompt": "0.00000087725",
         "completion": "0.0000015082",
         "input_cache_read": "0.0000002"
       },
