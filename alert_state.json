@@ -2,7 +2,7 @@
   "expiry_alerted": {
     "thinkingmachines/inkling-small:2026-12-24T00:00:00.000Z": 1797912094140
   },
-  "last_run_at": 1797963840104,
+  "last_run_at": 1797981777770,
   "price_state": {
     "mistralai/mistral-5-flash": "low",
     "mistralai/mistral-5-nano": "low",
@@ -41,11 +41,11 @@
     "nvidia/nemotron-3-ultra-550b-a55b": "low",
     "qwen/qwen3.7-plus": "high",
     "qwen/qwen3.6-35b-a3b": "high",
-    "qwen/qwen3.6-27b": "high",
-    "deepseek/deepseek-v4-pro": "mid",
+    "qwen/qwen3.6-27b": "mid",
+    "deepseek/deepseek-v4-pro": "low",
     "z-ai/glm-5.1": "mid",
     "z-ai/glm-5.1:tee": "high",
-    "google/gemma-4-26b-a4b-it": "mid",
+    "google/gemma-4-26b-a4b-it": "low",
     "google/gemma-4-26b-a4b-it:tee": "low",
     "google/gemma-4-31b-it": "high",
     "google/gemma-4-31b-it:tee": "low",
@@ -64,7 +64,7 @@
     "z-ai/glm-5.3": "high",
     "openai/gpt-oss-120b": "high",
     "cognitivecomputations/dolphin-mistral-24b-venice-edition": "low",
-    "amazon/ergo-1.0:batch": "high"
+    "amazon/ergo-1.0:batch": "mid"
   },
   "regime_stopped": {},
   "stealth_entries": [
@@ -90,5 +90,5 @@
     }
   ],
   "version": 1,
-  "updated_at": 1797963840104
+  "updated_at": 1797981777770
 }

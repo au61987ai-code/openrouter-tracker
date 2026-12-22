@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:24:00.104Z",
+  "generated_at": "2026-12-22T23:22:57.770Z",
   "tasks": {
     "classification_summary": {
       "free": [
@@ -154,9 +154,9 @@
           "quality_score": null,
           "quality_note": "未評測",
           "tags": [
-            "regular-free"
+            "limited-free"
           ],
-          "expiration_date": null
+          "expiration_date": "2027-01-07"
         }
       ],
       "paid": [
@@ -256,9 +256,9 @@
           "quality_score": null,
           "quality_note": "未評測",
           "tags": [
-            "regular-free"
+            "limited-free"
           ],
-          "expiration_date": null
+          "expiration_date": "2027-01-07"
         }
       ],
       "paid": [
@@ -358,9 +358,9 @@
           "quality_score": null,
           "quality_note": "未評測",
           "tags": [
-            "regular-free"
+            "limited-free"
           ],
-          "expiration_date": null
+          "expiration_date": "2027-01-07"
         }
       ],
       "paid": [

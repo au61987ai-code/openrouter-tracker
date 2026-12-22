@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026-12-22T18:24:00.104Z",
-  "timestamp": 1797963840104,
+  "savedAt": "2026-12-22T23:22:57.770Z",
+  "timestamp": 1797981777770,
   "models": {
     "openai/gpt-6.2-cyber": {
       "id": "openai/gpt-6.2-cyber",
@@ -110,6 +110,61 @@
       "is_free": false,
       "provider": "anthropic"
     },
+    "anthropic/claude-opus-5.6:batch": {
+      "id": "anthropic/claude-opus-5.6:batch",
+      "name": "Anthropic: Claude Opus 5.6 (batch)",
+      "created": 1797877359,
+      "prompt_price": 0.000002,
+      "completion_price": 0.00001,
+      "context_length": 1000000,
+      "modalities": "text+image+file->text",
+      "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a large jump in coding,...",
+      "last_updated": 1797981777770,
+      "last_updated_str": "2026-12-23 07:22:57 (Asia/Taipei)",
+      "last_change_reason": "new_model",
+      "first_seen": 1797981777770,
+      "expiration_date": null,
+      "description_hash": "73208a952201abd7f0540b3319f3948ab6dd069dd78dfa593585170fe7cec8b1",
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "stop",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ],
+      "pricing": {
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "web_search": "0.01",
+        "input_cache_read": "0.0000001",
+        "input_cache_write": "0.0000025",
+        "input_cache_write_1h": "0.000004"
+      },
+      "canonical_slug": "anthropic/claude-opus-5.6-20261221",
+      "top_provider": {
+        "context_length": 1000000,
+        "max_completion_tokens": 128000,
+        "is_moderated": true
+      },
+      "tags": [
+        "batch"
+      ],
+      "is_free": false,
+      "provider": "anthropic"
+    },
     "anthropic/claude-sonnet-5.6": {
       "id": "anthropic/claude-sonnet-5.6",
       "name": "Anthropic: Claude Sonnet 5.6",
@@ -161,6 +216,61 @@
         "is_moderated": true
       },
       "tags": [],
+      "is_free": false,
+      "provider": "anthropic"
+    },
+    "anthropic/claude-sonnet-5.6:batch": {
+      "id": "anthropic/claude-sonnet-5.6:batch",
+      "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+      "created": 1797877358,
+      "prompt_price": 0.000001,
+      "completion_price": 0.000005,
+      "context_length": 1000000,
+      "modalities": "text+image+file->text",
+      "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropic reports it is more intelligent...",
+      "last_updated": 1797981777770,
+      "last_updated_str": "2026-12-23 07:22:57 (Asia/Taipei)",
+      "last_change_reason": "new_model",
+      "first_seen": 1797981777770,
+      "expiration_date": null,
+      "description_hash": "08c0987dfd940ba8ea1176ac663bc862eaf314a01441b0be17c9da34a247a78f",
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "stop",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ],
+      "pricing": {
+        "prompt": "0.000001",
+        "completion": "0.000005",
+        "web_search": "0.01",
+        "input_cache_read": "0.00000005",
+        "input_cache_write": "0.00000125",
+        "input_cache_write_1h": "0.000002"
+      },
+      "canonical_slug": "anthropic/claude-sonnet-5.6-20261221",
+      "top_provider": {
+        "context_length": 1000000,
+        "max_completion_tokens": 128000,
+        "is_moderated": true
+      },
+      "tags": [
+        "batch"
+      ],
       "is_free": false,
       "provider": "anthropic"
     },
@@ -851,19 +961,19 @@
       "is_free": false,
       "provider": "juice"
     },
-    "scaledown/toolcall-fast:free": {
-      "id": "scaledown/toolcall-fast:free",
-      "name": "ScaleDown: Toolcall Fast (free)",
+    "scaledown/toolcall-fast": {
+      "id": "scaledown/toolcall-fast",
+      "name": "ScaleDown: Toolcall Fast",
       "created": 1797356898,
-      "prompt_price": 0,
+      "prompt_price": 4e-8,
       "completion_price": 0,
       "context_length": 100000,
       "modalities": "text->text",
       "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
-      "last_updated": 1797406314895,
-      "last_updated_str": "2026-12-16 15:31:54 (Asia/Taipei)",
-      "last_change_reason": "新模型上架",
-      "first_seen": 1797406314895,
+      "last_updated": 1797981777770,
+      "last_updated_str": "2026-12-23 07:22:57 (Asia/Taipei)",
+      "last_change_reason": "new_model",
+      "first_seen": 1797981777770,
       "expiration_date": null,
       "description_hash": "72be3351eb573fed48cdd5aa504b3df6f8735f19ff99aef70a881428e17ef587",
       "input_modalities": [
@@ -873,11 +983,12 @@
         "text"
       ],
       "supported_parameters": [
+        "max_tokens",
         "tool_choice",
         "tools"
       ],
       "pricing": {
-        "prompt": "0",
+        "prompt": "0.00000004",
         "completion": "0"
       },
       "canonical_slug": "scaledown/toolcall-fast-20261215",
@@ -886,10 +997,8 @@
         "max_completion_tokens": 90000,
         "is_moderated": false
       },
-      "tags": [
-        "regular-free"
-      ],
-      "is_free": true,
+      "tags": [],
+      "is_free": false,
       "provider": "scaledown"
     },
     "deepseek/deepseek-v4.1-flash-1214": {
@@ -1040,12 +1149,12 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "created": 1797250980,
       "prompt_price": 4.5e-8,
-      "completion_price": 1.34e-7,
+      "completion_price": 1.74e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "last_updated": 1797963840104,
-      "last_updated_str": "2026-12-23 02:24:00 (Asia/Taipei)",
+      "last_updated": 1797981777770,
+      "last_updated_str": "2026-12-23 07:22:57 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797349731796,
       "expiration_date": null,
@@ -1080,7 +1189,7 @@
       ],
       "pricing": {
         "prompt": "0.000000045",
-        "completion": "0.000000134",
+        "completion": "0.000000174",
         "input_cache_read": "0.000000002"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -1534,6 +1643,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -1848,13 +1958,13 @@
       "id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
       "created": 1796147413,
-      "prompt_price": 4.67e-7,
-      "completion_price": 0.000001412,
+      "prompt_price": 4.48e-7,
+      "completion_price": 0.000001357,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
-      "last_updated": 1797963840104,
-      "last_updated_str": "2026-12-23 02:24:00 (Asia/Taipei)",
+      "last_updated": 1797981777770,
+      "last_updated_str": "2026-12-23 07:22:57 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797644728316,
       "expiration_date": null,
@@ -1886,8 +1996,8 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000467",
-        "completion": "0.000001412",
+        "prompt": "0.000000448",
+        "completion": "0.000001357",
         "input_cache_read": "0.000000015"
       },
       "canonical_slug": "amazon/ergo-1.0-20261201",
@@ -10739,11 +10849,11 @@
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "This model always redirects to the latest GLM model from Z.ai.",
-      "last_updated": 1797284775543,
-      "last_updated_str": "2026-12-15 05:46:15 (Asia/Taipei)",
-      "last_change_reason": "新模型上架",
+      "last_updated": 1797981777770,
+      "last_updated_str": "2026-12-23 07:22:57 (Asia/Taipei)",
+      "last_change_reason": "expiration_change",
       "first_seen": 1797284775543,
-      "expiration_date": null,
+      "expiration_date": "2027-01-07",
       "description_hash": "c890f7bccc2f33b64c36ece2d9da2e080409a1c830e56882a1d3f9df13811574",
       "input_modalities": [
         "text"
@@ -10782,7 +10892,7 @@
       },
       "tags": [
         "alias",
-        "regular-free"
+        "limited-free"
       ],
       "is_free": true,
       "provider": "z-ai"
@@ -11010,11 +11120,11 @@
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
-      "last_updated": 1797284775543,
-      "last_updated_str": "2026-12-15 05:46:15 (Asia/Taipei)",
-      "last_change_reason": "新模型上架",
+      "last_updated": 1797981777770,
+      "last_updated_str": "2026-12-23 07:22:57 (Asia/Taipei)",
+      "last_change_reason": "expiration_change",
       "first_seen": 1797284775543,
-      "expiration_date": null,
+      "expiration_date": "2027-01-07",
       "description_hash": "965a8a63da4812f6e6f6eedd51d24b100e97efcd245c675640f25352de46aece",
       "input_modalities": [
         "text"
@@ -11052,7 +11162,7 @@
         "is_moderated": false
       },
       "tags": [
-        "regular-free"
+        "limited-free"
       ],
       "is_free": true,
       "provider": "z-ai"
@@ -11258,6 +11368,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -11282,7 +11393,7 @@
       "canonical_slug": "qwen/qwen3.8-27b-20260814",
       "top_provider": {
         "context_length": 262144,
-        "max_completion_tokens": 65536,
+        "max_completion_tokens": 235929,
         "is_moderated": true
       },
       "tags": [],
@@ -12632,60 +12743,6 @@
       ],
       "is_free": false,
       "provider": "anthropic"
-    },
-    "inclusionai/ling-3.0-flash": {
-      "id": "inclusionai/ling-3.0-flash",
-      "name": "inclusionAI: Ling 3.0 Flash",
-      "created": 1784818580,
-      "prompt_price": 2.1e-8,
-      "completion_price": 6.3e-8,
-      "context_length": 262144,
-      "modalities": "text->text",
-      "description": "*Ling-3.0-flash* is a *124B-parameter Mixture-of-Experts (MoE) model*, with approximately *5.1B parameters activated per token*. The model is designed with *token efficiency and production-scale agentic inference* as key priorities, enabling developers...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "價格調降 📉",
-      "first_seen": 1790165464834,
-      "expiration_date": null,
-      "description_hash": "604338ac726a962e406fea00f2abcbaa0b91f52093e97e65a7132fe8e5aa9cb2",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "pricing": {
-        "prompt": "0.000000021",
-        "completion": "0.000000063",
-        "input_cache_read": "0.0000000042"
-      },
-      "canonical_slug": "inclusionai/ling-3.0-flash-20260723",
-      "top_provider": {
-        "context_length": 262144,
-        "max_completion_tokens": 32768,
-        "is_moderated": false
-      },
-      "tags": [],
-      "is_free": false,
-      "provider": "inclusionai"
     },
     "google/gemini-3.6-flash": {
       "id": "google/gemini-3.6-flash",
@@ -16982,13 +17039,13 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "created": 1777000679,
-      "prompt_price": 8.02754e-7,
-      "completion_price": 0.0000015581,
+      "prompt_price": 6.7107e-7,
+      "completion_price": 0.0000015604,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
-      "last_updated": 1797963840104,
-      "last_updated_str": "2026-12-23 02:24:00 (Asia/Taipei)",
+      "last_updated": 1797981777770,
+      "last_updated_str": "2026-12-23 07:22:57 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17024,9 +17081,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000802754",
-        "completion": "0.0000015581",
-        "input_cache_read": "0.0000002"
+        "prompt": "0.00000067107",
+        "completion": "0.0000015604",
+        "input_cache_read": "0.00000021"
       },
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
       "top_provider": {
@@ -17490,13 +17547,13 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "created": 1775227989,
-      "prompt_price": 7.5e-8,
-      "completion_price": 2.25e-7,
+      "prompt_price": 6.375e-8,
+      "completion_price": 1.9125e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
-      "last_updated": 1797940305735,
-      "last_updated_str": "2026-12-22 19:51:45 (Asia/Taipei)",
+      "last_updated": 1797981777770,
+      "last_updated_str": "2026-12-23 07:22:57 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17533,9 +17590,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.000000225",
-        "input_cache_read": "0.0000000375"
+        "prompt": "0.00000006375",
+        "completion": "0.00000019125",
+        "input_cache_read": "0.000000031875"
       },
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
       "top_provider": {
@@ -17625,6 +17682,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -17791,6 +17849,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
