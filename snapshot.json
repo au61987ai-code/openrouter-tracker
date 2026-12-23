@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026-12-23T17:39:06.492Z",
-  "timestamp": 1798047546492,
+  "savedAt": "2026-12-23T22:20:19.982Z",
+  "timestamp": 1798064419982,
   "models": {
     "openai/gpt-6.2-cyber": {
       "id": "openai/gpt-6.2-cyber",
@@ -1005,13 +1005,13 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "created": 1797250980,
-      "prompt_price": 2e-8,
-      "completion_price": 1e-7,
+      "prompt_price": 1e-8,
+      "completion_price": 1.2e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "last_updated": 1798047546492,
-      "last_updated_str": "2026-12-24 01:39:06 (Asia/Taipei)",
+      "last_updated": 1798064419982,
+      "last_updated_str": "2026-12-24 06:20:19 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797284775543,
       "expiration_date": null,
@@ -1049,14 +1049,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000002",
-        "completion": "0.0000001",
-        "input_cache_read": "0.000000018"
+        "prompt": "0.00000001",
+        "completion": "0.00000012",
+        "input_cache_read": "0.0000000006"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "max_completion_tokens": 4096,
         "is_moderated": false
       },
       "tags": [],
@@ -1068,12 +1068,12 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "created": 1797250980,
       "prompt_price": 2.4e-8,
-      "completion_price": 9.1e-8,
+      "completion_price": 8.8e-8,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "last_updated": 1798047546492,
-      "last_updated_str": "2026-12-24 01:39:06 (Asia/Taipei)",
+      "last_updated": 1798064419982,
+      "last_updated_str": "2026-12-24 06:20:19 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797349731796,
       "expiration_date": null,
@@ -1108,7 +1108,7 @@
       ],
       "pricing": {
         "prompt": "0.000000024",
-        "completion": "0.000000091",
+        "completion": "0.000000088",
         "input_cache_read": "0.000000001"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -1127,14 +1127,14 @@
       "id": "deepseek/deepseek-v4.1-flash-1214:tee",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
       "created": 1797250980,
-      "prompt_price": 5.5e-7,
-      "completion_price": 0.0000014,
+      "prompt_price": 2.1e-7,
+      "completion_price": 0.0000011,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "last_updated": 1797558606930,
-      "last_updated_str": "2026-12-18 09:50:06 (Asia/Taipei)",
-      "last_change_reason": "價格調降 📉",
+      "last_updated": 1798064419982,
+      "last_updated_str": "2026-12-24 06:20:19 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1797558606930,
       "expiration_date": null,
       "description_hash": "1d622f745f78c4510eec43ed12d260a312ee5ff17e4a5e416050fafcc74e5672",
@@ -1148,6 +1148,7 @@
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
+        "logit_bias",
         "logprobs",
         "max_tokens",
         "presence_penalty",
@@ -1166,14 +1167,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000055",
-        "completion": "0.0000014",
-        "input_cache_read": "0.000000077"
+        "prompt": "0.00000021",
+        "completion": "0.0000011",
+        "input_cache_read": "0.0000000021"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 393216,
+        "max_completion_tokens": 65536,
         "is_moderated": false
       },
       "tags": [],
@@ -1437,6 +1438,7 @@
       ],
       "supported_parameters": [
         "include_reasoning",
+        "max_completion_tokens",
         "max_tokens",
         "reasoning",
         "reasoning_effort",
@@ -1836,6 +1838,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -2649,13 +2652,13 @@
       "id": "thinkingmachines/inkling-2-mini",
       "name": "Thinking Machines: Inkling 2 Mini",
       "created": 1795227585,
-      "prompt_price": 6e-8,
-      "completion_price": 2.4e-7,
+      "prompt_price": 2.475e-8,
+      "completion_price": 9.9e-8,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
-      "last_updated": 1798022195807,
-      "last_updated_str": "2026-12-23 18:36:35 (Asia/Taipei)",
+      "last_updated": 1798064419982,
+      "last_updated_str": "2026-12-24 06:20:19 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1795246067756,
       "expiration_date": null,
@@ -2692,9 +2695,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000006",
-        "completion": "0.00000024",
-        "input_cache_read": "0.000000012"
+        "prompt": "0.00000002475",
+        "completion": "0.000000099",
+        "input_cache_read": "0.00000001176"
       },
       "canonical_slug": "thinkingmachines/inkling-2-mini-20261120",
       "top_provider": {
@@ -5722,14 +5725,14 @@
       "id": "deepseek/deepseek-v4.1-flash-1017:tee",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
       "created": 1792225624,
-      "prompt_price": 3e-7,
-      "completion_price": 0.0000012,
+      "prompt_price": 2.1e-7,
+      "completion_price": 0.0000011,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
-      "last_updated": 1796271913912,
-      "last_updated_str": "2026-12-03 12:25:13 (Asia/Taipei)",
-      "last_change_reason": "新模型上架",
+      "last_updated": 1798064419982,
+      "last_updated_str": "2026-12-24 06:20:19 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1796271913912,
       "expiration_date": null,
       "description_hash": "29f574e830bccf247aaf732b97ba6837ef4404c600d5316662f2e95d790e9f46",
@@ -5741,26 +5744,35 @@
         "text"
       ],
       "supported_parameters": [
+        "frequency_penalty",
         "include_reasoning",
+        "logit_bias",
         "logprobs",
         "max_tokens",
+        "presence_penalty",
         "reasoning",
         "reasoning_effort",
+        "repetition_penalty",
         "response_format",
+        "seed",
+        "stop",
         "structured_outputs",
+        "temperature",
         "tool_choice",
         "tools",
-        "top_logprobs"
+        "top_k",
+        "top_logprobs",
+        "top_p"
       ],
       "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000012",
-        "input_cache_read": "0.000000006"
+        "prompt": "0.00000021",
+        "completion": "0.0000011",
+        "input_cache_read": "0.0000000021"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "max_completion_tokens": 65536,
         "is_moderated": false
       },
       "tags": [],
@@ -6434,6 +6446,7 @@
       ],
       "supported_parameters": [
         "include_reasoning",
+        "max_completion_tokens",
         "max_tokens",
         "reasoning",
         "reasoning_effort",
@@ -8283,7 +8296,6 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
-        "logprobs",
         "max_tokens",
         "min_p",
         "presence_penalty",
@@ -8297,7 +8309,6 @@
         "tool_choice",
         "tools",
         "top_k",
-        "top_logprobs",
         "top_p"
       ],
       "pricing": {
@@ -8754,13 +8765,13 @@
       "id": "~deepseek/deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
       "created": 1789399150,
-      "prompt_price": 2e-8,
-      "completion_price": 1e-7,
+      "prompt_price": 1e-8,
+      "completion_price": 1.2e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
-      "last_updated": 1798047546492,
-      "last_updated_str": "2026-12-24 01:39:06 (Asia/Taipei)",
+      "last_updated": 1798064419982,
+      "last_updated_str": "2026-12-24 06:20:19 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -8798,14 +8809,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000002",
-        "completion": "0.0000001",
-        "input_cache_read": "0.000000018"
+        "prompt": "0.00000001",
+        "completion": "0.00000012",
+        "input_cache_read": "0.0000000006"
       },
       "canonical_slug": "~deepseek/deepseek-flash-latest",
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "max_completion_tokens": 4096,
         "is_moderated": false
       },
       "tags": [
@@ -8818,14 +8829,14 @@
       "id": "~deepseek/deepseek-flash-latest:tee",
       "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
       "created": 1789399150,
-      "prompt_price": 5.5e-7,
-      "completion_price": 0.0000014,
+      "prompt_price": 2.1e-7,
+      "completion_price": 0.0000011,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
-      "last_updated": 1796271913912,
-      "last_updated_str": "2026-12-03 12:25:13 (Asia/Taipei)",
-      "last_change_reason": "價格調降 📉",
+      "last_updated": 1798064419982,
+      "last_updated_str": "2026-12-24 06:20:19 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1796271913912,
       "expiration_date": null,
       "description_hash": "689d79bb7766d0999261e68d4ab20129a49970a494db4a9e6ff00584f80872a4",
@@ -8839,6 +8850,7 @@
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
+        "logit_bias",
         "logprobs",
         "max_tokens",
         "presence_penalty",
@@ -8857,14 +8869,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000055",
-        "completion": "0.0000014",
-        "input_cache_read": "0.000000077"
+        "prompt": "0.00000021",
+        "completion": "0.0000011",
+        "input_cache_read": "0.0000000021"
       },
       "canonical_slug": "~deepseek/deepseek-flash-latest",
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 393216,
+        "max_completion_tokens": 65536,
         "is_moderated": false
       },
       "tags": [
@@ -9849,6 +9861,7 @@
       ],
       "supported_parameters": [
         "include_reasoning",
+        "max_completion_tokens",
         "max_tokens",
         "reasoning",
         "reasoning_effort",
@@ -10698,6 +10711,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -14527,7 +14541,6 @@
         "logprobs",
         "max_tokens",
         "min_p",
-        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -16544,7 +16557,6 @@
         "max_completion_tokens",
         "max_tokens",
         "min_p",
-        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -16931,13 +16943,13 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "created": 1777000679,
-      "prompt_price": 8.0627e-7,
-      "completion_price": 0.0000015652,
+      "prompt_price": 6.7445e-7,
+      "completion_price": 0.000001551,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
-      "last_updated": 1798047546492,
-      "last_updated_str": "2026-12-24 01:39:06 (Asia/Taipei)",
+      "last_updated": 1798064419982,
+      "last_updated_str": "2026-12-24 06:20:19 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -16971,9 +16983,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000080627",
-        "completion": "0.0000015652",
-        "input_cache_read": "0.0000002"
+        "prompt": "0.00000067445",
+        "completion": "0.000001551",
+        "input_cache_read": "0.00000021"
       },
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
       "top_provider": {
@@ -17437,13 +17449,13 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "created": 1775227989,
-      "prompt_price": 7.5e-8,
-      "completion_price": 2.25e-7,
+      "prompt_price": 6.375e-8,
+      "completion_price": 1.9125e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
-      "last_updated": 1798022195807,
-      "last_updated_str": "2026-12-23 18:36:35 (Asia/Taipei)",
+      "last_updated": 1798064419982,
+      "last_updated_str": "2026-12-24 06:20:19 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17480,9 +17492,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.000000225",
-        "input_cache_read": "0.0000000375"
+        "prompt": "0.00000006375",
+        "completion": "0.00000019125",
+        "input_cache_read": "0.000000031875"
       },
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
       "top_provider": {
@@ -17633,7 +17645,6 @@
         "max_completion_tokens",
         "max_tokens",
         "min_p",
-        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
