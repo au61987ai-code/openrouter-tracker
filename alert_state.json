@@ -2,7 +2,7 @@
   "expiry_alerted": {
     "thinkingmachines/inkling-small:2026-12-24T00:00:00.000Z": 1797912094140
   },
-  "last_run_at": 1797996421401,
+  "last_run_at": 1798022195807,
   "price_state": {
     "mistralai/mistral-5-flash": "low",
     "mistralai/mistral-5-nano": "low",
@@ -13,16 +13,16 @@
     "qwen/qwen4-35b-a3b:tee": "low",
     "amazon/ergo-1.0": "high",
     "amazon/ergo-1.0:tee": "high",
-    "~moonshotai/kimi-pro-latest": "mid",
-    "thinkingmachines/inkling-2-mini": "low",
+    "~moonshotai/kimi-pro-latest": "high",
+    "thinkingmachines/inkling-2-mini": "mid",
     "thinkingmachines/inkling-2-mini:tee": "high",
     "radixark/daisyrose-27b": "low",
     "thinkingmachines/inkling-2-small": "low",
-    "moonshotai/kimi-k3.1-pro": "mid",
+    "moonshotai/kimi-k3.1-pro": "high",
     "minimax/minimax-m3.1-flash": "high",
     "deepseek/deepseek-v4.1-flash-1017": "mid",
     "reflection/beam-1.0-501b-a23b": "low",
-    "~deepseek/deepseek-pro-latest": "high",
+    "~deepseek/deepseek-pro-latest": "mid",
     "~deepseek/deepseek-flash-latest": "low",
     "~deepseek/deepseek-flash-latest:tee": "low",
     "deepseek/deepseek-v4.1-flash": "high",
@@ -31,7 +31,7 @@
     "z-ai/glm-5.3-flash": "high",
     "qwen/qwen3.8-27b": "high",
     "qwen/qwen3.8-27b:tee": "low",
-    "deepseek/deepseek-v4-pro-0813": "high",
+    "deepseek/deepseek-v4-pro-0813": "low",
     "nvidia/nemotron-3.5-lightning": "mid",
     "meta/muse-glimmer-30b": "high",
     "deepseek/deepseek-v4-flash-0731": "high",
@@ -45,7 +45,7 @@
     "deepseek/deepseek-v4-pro": "mid",
     "z-ai/glm-5.1": "mid",
     "z-ai/glm-5.1:tee": "high",
-    "google/gemma-4-26b-a4b-it": "low",
+    "google/gemma-4-26b-a4b-it": "mid",
     "google/gemma-4-26b-a4b-it:tee": "low",
     "google/gemma-4-31b-it": "high",
     "google/gemma-4-31b-it:tee": "low",
@@ -90,5 +90,5 @@
     }
   ],
   "version": 1,
-  "updated_at": 1797996421401
+  "updated_at": 1798022195807
 }
