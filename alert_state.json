@@ -2,11 +2,11 @@
   "expiry_alerted": {
     "thinkingmachines/inkling-small:2026-12-24T00:00:00.000Z": 1797912094140
   },
-  "last_run_at": 1798022195807,
+  "last_run_at": 1798047546492,
   "price_state": {
     "mistralai/mistral-5-flash": "low",
     "mistralai/mistral-5-nano": "low",
-    "juice/juice-1": "low",
+    "juice/juice-1": "high",
     "deepseek/deepseek-v4.1-flash-1214": "low",
     "deepseek/deepseek-v4.1-flash-1214:batch": "low",
     "qwen/qwen4-35b-a3b": "low",
@@ -19,7 +19,7 @@
     "radixark/daisyrose-27b": "low",
     "thinkingmachines/inkling-2-small": "low",
     "moonshotai/kimi-k3.1-pro": "high",
-    "minimax/minimax-m3.1-flash": "high",
+    "minimax/minimax-m3.1-flash": "low",
     "deepseek/deepseek-v4.1-flash-1017": "mid",
     "reflection/beam-1.0-501b-a23b": "low",
     "~deepseek/deepseek-pro-latest": "mid",
@@ -59,12 +59,12 @@
     "qwen/qwen3-vl-235b-a22b-instruct": "high",
     "qwen/qwen3-next-80b-a3b-instruct": "low",
     "qwen/qwen3-235b-a22b-2507": "high",
-    "google/gemma-3-4b-it": "low",
+    "google/gemma-3-4b-it": "high",
     "deepseek/deepseek-chat": "low",
     "z-ai/glm-5.3": "high",
     "openai/gpt-oss-120b": "high",
     "cognitivecomputations/dolphin-mistral-24b-venice-edition": "low",
-    "amazon/ergo-1.0:batch": "mid"
+    "amazon/ergo-1.0:batch": "high"
   },
   "regime_stopped": {},
   "stealth_entries": [
@@ -90,5 +90,5 @@
     }
   ],
   "version": 1,
-  "updated_at": 1798022195807
+  "updated_at": 1798047546492
 }
