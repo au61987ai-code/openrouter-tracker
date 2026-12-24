@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026-12-24T16:53:52.431Z",
-  "timestamp": 1798131232431,
+  "savedAt": "2026-12-24T21:42:18.386Z",
+  "timestamp": 1798148538386,
   "models": {
     "tencent/hy4.1-flash": {
       "id": "tencent/hy4.1-flash",
@@ -1127,12 +1127,12 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "created": 1797250980,
       "prompt_price": 2.5e-8,
-      "completion_price": 9.4e-8,
+      "completion_price": 1.5e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "last_updated": 1798131232431,
-      "last_updated_str": "2026-12-25 00:53:52 (Asia/Taipei)",
+      "last_updated": 1798148538386,
+      "last_updated_str": "2026-12-25 05:42:18 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797349731796,
       "expiration_date": null,
@@ -1167,7 +1167,7 @@
       ],
       "pricing": {
         "prompt": "0.000000025",
-        "completion": "0.000000094",
+        "completion": "0.00000015",
         "input_cache_read": "0.000000001"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -1758,8 +1758,8 @@
       },
       "canonical_slug": "minimax/minimax-m4-20261203",
       "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "context_length": 1000000,
+        "max_completion_tokens": 524288,
         "is_moderated": false
       },
       "tags": [],
@@ -8705,7 +8705,6 @@
         "logprobs",
         "max_tokens",
         "min_p",
-        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -10957,13 +10956,13 @@
       "id": "z-ai/glm-5.3",
       "name": "Z.ai: GLM 5.3",
       "created": 1787086655,
-      "prompt_price": 7.74e-8,
-      "completion_price": 0.000001554,
+      "prompt_price": 4.5e-7,
+      "completion_price": 0.000002,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
-      "last_updated": 1797872407654,
-      "last_updated_str": "2026-12-22 01:00:07 (Asia/Taipei)",
+      "last_updated": 1798148538386,
+      "last_updated_str": "2026-12-25 05:42:18 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -10999,9 +10998,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.0000000774",
-        "completion": "0.000001554",
-        "input_cache_read": "0.0000000765"
+        "prompt": "0.00000045",
+        "completion": "0.000002",
+        "input_cache_read": "0"
       },
       "canonical_slug": "z-ai/glm-5.3-20260816",
       "top_provider": {
@@ -11618,7 +11617,6 @@
         "logprobs",
         "max_tokens",
         "min_p",
-        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -13064,14 +13062,14 @@
       "id": "moonshotai/kimi-k3:tee",
       "name": "MoonshotAI: Kimi K3 (TEE)",
       "created": 1784215858,
-      "prompt_price": 0.00000185,
-      "completion_price": 0.0000095,
+      "prompt_price": 0.0000023,
+      "completion_price": 0.000012,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
-      "last_updated": 1797634515768,
-      "last_updated_str": "2026-12-19 06:55:15 (Asia/Taipei)",
-      "last_change_reason": "新模型上架",
+      "last_updated": 1798148538386,
+      "last_updated_str": "2026-12-25 05:42:18 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1797634515768,
       "expiration_date": null,
       "description_hash": "af7e8ee3e7f7fe6e3bec33cfd7a8fac9f1bba914d587b8ee0bd001159b4dff03",
@@ -13103,9 +13101,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000185",
-        "completion": "0.0000095",
-        "input_cache_read": "0.000000140045"
+        "prompt": "0.0000023",
+        "completion": "0.000012",
+        "input_cache_read": "0.00000017411"
       },
       "canonical_slug": "moonshotai/kimi-k3-20260715",
       "top_provider": {
@@ -16228,14 +16226,14 @@
       "id": "~moonshotai/kimi-latest:tee",
       "name": "MoonshotAI: Kimi Latest (TEE)",
       "created": 1777318428,
-      "prompt_price": 0.00000185,
-      "completion_price": 0.0000095,
+      "prompt_price": 0.0000023,
+      "completion_price": 0.000012,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "This model always redirects to the latest model in the Kimi family.",
-      "last_updated": 1797634515768,
-      "last_updated_str": "2026-12-19 06:55:15 (Asia/Taipei)",
-      "last_change_reason": "新模型上架",
+      "last_updated": 1798148538386,
+      "last_updated_str": "2026-12-25 05:42:18 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1797634515768,
       "expiration_date": null,
       "description_hash": "fea7f3f41beb0dc2e0747991ae87297376dc772b4a3f17073657e97224da59b0",
@@ -16267,9 +16265,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000185",
-        "completion": "0.0000095",
-        "input_cache_read": "0.000000140045"
+        "prompt": "0.0000023",
+        "completion": "0.000012",
+        "input_cache_read": "0.00000017411"
       },
       "canonical_slug": "~moonshotai/kimi-latest",
       "top_provider": {
@@ -17451,13 +17449,13 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "created": 1775227989,
-      "prompt_price": 7.5e-8,
-      "completion_price": 2.25e-7,
+      "prompt_price": 6.375e-8,
+      "completion_price": 1.9125e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
-      "last_updated": 1798104821840,
-      "last_updated_str": "2026-12-24 17:33:41 (Asia/Taipei)",
+      "last_updated": 1798148538386,
+      "last_updated_str": "2026-12-25 05:42:18 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17494,9 +17492,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.000000225",
-        "input_cache_read": "0.0000000375"
+        "prompt": "0.00000006375",
+        "completion": "0.00000019125",
+        "input_cache_read": "0.000000031875"
       },
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
       "top_provider": {

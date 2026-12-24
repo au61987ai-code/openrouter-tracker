@@ -2,7 +2,7 @@
   "expiry_alerted": {
     "thinkingmachines/inkling-small:2026-12-24T00:00:00.000Z": 1797912094140
   },
-  "last_run_at": 1798131232431,
+  "last_run_at": 1798148538386,
   "price_state": {
     "mistralai/mistral-5-flash": "low",
     "mistralai/mistral-5-nano": "low",
@@ -45,7 +45,7 @@
     "deepseek/deepseek-v4-pro": "mid",
     "z-ai/glm-5.1": "mid",
     "z-ai/glm-5.1:tee": "high",
-    "google/gemma-4-26b-a4b-it": "mid",
+    "google/gemma-4-26b-a4b-it": "low",
     "google/gemma-4-26b-a4b-it:tee": "low",
     "google/gemma-4-31b-it": "high",
     "google/gemma-4-31b-it:tee": "low",
@@ -91,5 +91,5 @@
     }
   ],
   "version": 1,
-  "updated_at": 1798131232431
+  "updated_at": 1798148538386
 }
