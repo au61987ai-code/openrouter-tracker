@@ -2,13 +2,13 @@
   "expiry_alerted": {
     "thinkingmachines/inkling-small:2026-12-24T00:00:00.000Z": 1797912094140
   },
-  "last_run_at": 1798064419982,
+  "last_run_at": 1798080531914,
   "price_state": {
     "mistralai/mistral-5-flash": "low",
     "mistralai/mistral-5-nano": "low",
     "juice/juice-1": "high",
     "deepseek/deepseek-v4.1-flash-1214": "low",
-    "deepseek/deepseek-v4.1-flash-1214:batch": "low",
+    "deepseek/deepseek-v4.1-flash-1214:batch": "mid",
     "qwen/qwen4-35b-a3b": "low",
     "qwen/qwen4-35b-a3b:tee": "low",
     "amazon/ergo-1.0": "high",
@@ -19,10 +19,10 @@
     "radixark/daisyrose-27b": "low",
     "thinkingmachines/inkling-2-small": "low",
     "moonshotai/kimi-k3.1-pro": "high",
-    "minimax/minimax-m3.1-flash": "low",
+    "minimax/minimax-m3.1-flash": "high",
     "deepseek/deepseek-v4.1-flash-1017": "mid",
     "reflection/beam-1.0-501b-a23b": "low",
-    "~deepseek/deepseek-pro-latest": "mid",
+    "~deepseek/deepseek-pro-latest": "high",
     "~deepseek/deepseek-flash-latest": "low",
     "~deepseek/deepseek-flash-latest:tee": "low",
     "deepseek/deepseek-v4.1-flash": "high",
@@ -31,7 +31,7 @@
     "z-ai/glm-5.3-flash": "high",
     "qwen/qwen3.8-27b": "high",
     "qwen/qwen3.8-27b:tee": "low",
-    "deepseek/deepseek-v4-pro-0813": "low",
+    "deepseek/deepseek-v4-pro-0813": "high",
     "nvidia/nemotron-3.5-lightning": "mid",
     "meta/muse-glimmer-30b": "high",
     "deepseek/deepseek-v4-flash-0731": "high",
@@ -42,7 +42,7 @@
     "qwen/qwen3.7-plus": "high",
     "qwen/qwen3.6-35b-a3b": "high",
     "qwen/qwen3.6-27b": "mid",
-    "deepseek/deepseek-v4-pro": "low",
+    "deepseek/deepseek-v4-pro": "high",
     "z-ai/glm-5.1": "mid",
     "z-ai/glm-5.1:tee": "high",
     "google/gemma-4-26b-a4b-it": "low",
@@ -50,7 +50,7 @@
     "google/gemma-4-31b-it": "high",
     "google/gemma-4-31b-it:tee": "low",
     "qwen/qwen3.5-9b": "mid",
-    "qwen/qwen3.5-35b-a3b": "high",
+    "qwen/qwen3.5-35b-a3b": "mid",
     "qwen/qwen3.5-27b:tee": "low",
     "qwen/qwen3.5-397b-a17b": "low",
     "moonshotai/kimi-k2.5": "high",
@@ -91,5 +91,5 @@
     }
   ],
   "version": 1,
-  "updated_at": 1798064419982
+  "updated_at": 1798080531914
 }

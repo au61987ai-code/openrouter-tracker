@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026-12-23T22:20:19.982Z",
-  "timestamp": 1798064419982,
+  "savedAt": "2026-12-24T02:48:51.914Z",
+  "timestamp": 1798080531914,
   "models": {
     "openai/gpt-6.2-cyber": {
       "id": "openai/gpt-6.2-cyber",
@@ -1005,13 +1005,13 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "created": 1797250980,
-      "prompt_price": 1e-8,
+      "prompt_price": 1.2e-8,
       "completion_price": 1.2e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "last_updated": 1798064419982,
-      "last_updated_str": "2026-12-24 06:20:19 (Asia/Taipei)",
+      "last_updated": 1798080531914,
+      "last_updated_str": "2026-12-24 10:48:51 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797284775543,
       "expiration_date": null,
@@ -1049,14 +1049,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000001",
+        "prompt": "0.000000012",
         "completion": "0.00000012",
-        "input_cache_read": "0.0000000006"
+        "input_cache_read": "0.00000001"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 4096,
+        "max_completion_tokens": 262144,
         "is_moderated": false
       },
       "tags": [],
@@ -1067,13 +1067,13 @@
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "created": 1797250980,
-      "prompt_price": 2.4e-8,
-      "completion_price": 8.8e-8,
+      "prompt_price": 3.5e-8,
+      "completion_price": 1.33e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "last_updated": 1798064419982,
-      "last_updated_str": "2026-12-24 06:20:19 (Asia/Taipei)",
+      "last_updated": 1798080531914,
+      "last_updated_str": "2026-12-24 10:48:51 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797349731796,
       "expiration_date": null,
@@ -1107,8 +1107,8 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000024",
-        "completion": "0.000000088",
+        "prompt": "0.000000035",
+        "completion": "0.000000133",
         "input_cache_read": "0.000000001"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -4257,15 +4257,13 @@
       "pricing": {
         "prompt": "0.0000001",
         "completion": "0.0000005",
-        "web_search": "0.0025",
-        "input_cache_read": "0.000000004",
-        "input_cache_write": "0.000000125"
+        "input_cache_read": "0.000000004"
       },
       "canonical_slug": "meta/muse-ember-20261109",
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
-        "is_moderated": true
+        "max_completion_tokens": 524288,
+        "is_moderated": false
       },
       "tags": [],
       "is_free": false,
@@ -5524,13 +5522,13 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "created": 1792379569,
-      "prompt_price": 7.5e-8,
-      "completion_price": 3e-7,
+      "prompt_price": 1.5e-7,
+      "completion_price": 6e-7,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
-      "last_updated": 1798047546492,
-      "last_updated_str": "2026-12-24 01:39:06 (Asia/Taipei)",
+      "last_updated": 1798080531914,
+      "last_updated_str": "2026-12-24 10:48:51 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1792689747898,
       "expiration_date": null,
@@ -5567,9 +5565,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000075",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015",
         "overrides": [
           {
             "utc_start": 1500,
@@ -5647,7 +5645,7 @@
       "pricing": {
         "prompt": "0.000000098",
         "completion": "0.000000294",
-        "input_cache_read": "0.00000000294"
+        "input_cache_read": "0.0000000029"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
       "top_provider": {
@@ -8296,6 +8294,7 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
+        "logprobs",
         "max_tokens",
         "min_p",
         "presence_penalty",
@@ -8309,6 +8308,7 @@
         "tool_choice",
         "tools",
         "top_k",
+        "top_logprobs",
         "top_p"
       ],
       "pricing": {
@@ -8623,13 +8623,13 @@
       "id": "~deepseek/deepseek-pro-latest",
       "name": "DeepSeek: DeepSeek Pro Latest",
       "created": 1789399174,
-      "prompt_price": 6.6e-7,
-      "completion_price": 0.00000198,
+      "prompt_price": 0.00000132,
+      "completion_price": 0.00000396,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
-      "last_updated": 1798022195807,
-      "last_updated_str": "2026-12-23 18:36:35 (Asia/Taipei)",
+      "last_updated": 1798080531914,
+      "last_updated_str": "2026-12-24 10:48:51 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -8664,9 +8664,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000066",
-        "completion": "0.00000198",
-        "input_cache_read": "0.000000022",
+        "prompt": "0.00000132",
+        "completion": "0.00000396",
+        "input_cache_read": "0.000000044",
         "overrides": [
           {
             "utc_days": [
@@ -8765,13 +8765,13 @@
       "id": "~deepseek/deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
       "created": 1789399150,
-      "prompt_price": 1e-8,
+      "prompt_price": 1.2e-8,
       "completion_price": 1.2e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
-      "last_updated": 1798064419982,
-      "last_updated_str": "2026-12-24 06:20:19 (Asia/Taipei)",
+      "last_updated": 1798080531914,
+      "last_updated_str": "2026-12-24 10:48:51 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -8809,14 +8809,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000001",
+        "prompt": "0.000000012",
         "completion": "0.00000012",
-        "input_cache_read": "0.0000000006"
+        "input_cache_read": "0.00000001"
       },
       "canonical_slug": "~deepseek/deepseek-flash-latest",
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 4096,
+        "max_completion_tokens": 262144,
         "is_moderated": false
       },
       "tags": [
@@ -10585,7 +10585,7 @@
       "pricing": {
         "prompt": "0.0000002156",
         "completion": "0.0000006468",
-        "input_cache_read": "0.00000000686"
+        "input_cache_read": "0.0000000069"
       },
       "canonical_slug": "deepseek/deepseek-v4-flash-vision-exp-20260821",
       "top_provider": {
@@ -11536,13 +11536,13 @@
       "id": "deepseek/deepseek-v4-pro-0813",
       "name": "DeepSeek: DeepSeek V4 Pro 0813",
       "created": 1786549364,
-      "prompt_price": 6.6e-7,
-      "completion_price": 0.00000198,
+      "prompt_price": 0.00000132,
+      "completion_price": 0.00000396,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
-      "last_updated": 1798022195807,
-      "last_updated_str": "2026-12-23 18:36:35 (Asia/Taipei)",
+      "last_updated": 1798080531914,
+      "last_updated_str": "2026-12-24 10:48:51 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -11577,9 +11577,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000066",
-        "completion": "0.00000198",
-        "input_cache_read": "0.000000022",
+        "prompt": "0.00000132",
+        "completion": "0.00000396",
+        "input_cache_read": "0.000000044",
         "overrides": [
           {
             "utc_days": [
@@ -14799,14 +14799,14 @@
       "id": "nvidia/nemotron-3-ultra-550b-a55b",
       "name": "NVIDIA: Nemotron 3 Ultra",
       "created": 1780551208,
-      "prompt_price": 3e-7,
-      "completion_price": 0.0000012,
+      "prompt_price": 2.5e-7,
+      "completion_price": 0.000002,
       "context_length": 262144,
       "modalities": "text->text",
       "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "價格調降 📉",
+      "last_updated": 1798080531914,
+      "last_updated_str": "2026-12-24 10:48:51 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
       "description_hash": "86dc7c185e9fc0f8e9a6d7c0d66daeffd5f81fc850e6d51239758ed193e95127",
@@ -14839,9 +14839,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000012",
-        "input_cache_read": "0.00000006"
+        "prompt": "0.00000025",
+        "completion": "0.000002",
+        "input_cache_read": "0.0000001"
       },
       "canonical_slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
       "top_provider": {
@@ -16943,13 +16943,13 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "created": 1777000679,
-      "prompt_price": 6.7445e-7,
-      "completion_price": 0.000001551,
+      "prompt_price": 8.9e-7,
+      "completion_price": 0.0000015016,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
-      "last_updated": 1798064419982,
-      "last_updated_str": "2026-12-24 06:20:19 (Asia/Taipei)",
+      "last_updated": 1798080531914,
+      "last_updated_str": "2026-12-24 10:48:51 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -16983,9 +16983,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000067445",
-        "completion": "0.000001551",
-        "input_cache_read": "0.00000021"
+        "prompt": "0.00000089",
+        "completion": "0.0000015016",
+        "input_cache_read": "0.0000002"
       },
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
       "top_provider": {
@@ -17339,13 +17339,13 @@
       "id": "z-ai/glm-5.1",
       "name": "Z.ai: GLM 5.1",
       "created": 1775578025,
-      "prompt_price": 0.00000125,
-      "completion_price": 0.000004,
+      "prompt_price": 9.66e-7,
+      "completion_price": 0.000003036,
       "context_length": 204800,
       "modalities": "text->text",
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
-      "last_updated": 1798047546492,
-      "last_updated_str": "2026-12-24 01:39:06 (Asia/Taipei)",
+      "last_updated": 1798080531914,
+      "last_updated_str": "2026-12-24 10:48:51 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17376,14 +17376,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000125",
-        "completion": "0.000004",
-        "input_cache_read": "0.0000002"
+        "prompt": "0.000000966",
+        "completion": "0.000003036",
+        "input_cache_read": "0.0000001794"
       },
       "canonical_slug": "z-ai/glm-5.1-20260406",
       "top_provider": {
-        "context_length": 202752,
-        "max_completion_tokens": 65535,
+        "context_length": 200000,
+        "max_completion_tokens": 128000,
         "is_moderated": false
       },
       "tags": [],
@@ -19112,13 +19112,13 @@
       "id": "qwen/qwen3.5-35b-a3b",
       "name": "Qwen: Qwen3.5-35B-A3B",
       "created": 1772053822,
-      "prompt_price": 1.5e-7,
+      "prompt_price": 1.4e-7,
       "completion_price": 0.000001,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model, achieving higher inference efficiency. Its overall...",
-      "last_updated": 1797996421401,
-      "last_updated_str": "2026-12-23 11:27:01 (Asia/Taipei)",
+      "last_updated": 1798080531914,
+      "last_updated_str": "2026-12-24 10:48:51 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -19153,14 +19153,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000015",
+        "prompt": "0.00000014",
         "completion": "0.000001",
         "input_cache_read": "0.00000005"
       },
       "canonical_slug": "qwen/qwen3.5-35b-a3b-20260224",
       "top_provider": {
         "context_length": 262144,
-        "max_completion_tokens": 235929,
+        "max_completion_tokens": 81920,
         "is_moderated": false
       },
       "tags": [],
