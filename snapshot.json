@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026-12-25T01:57:01.421Z",
-  "timestamp": 1798163821421,
+  "savedAt": "2026-12-25T08:23:28.774Z",
+  "timestamp": 1798187008774,
   "models": {
     "tencent/hy4.1-flash": {
       "id": "tencent/hy4.1-flash",
@@ -1064,13 +1064,13 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "created": 1797250980,
-      "prompt_price": 1e-8,
-      "completion_price": 1.2e-7,
+      "prompt_price": 2e-8,
+      "completion_price": 1e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "last_updated": 1798163821421,
-      "last_updated_str": "2026-12-25 09:57:01 (Asia/Taipei)",
+      "last_updated": 1798187008774,
+      "last_updated_str": "2026-12-25 16:23:28 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797284775543,
       "expiration_date": null,
@@ -1108,14 +1108,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000001",
-        "completion": "0.00000012",
-        "input_cache_read": "0.00000009"
+        "prompt": "0.00000002",
+        "completion": "0.0000001",
+        "input_cache_read": "0.000000018"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 262144,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "tags": [],
@@ -1126,13 +1126,13 @@
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "created": 1797250980,
-      "prompt_price": 2.5e-8,
-      "completion_price": 1.5e-7,
+      "prompt_price": 2.7e-8,
+      "completion_price": 1.59e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "last_updated": 1798148538386,
-      "last_updated_str": "2026-12-25 05:42:18 (Asia/Taipei)",
+      "last_updated": 1798187008774,
+      "last_updated_str": "2026-12-25 16:23:28 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797349731796,
       "expiration_date": null,
@@ -1166,8 +1166,8 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000025",
-        "completion": "0.00000015",
+        "prompt": "0.000000027",
+        "completion": "0.000000159",
         "input_cache_read": "0.000000001"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -4573,6 +4573,8 @@
         "reasoning",
         "repetition_penalty",
         "response_format",
+        "seed",
+        "stop",
         "structured_outputs",
         "temperature",
         "tool_choice",
@@ -4790,6 +4792,8 @@
         "reasoning",
         "repetition_penalty",
         "response_format",
+        "seed",
+        "stop",
         "structured_outputs",
         "temperature",
         "tool_choice",
@@ -8723,88 +8727,7 @@
       "pricing": {
         "prompt": "0.00000132",
         "completion": "0.00000396",
-        "input_cache_read": "0.000000044",
-        "overrides": [
-          {
-            "utc_days": [
-              "saturday",
-              "sunday"
-            ],
-            "prompt": "0.00000066",
-            "completion": "0.00000198",
-            "input_cache_read": "0.000000022"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 0,
-            "utc_end": 100,
-            "prompt": "0.00000066",
-            "completion": "0.00000198",
-            "input_cache_read": "0.000000022"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 100,
-            "utc_end": 400,
-            "prompt": "0.00000132",
-            "completion": "0.00000396",
-            "input_cache_read": "0.000000044"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 400,
-            "utc_end": 600,
-            "prompt": "0.00000066",
-            "completion": "0.00000198",
-            "input_cache_read": "0.000000022"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 600,
-            "utc_end": 1000,
-            "prompt": "0.00000132",
-            "completion": "0.00000396",
-            "input_cache_read": "0.000000044"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 1000,
-            "utc_end": 0,
-            "prompt": "0.00000066",
-            "completion": "0.00000198",
-            "input_cache_read": "0.000000022"
-          }
-        ]
+        "input_cache_read": "0.000000044"
       },
       "canonical_slug": "~deepseek/deepseek-pro-latest",
       "top_provider": {
@@ -8822,13 +8745,13 @@
       "id": "~deepseek/deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
       "created": 1789399150,
-      "prompt_price": 1e-8,
-      "completion_price": 1.2e-7,
+      "prompt_price": 2e-8,
+      "completion_price": 1e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
-      "last_updated": 1798163821421,
-      "last_updated_str": "2026-12-25 09:57:01 (Asia/Taipei)",
+      "last_updated": 1798187008774,
+      "last_updated_str": "2026-12-25 16:23:28 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -8866,14 +8789,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000001",
-        "completion": "0.00000012",
-        "input_cache_read": "0.00000009"
+        "prompt": "0.00000002",
+        "completion": "0.0000001",
+        "input_cache_read": "0.000000018"
       },
       "canonical_slug": "~deepseek/deepseek-flash-latest",
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 262144,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "tags": [
@@ -9392,7 +9315,7 @@
       "pricing": {
         "prompt": "0.000002",
         "completion": "0.000006",
-        "web_search": "0.01",
+        "web_search": "0.007",
         "input_cache_read": "0.00000025"
       },
       "canonical_slug": "sakana/fugu-max-20260911",
@@ -11635,88 +11558,7 @@
       "pricing": {
         "prompt": "0.00000132",
         "completion": "0.00000396",
-        "input_cache_read": "0.000000044",
-        "overrides": [
-          {
-            "utc_days": [
-              "saturday",
-              "sunday"
-            ],
-            "prompt": "0.00000066",
-            "completion": "0.00000198",
-            "input_cache_read": "0.000000022"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 0,
-            "utc_end": 100,
-            "prompt": "0.00000066",
-            "completion": "0.00000198",
-            "input_cache_read": "0.000000022"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 100,
-            "utc_end": 400,
-            "prompt": "0.00000132",
-            "completion": "0.00000396",
-            "input_cache_read": "0.000000044"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 400,
-            "utc_end": 600,
-            "prompt": "0.00000066",
-            "completion": "0.00000198",
-            "input_cache_read": "0.000000022"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 600,
-            "utc_end": 1000,
-            "prompt": "0.00000132",
-            "completion": "0.00000396",
-            "input_cache_read": "0.000000044"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 1000,
-            "utc_end": 0,
-            "prompt": "0.00000066",
-            "completion": "0.00000198",
-            "input_cache_read": "0.000000022"
-          }
-        ]
+        "input_cache_read": "0.000000044"
       },
       "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
       "top_provider": {
@@ -12040,6 +11882,8 @@
         "reasoning_effort",
         "repetition_penalty",
         "response_format",
+        "seed",
+        "stop",
         "structured_outputs",
         "temperature",
         "tool_choice",
@@ -17449,13 +17293,13 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "created": 1775227989,
-      "prompt_price": 6.375e-8,
-      "completion_price": 1.9125e-7,
+      "prompt_price": 7.5e-8,
+      "completion_price": 2.25e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
-      "last_updated": 1798148538386,
-      "last_updated_str": "2026-12-25 05:42:18 (Asia/Taipei)",
+      "last_updated": 1798187008774,
+      "last_updated_str": "2026-12-25 16:23:28 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17492,9 +17336,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000006375",
-        "completion": "0.00000019125",
-        "input_cache_read": "0.000000031875"
+        "prompt": "0.000000075",
+        "completion": "0.000000225",
+        "input_cache_read": "0.0000000375"
       },
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
       "top_provider": {
@@ -17618,14 +17462,14 @@
       "id": "google/gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
       "created": 1775148486,
-      "prompt_price": 2e-7,
-      "completion_price": 4e-7,
+      "prompt_price": 6.9e-8,
+      "completion_price": 1.15e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "價格調漲 📈",
+      "last_updated": 1798187008774,
+      "last_updated_str": "2026-12-25 16:23:28 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
       "description_hash": "c9416f827182d7286f99a29bcf7014ca54112d62e556467db879ceeebb52de32",
@@ -17660,8 +17504,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.0000002",
-        "completion": "0.0000004"
+        "prompt": "0.000000069",
+        "completion": "0.000000115",
+        "input_cache_read": "0.000000034"
       },
       "canonical_slug": "google/gemma-4-31b-it-20260402",
       "top_provider": {

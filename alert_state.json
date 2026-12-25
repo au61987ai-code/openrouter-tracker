@@ -2,13 +2,13 @@
   "expiry_alerted": {
     "thinkingmachines/inkling-small:2026-12-24T00:00:00.000Z": 1797912094140
   },
-  "last_run_at": 1798163821421,
+  "last_run_at": 1798187008774,
   "price_state": {
     "mistralai/mistral-5-flash": "low",
     "mistralai/mistral-5-nano": "low",
     "juice/juice-1": "high",
-    "deepseek/deepseek-v4.1-flash-1214": "low",
-    "deepseek/deepseek-v4.1-flash-1214:batch": "low",
+    "deepseek/deepseek-v4.1-flash-1214": "mid",
+    "deepseek/deepseek-v4.1-flash-1214:batch": "mid",
     "qwen/qwen4-35b-a3b": "low",
     "qwen/qwen4-35b-a3b:tee": "low",
     "amazon/ergo-1.0": "high",
@@ -23,7 +23,7 @@
     "deepseek/deepseek-v4.1-flash-1017": "mid",
     "reflection/beam-1.0-501b-a23b": "low",
     "~deepseek/deepseek-pro-latest": "high",
-    "~deepseek/deepseek-flash-latest": "low",
+    "~deepseek/deepseek-flash-latest": "mid",
     "~deepseek/deepseek-flash-latest:tee": "low",
     "deepseek/deepseek-v4.1-flash": "high",
     "~z-ai/glm-flash-latest": "high",
@@ -45,9 +45,9 @@
     "deepseek/deepseek-v4-pro": "high",
     "z-ai/glm-5.1": "low",
     "z-ai/glm-5.1:tee": "high",
-    "google/gemma-4-26b-a4b-it": "low",
+    "google/gemma-4-26b-a4b-it": "mid",
     "google/gemma-4-26b-a4b-it:tee": "low",
-    "google/gemma-4-31b-it": "high",
+    "google/gemma-4-31b-it": "low",
     "google/gemma-4-31b-it:tee": "low",
     "qwen/qwen3.5-9b": "mid",
     "qwen/qwen3.5-35b-a3b": "mid",
@@ -91,5 +91,5 @@
     }
   ],
   "version": 1,
-  "updated_at": 1798163821421
+  "updated_at": 1798187008774
 }
