@@ -1,7 +1,62 @@
 {
-  "savedAt": "2026-12-25T08:23:28.774Z",
-  "timestamp": 1798187008774,
+  "savedAt": "2026-12-25T15:51:32.895Z",
+  "timestamp": 1798213892895,
   "models": {
+    "moonshotai/kimi-k3.2-flash": {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "name": "MoonshotAI: Kimi K3.2 Flash",
+      "created": 1798207066,
+      "prompt_price": 3e-7,
+      "completion_price": 0.0000012,
+      "context_length": 1048576,
+      "modalities": "text+image+video->text",
+      "description": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensitive work...",
+      "last_updated": 1798213892895,
+      "last_updated_str": "2026-12-25 23:51:32 (Asia/Taipei)",
+      "last_change_reason": "new_model",
+      "first_seen": 1798213892895,
+      "expiration_date": null,
+      "description_hash": "56e2ccfb02f09d0b16b44238d631f63ab552a7e4a14604869ec0c11f4ddbe693",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ],
+      "pricing": {
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "input_cache_read": "0.000000006"
+      },
+      "canonical_slug": "moonshotai/kimi-k3.2-flash-20261221",
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      },
+      "tags": [],
+      "is_free": false,
+      "provider": "moonshotai"
+    },
     "tencent/hy4.1-flash": {
       "id": "tencent/hy4.1-flash",
       "name": "Tencent: Hy4.1 flash",
@@ -1064,13 +1119,13 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "created": 1797250980,
-      "prompt_price": 2e-8,
-      "completion_price": 1e-7,
+      "prompt_price": 1.3e-8,
+      "completion_price": 2.1e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "last_updated": 1798187008774,
-      "last_updated_str": "2026-12-25 16:23:28 (Asia/Taipei)",
+      "last_updated": 1798213892895,
+      "last_updated_str": "2026-12-25 23:51:32 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797284775543,
       "expiration_date": null,
@@ -1108,14 +1163,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000002",
-        "completion": "0.0000001",
-        "input_cache_read": "0.000000018"
+        "prompt": "0.000000013",
+        "completion": "0.00000021",
+        "input_cache_read": "0.000000006"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "max_completion_tokens": 262144,
         "is_moderated": false
       },
       "tags": [],
@@ -5584,13 +5639,13 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "created": 1792379569,
-      "prompt_price": 1.5e-7,
-      "completion_price": 6e-7,
+      "prompt_price": 7.5e-8,
+      "completion_price": 3e-7,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
-      "last_updated": 1798163821421,
-      "last_updated_str": "2026-12-25 09:57:01 (Asia/Taipei)",
+      "last_updated": 1798213892895,
+      "last_updated_str": "2026-12-25 23:51:32 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1792689747898,
       "expiration_date": null,
@@ -5627,9 +5682,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075",
         "overrides": [
           {
             "utc_start": 1500,
@@ -8745,13 +8800,13 @@
       "id": "~deepseek/deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
       "created": 1789399150,
-      "prompt_price": 2e-8,
-      "completion_price": 1e-7,
+      "prompt_price": 1.3e-8,
+      "completion_price": 2.1e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
-      "last_updated": 1798187008774,
-      "last_updated_str": "2026-12-25 16:23:28 (Asia/Taipei)",
+      "last_updated": 1798213892895,
+      "last_updated_str": "2026-12-25 23:51:32 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -8789,14 +8844,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000002",
-        "completion": "0.0000001",
-        "input_cache_read": "0.000000018"
+        "prompt": "0.000000013",
+        "completion": "0.00000021",
+        "input_cache_read": "0.000000006"
       },
       "canonical_slug": "~deepseek/deepseek-flash-latest",
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "max_completion_tokens": 262144,
         "is_moderated": false
       },
       "tags": [
@@ -12339,6 +12394,7 @@
         "text"
       ],
       "supported_parameters": [
+        "frequency_penalty",
         "include_reasoning",
         "logprobs",
         "max_tokens",
@@ -12346,9 +12402,11 @@
         "reasoning",
         "response_format",
         "seed",
+        "stop",
         "temperature",
         "tool_choice",
         "tools",
+        "top_k",
         "top_logprobs",
         "top_p"
       ],
@@ -12377,7 +12435,7 @@
       "canonical_slug": "qwen/qwen3.7-flash-20260727",
       "top_provider": {
         "context_length": 1000000,
-        "max_completion_tokens": 65536,
+        "max_completion_tokens": 131072,
         "is_moderated": false
       },
       "tags": [],
@@ -16286,12 +16344,14 @@
       "pricing": {
         "prompt": "0.0000003",
         "completion": "0.0000018",
+        "input_cache_read": "0.00000003",
         "input_cache_write": "0.000000375",
         "overrides": [
           {
             "min_prompt_tokens": 256000,
             "prompt": "0.000000375",
             "completion": "0.00000225",
+            "input_cache_read": "0.0000000375",
             "input_cache_write": "0.00000046875"
           }
         ]
@@ -16350,12 +16410,14 @@
       "pricing": {
         "prompt": "0.0000001875",
         "completion": "0.000001125",
+        "input_cache_read": "0.00000001875",
         "input_cache_write": "0.000000234375",
         "overrides": [
           {
             "min_prompt_tokens": 256000,
             "prompt": "0.00000075",
             "completion": "0.000003",
+            "input_cache_read": "0.000000075",
             "input_cache_write": "0.0000009375"
           }
         ]
@@ -17671,12 +17733,14 @@
       "pricing": {
         "prompt": "0.000000325",
         "completion": "0.00000195",
+        "input_cache_read": "0.0000000325",
         "input_cache_write": "0.00000040625",
         "overrides": [
           {
             "min_prompt_tokens": 256000,
             "prompt": "0.0000013",
             "completion": "0.0000039",
+            "input_cache_read": "0.00000013",
             "input_cache_write": "0.000001625"
           }
         ]
