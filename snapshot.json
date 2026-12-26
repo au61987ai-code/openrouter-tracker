@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026-12-26T18:29:50.883Z",
-  "timestamp": 1798309790883,
+  "savedAt": "2026-12-26T22:15:18.826Z",
+  "timestamp": 1798323318826,
   "models": {
     "moonshotai/kimi-k3.2-flash": {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -2104,13 +2104,13 @@
       "id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
       "created": 1796147413,
-      "prompt_price": 5e-7,
-      "completion_price": 0.000001286,
+      "prompt_price": 4.77e-7,
+      "completion_price": 0.000001427,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
-      "last_updated": 1798309790883,
-      "last_updated_str": "2026-12-27 02:29:50 (Asia/Taipei)",
+      "last_updated": 1798323318826,
+      "last_updated_str": "2026-12-27 06:15:18 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797644728316,
       "expiration_date": null,
@@ -2142,8 +2142,8 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.0000005",
-        "completion": "0.000001286",
+        "prompt": "0.000000477",
+        "completion": "0.000001427",
         "input_cache_read": "0.000000015"
       },
       "canonical_slug": "amazon/ergo-1.0-20261201",
@@ -5789,13 +5789,13 @@
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "created": 1792225624,
-      "prompt_price": 4.5e-8,
-      "completion_price": 2.5e-7,
+      "prompt_price": 4e-8,
+      "completion_price": 3e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
-      "last_updated": 1798246090410,
-      "last_updated_str": "2026-12-26 08:48:10 (Asia/Taipei)",
+      "last_updated": 1798323318826,
+      "last_updated_str": "2026-12-27 06:15:18 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1792234752847,
       "expiration_date": null,
@@ -5833,9 +5833,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000045",
-        "completion": "0.00000025",
-        "input_cache_read": "0.0000000025"
+        "prompt": "0.00000004",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000111"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
       "top_provider": {
@@ -5913,13 +5913,13 @@
       "id": "deepseek/deepseek-v4.1-flash-1017:tee",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
       "created": 1792225624,
-      "prompt_price": 2.1e-7,
-      "completion_price": 0.0000011,
+      "prompt_price": 3e-7,
+      "completion_price": 0.0000012,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
-      "last_updated": 1798064419982,
-      "last_updated_str": "2026-12-24 06:20:19 (Asia/Taipei)",
+      "last_updated": 1798323318826,
+      "last_updated_str": "2026-12-27 06:15:18 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1796271913912,
       "expiration_date": null,
@@ -5932,35 +5932,26 @@
         "text"
       ],
       "supported_parameters": [
-        "frequency_penalty",
         "include_reasoning",
-        "logit_bias",
         "logprobs",
         "max_tokens",
-        "presence_penalty",
         "reasoning",
         "reasoning_effort",
-        "repetition_penalty",
         "response_format",
-        "seed",
-        "stop",
         "structured_outputs",
-        "temperature",
         "tool_choice",
         "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
+        "top_logprobs"
       ],
       "pricing": {
-        "prompt": "0.00000021",
-        "completion": "0.0000011",
-        "input_cache_read": "0.0000000021"
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "input_cache_read": "0.000000006"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 65536,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "tags": [],
@@ -13032,63 +13023,6 @@
       "is_free": false,
       "provider": "moonshotai"
     },
-    "moonshotai/kimi-k3:tee": {
-      "id": "moonshotai/kimi-k3:tee",
-      "name": "MoonshotAI: Kimi K3 (TEE)",
-      "created": 1784215858,
-      "prompt_price": 0.0000023,
-      "completion_price": 0.000012,
-      "context_length": 1048576,
-      "modalities": "text+image+video->text",
-      "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
-      "last_updated": 1798148538386,
-      "last_updated_str": "2026-12-25 05:42:18 (Asia/Taipei)",
-      "last_change_reason": "price_change",
-      "first_seen": 1797634515768,
-      "expiration_date": null,
-      "description_hash": "af7e8ee3e7f7fe6e3bec33cfd7a8fac9f1bba914d587b8ee0bd001159b4dff03",
-      "input_modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "pricing": {
-        "prompt": "0.0000023",
-        "completion": "0.000012",
-        "input_cache_read": "0.00000017411"
-      },
-      "canonical_slug": "moonshotai/kimi-k3-20260715",
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 65535,
-        "is_moderated": false
-      },
-      "tags": [],
-      "is_free": false,
-      "provider": "moonshotai"
-    },
     "meta/muse-spark-1.1": {
       "id": "meta/muse-spark-1.1",
       "name": "Meta: Muse Spark 1.1",
@@ -16188,65 +16122,6 @@
       "top_provider": {
         "context_length": 1048576,
         "max_completion_tokens": 943718,
-        "is_moderated": false
-      },
-      "tags": [
-        "alias"
-      ],
-      "is_free": false,
-      "provider": "moonshotai"
-    },
-    "~moonshotai/kimi-latest:tee": {
-      "id": "~moonshotai/kimi-latest:tee",
-      "name": "MoonshotAI: Kimi Latest (TEE)",
-      "created": 1777318428,
-      "prompt_price": 0.0000023,
-      "completion_price": 0.000012,
-      "context_length": 1048576,
-      "modalities": "text+image+video->text",
-      "description": "This model always redirects to the latest model in the Kimi family.",
-      "last_updated": 1798148538386,
-      "last_updated_str": "2026-12-25 05:42:18 (Asia/Taipei)",
-      "last_change_reason": "price_change",
-      "first_seen": 1797634515768,
-      "expiration_date": null,
-      "description_hash": "fea7f3f41beb0dc2e0747991ae87297376dc772b4a3f17073657e97224da59b0",
-      "input_modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "pricing": {
-        "prompt": "0.0000023",
-        "completion": "0.000012",
-        "input_cache_read": "0.00000017411"
-      },
-      "canonical_slug": "~moonshotai/kimi-latest",
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 65535,
         "is_moderated": false
       },
       "tags": [
@@ -22376,7 +22251,7 @@
       "canonical_slug": "qwen/qwen3-vl-30b-a3b-instruct",
       "top_provider": {
         "context_length": 262144,
-        "max_completion_tokens": 65536,
+        "max_completion_tokens": 16384,
         "is_moderated": false
       },
       "tags": [],
