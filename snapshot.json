@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026-12-26T06:49:21.923Z",
-  "timestamp": 1798267761923,
+  "savedAt": "2026-12-26T13:50:42.299Z",
+  "timestamp": 1798293042299,
   "models": {
     "moonshotai/kimi-k3.2-flash": {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -1238,13 +1238,13 @@
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "created": 1797250980,
-      "prompt_price": 2.6e-8,
-      "completion_price": 1.51e-7,
+      "prompt_price": 2.7e-8,
+      "completion_price": 1.6e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "last_updated": 1798267761923,
-      "last_updated_str": "2026-12-26 14:49:21 (Asia/Taipei)",
+      "last_updated": 1798293042299,
+      "last_updated_str": "2026-12-26 21:50:42 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797349731796,
       "expiration_date": null,
@@ -1278,8 +1278,8 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000026",
-        "completion": "0.000000151",
+        "prompt": "0.000000027",
+        "completion": "0.00000016",
         "input_cache_read": "0.000000001"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -9443,13 +9443,13 @@
       "id": "deepseek/deepseek-v4.1-flash",
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "created": 1789021285,
-      "prompt_price": 1.3e-7,
-      "completion_price": 5.9e-7,
+      "prompt_price": 5e-8,
+      "completion_price": 2.4e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
-      "last_updated": 1798267761923,
-      "last_updated_str": "2026-12-26 14:49:21 (Asia/Taipei)",
+      "last_updated": 1798293042299,
+      "last_updated_str": "2026-12-26 21:50:42 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -9485,9 +9485,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000013",
-        "completion": "0.00000059",
-        "input_cache_read": "0.000000002"
+        "prompt": "0.00000005",
+        "completion": "0.00000024",
+        "input_cache_read": "0.000000018"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20260910",
       "top_provider": {
@@ -16926,7 +16926,6 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
-        "logprobs",
         "max_completion_tokens",
         "max_tokens",
         "min_p",
@@ -16943,7 +16942,6 @@
         "tool_choice",
         "tools",
         "top_k",
-        "top_logprobs",
         "top_p"
       ],
       "pricing": {
@@ -23433,14 +23431,14 @@
       "id": "qwen/qwen3-30b-a3b-instruct-2507",
       "name": "Qwen: Qwen3 30B A3B Instruct 2507",
       "created": 1753806965,
-      "prompt_price": 1e-7,
+      "prompt_price": 9e-8,
       "completion_price": 3e-7,
       "context_length": 262144,
       "modalities": "text->text",
       "description": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference. It operates in non-thinking mode and is designed for high-quality instruction following, multilingual understanding, and...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "價格調漲 📈",
+      "last_updated": 1798293042299,
+      "last_updated_str": "2026-12-26 21:50:42 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
       "description_hash": "4ac03769ed0e73794eb3a8eb8b37e7ab4cfa372d5f4d4c120d689267edfada67",
@@ -23467,9 +23465,8 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.0000001",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000001"
+        "prompt": "0.00000009",
+        "completion": "0.0000003"
       },
       "canonical_slug": "qwen/qwen3-30b-a3b-instruct-2507",
       "top_provider": {
