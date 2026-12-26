@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026-12-26T00:48:10.410Z",
-  "timestamp": 1798246090410,
+  "savedAt": "2026-12-26T06:49:21.923Z",
+  "timestamp": 1798267761923,
   "models": {
     "moonshotai/kimi-k3.2-flash": {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -104,6 +104,63 @@
         "prompt": "0.000000035",
         "completion": "0.0000001405",
         "input_cache_read": "0.0000000015"
+      },
+      "canonical_slug": "tencent/hy4.1-flash-20261224",
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 65536,
+        "is_moderated": false
+      },
+      "tags": [],
+      "is_free": false,
+      "provider": "tencent"
+    },
+    "tencent/hy4.1-flash:tee": {
+      "id": "tencent/hy4.1-flash:tee",
+      "name": "Tencent: Hy4.1 flash (TEE)",
+      "created": 1798084902,
+      "prompt_price": 1.5e-7,
+      "completion_price": 6e-7,
+      "context_length": 1048576,
+      "modalities": "text+image->text",
+      "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-token...",
+      "last_updated": 1798267761923,
+      "last_updated_str": "2026-12-26 14:49:21 (Asia/Taipei)",
+      "last_change_reason": "new_model",
+      "first_seen": 1798267761923,
+      "expiration_date": null,
+      "description_hash": "bc0c2df8eb5ef679340113c0d6f9a8912da158fed37f50afb84d828a0698fb80",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "pricing": {
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015"
       },
       "canonical_slug": "tencent/hy4.1-flash-20261224",
       "top_provider": {
@@ -1181,13 +1238,13 @@
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "created": 1797250980,
-      "prompt_price": 2.7e-8,
-      "completion_price": 1.63e-7,
+      "prompt_price": 2.6e-8,
+      "completion_price": 1.51e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "last_updated": 1798246090410,
-      "last_updated_str": "2026-12-26 08:48:10 (Asia/Taipei)",
+      "last_updated": 1798267761923,
+      "last_updated_str": "2026-12-26 14:49:21 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797349731796,
       "expiration_date": null,
@@ -1221,8 +1278,8 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000027",
-        "completion": "0.000000163",
+        "prompt": "0.000000026",
+        "completion": "0.000000151",
         "input_cache_read": "0.000000001"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -5639,13 +5696,13 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "created": 1792379569,
-      "prompt_price": 7.5e-8,
-      "completion_price": 3e-7,
+      "prompt_price": 1.5e-7,
+      "completion_price": 6e-7,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
-      "last_updated": 1798213892895,
-      "last_updated_str": "2026-12-25 23:51:32 (Asia/Taipei)",
+      "last_updated": 1798267761923,
+      "last_updated_str": "2026-12-26 14:49:21 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1792689747898,
       "expiration_date": null,
@@ -5682,9 +5739,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000075",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015",
         "overrides": [
           {
             "utc_start": 1500,
@@ -9386,13 +9443,13 @@
       "id": "deepseek/deepseek-v4.1-flash",
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "created": 1789021285,
-      "prompt_price": 5e-8,
-      "completion_price": 2.4e-7,
+      "prompt_price": 1.3e-7,
+      "completion_price": 5.9e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
-      "last_updated": 1798232270679,
-      "last_updated_str": "2026-12-26 04:57:50 (Asia/Taipei)",
+      "last_updated": 1798267761923,
+      "last_updated_str": "2026-12-26 14:49:21 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -9428,9 +9485,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000005",
-        "completion": "0.00000024",
-        "input_cache_read": "0.000000018"
+        "prompt": "0.00000013",
+        "completion": "0.00000059",
+        "input_cache_read": "0.000000002"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20260910",
       "top_provider": {
@@ -16869,6 +16926,7 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
+        "logprobs",
         "max_completion_tokens",
         "max_tokens",
         "min_p",
@@ -16885,6 +16943,7 @@
         "tool_choice",
         "tools",
         "top_k",
+        "top_logprobs",
         "top_p"
       ],
       "pricing": {
@@ -17523,13 +17582,13 @@
       "id": "google/gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
       "created": 1775148486,
-      "prompt_price": 8.9e-8,
-      "completion_price": 1.48e-7,
+      "prompt_price": 6.9e-8,
+      "completion_price": 1.16e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
-      "last_updated": 1798232270679,
-      "last_updated_str": "2026-12-26 04:57:50 (Asia/Taipei)",
+      "last_updated": 1798267761923,
+      "last_updated_str": "2026-12-26 14:49:21 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17565,9 +17624,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000089",
-        "completion": "0.000000148",
-        "input_cache_read": "0.000000044"
+        "prompt": "0.000000069",
+        "completion": "0.000000116",
+        "input_cache_read": "0.000000034"
       },
       "canonical_slug": "google/gemma-4-31b-it-20260402",
       "top_provider": {
