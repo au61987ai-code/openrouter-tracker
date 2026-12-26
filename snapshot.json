@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026-12-25T20:57:50.679Z",
-  "timestamp": 1798232270679,
+  "savedAt": "2026-12-26T00:48:10.410Z",
+  "timestamp": 1798246090410,
   "models": {
     "moonshotai/kimi-k3.2-flash": {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -1181,13 +1181,13 @@
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "created": 1797250980,
-      "prompt_price": 3e-8,
-      "completion_price": 1.76e-7,
+      "prompt_price": 2.7e-8,
+      "completion_price": 1.63e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "last_updated": 1798232270679,
-      "last_updated_str": "2026-12-26 04:57:50 (Asia/Taipei)",
+      "last_updated": 1798246090410,
+      "last_updated_str": "2026-12-26 08:48:10 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797349731796,
       "expiration_date": null,
@@ -1221,8 +1221,8 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000003",
-        "completion": "0.000000176",
+        "prompt": "0.000000027",
+        "completion": "0.000000163",
         "input_cache_read": "0.000000001"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -5716,13 +5716,13 @@
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "created": 1792225624,
-      "prompt_price": 4e-8,
-      "completion_price": 3e-7,
+      "prompt_price": 4.5e-8,
+      "completion_price": 2.5e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
-      "last_updated": 1798232270679,
-      "last_updated_str": "2026-12-26 04:57:50 (Asia/Taipei)",
+      "last_updated": 1798246090410,
+      "last_updated_str": "2026-12-26 08:48:10 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1792234752847,
       "expiration_date": null,
@@ -5760,9 +5760,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000004",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000111"
+        "prompt": "0.000000045",
+        "completion": "0.00000025",
+        "input_cache_read": "0.0000000025"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
       "top_provider": {
@@ -5979,7 +5979,6 @@
         "logit_bias",
         "logprobs",
         "max_tokens",
-        "min_p",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -19788,14 +19787,14 @@
       "id": "qwen/qwen3.5-397b-a17b",
       "name": "Qwen: Qwen3.5 397B A17B",
       "created": 1771223018,
-      "prompt_price": 4.5e-7,
-      "completion_price": 0.000003,
+      "prompt_price": 5e-7,
+      "completion_price": 0.0000036,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. It delivers...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "價格調降 📉",
+      "last_updated": 1798246090410,
+      "last_updated_str": "2026-12-26 08:48:10 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
       "description_hash": "8170e75e8b3a8f27ae500eb346a194f79f8ef90a900d48412996dd4679afe063",
@@ -19829,14 +19828,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000045",
-        "completion": "0.000003",
-        "input_cache_read": "0.00000022"
+        "prompt": "0.0000005",
+        "completion": "0.0000036",
+        "input_cache_read": "0.0000003"
       },
       "canonical_slug": "qwen/qwen3.5-397b-a17b-20260216",
       "top_provider": {
         "context_length": 262144,
-        "max_completion_tokens": 81920,
+        "max_completion_tokens": 235929,
         "is_moderated": false
       },
       "tags": [],

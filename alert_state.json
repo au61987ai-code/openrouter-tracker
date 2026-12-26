@@ -1,8 +1,13 @@
 {
   "expiry_alerted": {
-    "thinkingmachines/inkling-small:2026-12-24T00:00:00.000Z": 1797912094140
+    "thinkingmachines/inkling-small:2026-12-24T00:00:00.000Z": 1797912094140,
+    "google/gemini-3.1-flash-lite-preview:2026-12-28T00:00:00.000Z": 1798246090410,
+    "google/gemini-3.1-flash-image-preview:2026-12-28T00:00:00.000Z": 1798246090410,
+    "google/gemini-3-pro-image-preview:2026-12-28T00:00:00.000Z": 1798246090410,
+    "anthropic/claude-opus-4.1:batch:2026-12-28T00:00:00.000Z": 1798246090410,
+    "google/gemini-2.5-pro-preview:2026-12-28T00:00:00.000Z": 1798246090410
   },
-  "last_run_at": 1798232270679,
+  "last_run_at": 1798246090410,
   "price_state": {
     "mistralai/mistral-5-flash": "low",
     "mistralai/mistral-5-nano": "low",
@@ -20,7 +25,7 @@
     "thinkingmachines/inkling-2-small": "low",
     "moonshotai/kimi-k3.1-pro": "high",
     "minimax/minimax-m3.1-flash": "low",
-    "deepseek/deepseek-v4.1-flash-1017": "low",
+    "deepseek/deepseek-v4.1-flash-1017": "mid",
     "reflection/beam-1.0-501b-a23b": "low",
     "~deepseek/deepseek-pro-latest": "high",
     "~deepseek/deepseek-flash-latest": "mid",
@@ -52,7 +57,7 @@
     "qwen/qwen3.5-9b": "mid",
     "qwen/qwen3.5-35b-a3b": "mid",
     "qwen/qwen3.5-27b:tee": "low",
-    "qwen/qwen3.5-397b-a17b": "low",
+    "qwen/qwen3.5-397b-a17b": "mid",
     "moonshotai/kimi-k2.5": "high",
     "z-ai/glm-4.7": "low",
     "deepseek/deepseek-v3.2": "low",
@@ -91,5 +96,5 @@
     }
   ],
   "version": 1,
-  "updated_at": 1798232270679
+  "updated_at": 1798246090410
 }
