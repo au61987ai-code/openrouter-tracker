@@ -7,13 +7,13 @@
     "anthropic/claude-opus-4.1:batch:2026-12-28T00:00:00.000Z": 1798246090410,
     "google/gemini-2.5-pro-preview:2026-12-28T00:00:00.000Z": 1798246090410
   },
-  "last_run_at": 1798293042299,
+  "last_run_at": 1798309790883,
   "price_state": {
     "mistralai/mistral-5-flash": "low",
     "mistralai/mistral-5-nano": "low",
     "juice/juice-1": "high",
     "deepseek/deepseek-v4.1-flash-1214": "mid",
-    "deepseek/deepseek-v4.1-flash-1214:batch": "mid",
+    "deepseek/deepseek-v4.1-flash-1214:batch": "low",
     "qwen/qwen4-35b-a3b": "low",
     "qwen/qwen4-35b-a3b:tee": "low",
     "amazon/ergo-1.0": "high",
@@ -24,7 +24,7 @@
     "radixark/daisyrose-27b": "low",
     "thinkingmachines/inkling-2-small": "low",
     "moonshotai/kimi-k3.1-pro": "high",
-    "minimax/minimax-m3.1-flash": "high",
+    "minimax/minimax-m3.1-flash": "low",
     "deepseek/deepseek-v4.1-flash-1017": "mid",
     "reflection/beam-1.0-501b-a23b": "low",
     "~deepseek/deepseek-pro-latest": "high",
@@ -96,5 +96,5 @@
     }
   ],
   "version": 1,
-  "updated_at": 1798293042299
+  "updated_at": 1798309790883
 }

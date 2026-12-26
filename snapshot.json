@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026-12-26T13:50:42.299Z",
-  "timestamp": 1798293042299,
+  "savedAt": "2026-12-26T18:29:50.883Z",
+  "timestamp": 1798309790883,
   "models": {
     "moonshotai/kimi-k3.2-flash": {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -1238,13 +1238,13 @@
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "created": 1797250980,
-      "prompt_price": 2.7e-8,
-      "completion_price": 1.6e-7,
+      "prompt_price": 2.6e-8,
+      "completion_price": 1.51e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "last_updated": 1798293042299,
-      "last_updated_str": "2026-12-26 21:50:42 (Asia/Taipei)",
+      "last_updated": 1798309790883,
+      "last_updated_str": "2026-12-27 02:29:50 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797349731796,
       "expiration_date": null,
@@ -1278,8 +1278,8 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000027",
-        "completion": "0.00000016",
+        "prompt": "0.000000026",
+        "completion": "0.000000151",
         "input_cache_read": "0.000000001"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -2104,13 +2104,13 @@
       "id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
       "created": 1796147413,
-      "prompt_price": 4.85e-7,
-      "completion_price": 0.000001466,
+      "prompt_price": 5e-7,
+      "completion_price": 0.000001286,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
-      "last_updated": 1798047546492,
-      "last_updated_str": "2026-12-24 01:39:06 (Asia/Taipei)",
+      "last_updated": 1798309790883,
+      "last_updated_str": "2026-12-27 02:29:50 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797644728316,
       "expiration_date": null,
@@ -2142,8 +2142,8 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000485",
-        "completion": "0.000001466",
+        "prompt": "0.0000005",
+        "completion": "0.000001286",
         "input_cache_read": "0.000000015"
       },
       "canonical_slug": "amazon/ergo-1.0-20261201",
@@ -2444,14 +2444,14 @@
       "id": "~moonshotai/kimi-pro-latest:tee",
       "name": "MoonshotAI: Kimi Pro Latest (TEE)",
       "created": 1796047803,
-      "prompt_price": 0.000004,
-      "completion_price": 0.00002,
+      "prompt_price": 0.000002,
+      "completion_price": 0.00001,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "This model always redirects to the latest model in the Kimi Pro family.",
-      "last_updated": 1797872407654,
-      "last_updated_str": "2026-12-22 01:00:07 (Asia/Taipei)",
-      "last_change_reason": "new_model",
+      "last_updated": 1798309790883,
+      "last_updated_str": "2026-12-27 02:29:50 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1797872407654,
       "expiration_date": null,
       "description_hash": "23cb981a914fc496870840e71fcfc50d76e2874cf8016a008630cfa2ff8f12b7",
@@ -2464,26 +2464,34 @@
         "text"
       ],
       "supported_parameters": [
+        "frequency_penalty",
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "presence_penalty",
         "reasoning",
         "reasoning_effort",
+        "repetition_penalty",
         "response_format",
+        "seed",
+        "stop",
         "structured_outputs",
+        "temperature",
         "tool_choice",
         "tools",
-        "top_logprobs"
+        "top_k",
+        "top_logprobs",
+        "top_p"
       ],
       "pricing": {
-        "prompt": "0.000004",
-        "completion": "0.00002",
-        "input_cache_read": "0.0000004"
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "input_cache_read": "0.0000002"
       },
       "canonical_slug": "~moonshotai/kimi-pro-latest",
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "max_completion_tokens": 65535,
         "is_moderated": false
       },
       "tags": [
@@ -5646,14 +5654,14 @@
       "id": "moonshotai/kimi-k3.1-pro:tee",
       "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
       "created": 1792778188,
-      "prompt_price": 0.000004,
-      "completion_price": 0.00002,
+      "prompt_price": 0.000002,
+      "completion_price": 0.00001,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
-      "last_updated": 1797872407654,
-      "last_updated_str": "2026-12-22 01:00:07 (Asia/Taipei)",
-      "last_change_reason": "new_model",
+      "last_updated": 1798309790883,
+      "last_updated_str": "2026-12-27 02:29:50 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1797872407654,
       "expiration_date": null,
       "description_hash": "7ac61b842ed8e9e778a3205580758d705bdce551275c53a4aa51f08ec1527b7b",
@@ -5666,26 +5674,34 @@
         "text"
       ],
       "supported_parameters": [
+        "frequency_penalty",
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "presence_penalty",
         "reasoning",
         "reasoning_effort",
+        "repetition_penalty",
         "response_format",
+        "seed",
+        "stop",
         "structured_outputs",
+        "temperature",
         "tool_choice",
         "tools",
-        "top_logprobs"
+        "top_k",
+        "top_logprobs",
+        "top_p"
       ],
       "pricing": {
-        "prompt": "0.000004",
-        "completion": "0.00002",
-        "input_cache_read": "0.0000004"
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "input_cache_read": "0.0000002"
       },
       "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "max_completion_tokens": 65535,
         "is_moderated": false
       },
       "tags": [],
@@ -5696,13 +5712,13 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "created": 1792379569,
-      "prompt_price": 1.5e-7,
-      "completion_price": 6e-7,
+      "prompt_price": 7.5e-8,
+      "completion_price": 3e-7,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
-      "last_updated": 1798267761923,
-      "last_updated_str": "2026-12-26 14:49:21 (Asia/Taipei)",
+      "last_updated": 1798309790883,
+      "last_updated_str": "2026-12-27 02:29:50 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1792689747898,
       "expiration_date": null,
@@ -5739,9 +5755,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075",
         "overrides": [
           {
             "utc_start": 1500,
@@ -20171,6 +20187,59 @@
       "is_free": false,
       "provider": "qwen"
     },
+    "qwen/qwen3-coder-next:tee": {
+      "id": "qwen/qwen3-coder-next:tee",
+      "name": "Qwen: Qwen3 Coder Next (TEE)",
+      "created": 1770164101,
+      "prompt_price": 1.1e-7,
+      "completion_price": 8e-7,
+      "context_length": 262144,
+      "modalities": "text->text",
+      "description": "Qwen3-Coder-Next is an open-weight causal language model optimized for coding agents and local development workflows. It uses a sparse MoE design with 80B total parameters and only 3B activated per...",
+      "last_updated": 1798309790883,
+      "last_updated_str": "2026-12-27 02:29:50 (Asia/Taipei)",
+      "last_change_reason": "new_model",
+      "first_seen": 1798309790883,
+      "expiration_date": null,
+      "description_hash": "5b4a60e40227877ab76274aaf2ec7882b01a2471ffad62af2e09585ce81ba00f",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "pricing": {
+        "prompt": "0.00000011",
+        "completion": "0.0000008",
+        "input_cache_read": "0.0000000495"
+      },
+      "canonical_slug": "qwen/qwen3-coder-next-2025-02-03",
+      "top_provider": {
+        "context_length": 262144,
+        "max_completion_tokens": 65536,
+        "is_moderated": false
+      },
+      "tags": [],
+      "is_free": false,
+      "provider": "qwen"
+    },
     "moonshotai/kimi-k2.5": {
       "id": "moonshotai/kimi-k2.5",
       "name": "MoonshotAI: Kimi K2.5",
@@ -22260,6 +22329,60 @@
       "is_free": false,
       "provider": "qwen"
     },
+    "qwen/qwen3-vl-30b-a3b-instruct:tee": {
+      "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+      "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+      "created": 1759794476,
+      "prompt_price": 1.7e-7,
+      "completion_price": 6.5e-7,
+      "context_length": 262144,
+      "modalities": "text+image->text",
+      "description": "Qwen3-VL-30B-A3B-Instruct is a multimodal model that unifies strong text generation with visual understanding for images and videos. Its Instruct variant optimizes instruction-following for general multimodal tasks. It excels in perception...",
+      "last_updated": 1798309790883,
+      "last_updated_str": "2026-12-27 02:29:50 (Asia/Taipei)",
+      "last_change_reason": "new_model",
+      "first_seen": 1798309790883,
+      "expiration_date": null,
+      "description_hash": "1a758b18c02474f981b6342eb28998fde2ca9cc122041e7514ce2a9c350aea46",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "pricing": {
+        "prompt": "0.00000017",
+        "completion": "0.00000065",
+        "input_cache_read": "0.000000085"
+      },
+      "canonical_slug": "qwen/qwen3-vl-30b-a3b-instruct",
+      "top_provider": {
+        "context_length": 262144,
+        "max_completion_tokens": 65536,
+        "is_moderated": false
+      },
+      "tags": [],
+      "is_free": false,
+      "provider": "qwen"
+    },
     "z-ai/glm-4.6": {
       "id": "z-ai/glm-4.6",
       "name": "Z.ai: GLM 4.6",
@@ -23472,6 +23595,59 @@
       "top_provider": {
         "context_length": 262144,
         "max_completion_tokens": 235929,
+        "is_moderated": false
+      },
+      "tags": [],
+      "is_free": false,
+      "provider": "qwen"
+    },
+    "qwen/qwen3-30b-a3b-instruct-2507:tee": {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+      "created": 1753806965,
+      "prompt_price": 1e-7,
+      "completion_price": 3.2e-7,
+      "context_length": 262144,
+      "modalities": "text->text",
+      "description": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference. It operates in non-thinking mode and is designed for high-quality instruction following, multilingual understanding, and...",
+      "last_updated": 1798309790883,
+      "last_updated_str": "2026-12-27 02:29:50 (Asia/Taipei)",
+      "last_change_reason": "new_model",
+      "first_seen": 1798309790883,
+      "expiration_date": null,
+      "description_hash": "4ac03769ed0e73794eb3a8eb8b37e7ab4cfa372d5f4d4c120d689267edfada67",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "pricing": {
+        "prompt": "0.0000001",
+        "completion": "0.00000032",
+        "input_cache_read": "0.00000005"
+      },
+      "canonical_slug": "qwen/qwen3-30b-a3b-instruct-2507",
+      "top_provider": {
+        "context_length": 262144,
+        "max_completion_tokens": 65536,
         "is_moderated": false
       },
       "tags": [],
@@ -26487,6 +26663,59 @@
       "top_provider": {
         "context_length": 131072,
         "max_completion_tokens": 16384,
+        "is_moderated": false
+      },
+      "tags": [],
+      "is_free": false,
+      "provider": "mistralai"
+    },
+    "mistralai/mistral-nemo:tee": {
+      "id": "mistralai/mistral-nemo:tee",
+      "name": "Mistral: Mistral Nemo (TEE)",
+      "created": 1721347200,
+      "prompt_price": 3e-8,
+      "completion_price": 3e-8,
+      "context_length": 131072,
+      "modalities": "text->text",
+      "description": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portuguese, Chinese, Japanese,...",
+      "last_updated": 1798309790883,
+      "last_updated_str": "2026-12-27 02:29:50 (Asia/Taipei)",
+      "last_change_reason": "new_model",
+      "first_seen": 1798309790883,
+      "expiration_date": null,
+      "description_hash": "3c368670e11af297d43086e82ec03e79b528d83bbc16147d26a4287f7e0cc1d4",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "pricing": {
+        "prompt": "0.00000003",
+        "completion": "0.00000003",
+        "input_cache_read": "0.000000015"
+      },
+      "canonical_slug": "mistralai/mistral-nemo",
+      "top_provider": {
+        "context_length": 131072,
+        "max_completion_tokens": 65536,
         "is_moderated": false
       },
       "tags": [],
