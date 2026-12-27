@@ -1,5 +1,109 @@
 [
   {
+    "id": "1798398918252-deepseek/deepseek-v4.1-flash-1214:batch-PRICE_DROP-prompt_price",
+    "timestamp": 1798398918252,
+    "timeStr": "2026-12-28 03:15:18 (Asia/Taipei)",
+    "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
+    "modelName": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+    "provider": "deepseek",
+    "changeType": "PRICE_DROP",
+    "field": "prompt_price",
+    "fieldName": "輸入價格",
+    "oldVal": "$0.0190",
+    "newVal": "$0.0150",
+    "diffStr": "-$0.0040",
+    "percentStr": "-21.05%",
+    "tags": [
+      "batch"
+    ]
+  },
+  {
+    "id": "1798398918252-deepseek/deepseek-v4.1-flash-1214:batch-PRICE_DROP-completion_price",
+    "timestamp": 1798398918252,
+    "timeStr": "2026-12-28 03:15:18 (Asia/Taipei)",
+    "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
+    "modelName": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+    "provider": "deepseek",
+    "changeType": "PRICE_DROP",
+    "field": "completion_price",
+    "fieldName": "輸出價格",
+    "oldVal": "$0.1110",
+    "newVal": "$0.0860",
+    "diffStr": "-$0.0250",
+    "percentStr": "-22.52%",
+    "tags": [
+      "batch"
+    ]
+  },
+  {
+    "id": "1798398918252-amazon/ergo-1.0:batch-PRICE_HIKE-prompt_price",
+    "timestamp": 1798398918252,
+    "timeStr": "2026-12-28 03:15:18 (Asia/Taipei)",
+    "modelId": "amazon/ergo-1.0:batch",
+    "modelName": "Amazon Ergo (batch)",
+    "provider": "amazon",
+    "changeType": "PRICE_HIKE",
+    "field": "prompt_price",
+    "fieldName": "輸入價格",
+    "oldVal": "$0.4850",
+    "newVal": "$0.5000",
+    "diffStr": "+$0.0150",
+    "percentStr": "+3.09%",
+    "tags": [
+      "batch"
+    ]
+  },
+  {
+    "id": "1798398918252-amazon/ergo-1.0:batch-PRICE_DROP-completion_price",
+    "timestamp": 1798398918252,
+    "timeStr": "2026-12-28 03:15:18 (Asia/Taipei)",
+    "modelId": "amazon/ergo-1.0:batch",
+    "modelName": "Amazon Ergo (batch)",
+    "provider": "amazon",
+    "changeType": "PRICE_DROP",
+    "field": "completion_price",
+    "fieldName": "輸出價格",
+    "oldVal": "$1.4660",
+    "newVal": "$1.3370",
+    "diffStr": "-$0.1290",
+    "percentStr": "-8.80%",
+    "tags": [
+      "batch"
+    ]
+  },
+  {
+    "id": "1798398918252-minimax/minimax-m3.1-flash-PRICE_DROP-prompt_price",
+    "timestamp": 1798398918252,
+    "timeStr": "2026-12-28 03:15:18 (Asia/Taipei)",
+    "modelId": "minimax/minimax-m3.1-flash",
+    "modelName": "MiniMax: MiniMax M3.1 Flash",
+    "provider": "minimax",
+    "changeType": "PRICE_DROP",
+    "field": "prompt_price",
+    "fieldName": "輸入價格",
+    "oldVal": "$0.1500",
+    "newVal": "$0.0750",
+    "diffStr": "-$0.0750",
+    "percentStr": "-50.00%",
+    "tags": []
+  },
+  {
+    "id": "1798398918252-minimax/minimax-m3.1-flash-PRICE_DROP-completion_price",
+    "timestamp": 1798398918252,
+    "timeStr": "2026-12-28 03:15:18 (Asia/Taipei)",
+    "modelId": "minimax/minimax-m3.1-flash",
+    "modelName": "MiniMax: MiniMax M3.1 Flash",
+    "provider": "minimax",
+    "changeType": "PRICE_DROP",
+    "field": "completion_price",
+    "fieldName": "輸出價格",
+    "oldVal": "$0.6000",
+    "newVal": "$0.3000",
+    "diffStr": "-$0.3000",
+    "percentStr": "-50.00%",
+    "tags": []
+  },
+  {
     "id": "1798383260325-deepseek/deepseek-v4.1-flash-1214-PRICE_HIKE-prompt_price",
     "timestamp": 1798383260325,
     "timeStr": "2026-12-27 22:54:20 (Asia/Taipei)",
