@@ -7,13 +7,13 @@
     "anthropic/claude-opus-4.1:batch:2026-12-28T00:00:00.000Z": 1798246090410,
     "google/gemini-2.5-pro-preview:2026-12-28T00:00:00.000Z": 1798246090410
   },
-  "last_run_at": 1798335827865,
+  "last_run_at": 1798358035986,
   "price_state": {
     "mistralai/mistral-5-flash": "low",
     "mistralai/mistral-5-nano": "low",
     "juice/juice-1": "high",
     "deepseek/deepseek-v4.1-flash-1214": "mid",
-    "deepseek/deepseek-v4.1-flash-1214:batch": "mid",
+    "deepseek/deepseek-v4.1-flash-1214:batch": "low",
     "qwen/qwen4-35b-a3b": "low",
     "qwen/qwen4-35b-a3b:tee": "low",
     "amazon/ergo-1.0": "high",
@@ -48,11 +48,11 @@
     "qwen/qwen3.6-35b-a3b": "high",
     "qwen/qwen3.6-27b": "mid",
     "deepseek/deepseek-v4-pro": "high",
-    "z-ai/glm-5.1": "low",
+    "z-ai/glm-5.1": "high",
     "z-ai/glm-5.1:tee": "high",
     "google/gemma-4-26b-a4b-it": "low",
     "google/gemma-4-26b-a4b-it:tee": "low",
-    "google/gemma-4-31b-it": "low",
+    "google/gemma-4-31b-it": "high",
     "google/gemma-4-31b-it:tee": "low",
     "qwen/qwen3.5-9b": "mid",
     "qwen/qwen3.5-35b-a3b": "mid",
@@ -71,7 +71,9 @@
     "cognitivecomputations/dolphin-mistral-24b-venice-edition": "low",
     "amazon/ergo-1.0:batch": "high",
     "deepseek/deepseek-v4.1-flash-1214:tee": "low",
-    "deepseek/deepseek-v4.1-flash-1017:tee": "high"
+    "deepseek/deepseek-v4.1-flash-1017:tee": "high",
+    "~moonshotai/kimi-pro-latest:tee": "high",
+    "moonshotai/kimi-k3.1-pro:tee": "high"
   },
   "regime_stopped": {},
   "stealth_entries": [
@@ -97,5 +99,5 @@
     }
   ],
   "version": 1,
-  "updated_at": 1798335827865
+  "updated_at": 1798358035986
 }
