@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026-12-28T10:52:22.702Z",
-  "timestamp": 1798455142702,
+  "savedAt": "2026-12-28T21:14:16.421Z",
+  "timestamp": 1798492456421,
   "models": {
     "moonshotai/kimi-k3.2-flash": {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -611,13 +611,13 @@
       "id": "meta/muse-glimmer-1.5",
       "name": "Meta: Muse Glimmer 1.5",
       "created": 1797630757,
-      "prompt_price": 2.9e-7,
+      "prompt_price": 3e-7,
       "completion_price": 0.0000012,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...",
-      "last_updated": 1798358035986,
-      "last_updated_str": "2026-12-27 15:53:55 (Asia/Taipei)",
+      "last_updated": 1798492456421,
+      "last_updated_str": "2026-12-29 05:14:16 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797686705520,
       "expiration_date": null,
@@ -655,14 +655,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000029",
+        "prompt": "0.0000003",
         "completion": "0.0000012",
-        "input_cache_read": "0.000000039"
+        "input_cache_read": "0.00000004"
       },
       "canonical_slug": "meta/muse-glimmer-1.5-20261218",
       "top_provider": {
-        "context_length": 262144,
-        "max_completion_tokens": 65536,
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "tags": [],
@@ -5797,13 +5797,13 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "created": 1792379569,
-      "prompt_price": 1.5e-7,
-      "completion_price": 6e-7,
+      "prompt_price": 7.5e-8,
+      "completion_price": 3e-7,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
-      "last_updated": 1798426784074,
-      "last_updated_str": "2026-12-28 10:59:44 (Asia/Taipei)",
+      "last_updated": 1798492456421,
+      "last_updated_str": "2026-12-29 05:14:16 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1792689747898,
       "expiration_date": null,
@@ -5840,9 +5840,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075",
         "overrides": [
           {
             "utc_start": 1500,
@@ -16945,13 +16945,13 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "created": 1777000679,
-      "prompt_price": 8.9e-7,
-      "completion_price": 0.0000015069,
+      "prompt_price": 8.5866e-7,
+      "completion_price": 0.0000015217,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
-      "last_updated": 1798163821421,
-      "last_updated_str": "2026-12-25 09:57:01 (Asia/Taipei)",
+      "last_updated": 1798492456421,
+      "last_updated_str": "2026-12-29 05:14:16 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -16985,8 +16985,8 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000089",
-        "completion": "0.0000015069",
+        "prompt": "0.00000085866",
+        "completion": "0.0000015217",
         "input_cache_read": "0.0000002"
       },
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
@@ -17455,13 +17455,13 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "created": 1775227989,
-      "prompt_price": 7.5e-8,
-      "completion_price": 2.25e-7,
+      "prompt_price": 6.375e-8,
+      "completion_price": 1.9125e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
-      "last_updated": 1798455142702,
-      "last_updated_str": "2026-12-28 18:52:22 (Asia/Taipei)",
+      "last_updated": 1798492456421,
+      "last_updated_str": "2026-12-29 05:14:16 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17498,9 +17498,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.000000225",
-        "input_cache_read": "0.0000000375"
+        "prompt": "0.00000006375",
+        "completion": "0.00000019125",
+        "input_cache_read": "0.000000031875"
       },
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
       "top_provider": {
@@ -17624,13 +17624,13 @@
       "id": "google/gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
       "created": 1775148486,
-      "prompt_price": 8.5e-8,
-      "completion_price": 1.42e-7,
+      "prompt_price": 2e-7,
+      "completion_price": 4e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
-      "last_updated": 1798455142702,
-      "last_updated_str": "2026-12-28 18:52:22 (Asia/Taipei)",
+      "last_updated": 1798492456421,
+      "last_updated_str": "2026-12-29 05:14:16 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17667,9 +17667,8 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000085",
-        "completion": "0.000000142",
-        "input_cache_read": "0.000000042"
+        "prompt": "0.0000002",
+        "completion": "0.0000004"
       },
       "canonical_slug": "google/gemma-4-31b-it-20260402",
       "top_provider": {
@@ -18957,67 +18956,6 @@
       "is_free": false,
       "provider": "openai"
     },
-    "google/gemini-3.1-flash-lite-preview": {
-      "id": "google/gemini-3.1-flash-lite-preview",
-      "name": "Google: Gemini 3.1 Flash Lite Preview",
-      "created": 1772512673,
-      "prompt_price": 2.5e-7,
-      "completion_price": 0.0000015,
-      "context_length": 1048576,
-      "modalities": "text+image+file+audio+video->text",
-      "description": "Gemini 3.1 Flash Lite Preview is Google's high-efficiency model optimized for high-volume use cases. It outperforms Gemini 2.5 Flash Lite on overall quality and approaches Gemini 2.5 Flash performance across...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "新模型上架",
-      "first_seen": 1790165464834,
-      "expiration_date": "2026-12-28",
-      "description_hash": "e7c1668f2eef13a211fea669b6eb1628418d3daaa41ea8696582f2d5d75e7cdc",
-      "input_modalities": [
-        "text",
-        "image",
-        "video",
-        "file",
-        "audio"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "response_format",
-        "seed",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "pricing": {
-        "prompt": "0.00000025",
-        "completion": "0.0000015",
-        "image": "0.00000025",
-        "audio": "0.0000005",
-        "input_audio_cache": "0.00000005",
-        "web_search": "0.014",
-        "internal_reasoning": "0.0000015",
-        "input_cache_read": "0.000000025",
-        "input_cache_write": "0.0000000833333333333333"
-      },
-      "canonical_slug": "google/gemini-3.1-flash-lite-preview-20260303",
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 65536,
-        "is_moderated": false
-      },
-      "tags": [
-        "preview"
-      ],
-      "is_free": false,
-      "provider": "google"
-    },
     "bytedance-seed/seed-2.0-mini": {
       "id": "bytedance-seed/seed-2.0-mini",
       "name": "ByteDance Seed: Seed-2.0-Mini",
@@ -19075,58 +19013,6 @@
       "tags": [],
       "is_free": false,
       "provider": "bytedance-seed"
-    },
-    "google/gemini-3.1-flash-image-preview": {
-      "id": "google/gemini-3.1-flash-image-preview",
-      "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
-      "created": 1772119558,
-      "prompt_price": 5e-7,
-      "completion_price": 0.000003,
-      "context_length": 65536,
-      "modalities": "text+image->text+image",
-      "description": "Gemini 3.1 Flash Image Preview, a.k.a. \"Nano Banana 2,\" is Google’s latest state of the art image generation and editing model, delivering Pro-level visual quality at Flash speed. It combines...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "新模型上架",
-      "first_seen": 1790165464834,
-      "expiration_date": "2026-12-28",
-      "description_hash": "88d0709e2d937bb3cb080eb8cfffb59c20a6b8a40b045b58beea347610c2c9a1",
-      "input_modalities": [
-        "image",
-        "text"
-      ],
-      "output_modalities": [
-        "image",
-        "text"
-      ],
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "response_format",
-        "seed",
-        "structured_outputs",
-        "temperature",
-        "top_p"
-      ],
-      "pricing": {
-        "prompt": "0.0000005",
-        "completion": "0.000003",
-        "image_output": "0.00006",
-        "web_search": "0.014"
-      },
-      "canonical_slug": "google/gemini-3.1-flash-image-preview-20260226",
-      "top_provider": {
-        "context_length": 65536,
-        "max_completion_tokens": 58982,
-        "is_moderated": false
-      },
-      "tags": [
-        "preview"
-      ],
-      "is_free": false,
-      "provider": "google"
     },
     "qwen/qwen3.5-35b-a3b": {
       "id": "qwen/qwen3.5-35b-a3b",
@@ -21761,64 +21647,6 @@
       "is_free": false,
       "provider": "anthropic"
     },
-    "google/gemini-3-pro-image-preview": {
-      "id": "google/gemini-3-pro-image-preview",
-      "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
-      "created": 1763653797,
-      "prompt_price": 0.000002,
-      "completion_price": 0.000012,
-      "context_length": 65536,
-      "modalities": "text+image->text+image",
-      "description": "Nano Banana Pro is Google’s most advanced image-generation and editing model, built on Gemini 3 Pro. It extends the original Nano Banana with significantly improved multimodal reasoning, real-world grounding, and...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "新模型上架",
-      "first_seen": 1790165464834,
-      "expiration_date": "2026-12-28",
-      "description_hash": "e1067e8c1dc376454fbe391035e41f8083cedf62d1b103cbbe40e1cd7ec9895c",
-      "input_modalities": [
-        "image",
-        "text"
-      ],
-      "output_modalities": [
-        "image",
-        "text"
-      ],
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "top_p"
-      ],
-      "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.000012",
-        "image": "0.000002",
-        "image_output": "0.00012",
-        "audio": "0.000002",
-        "input_audio_cache": "0.0000002",
-        "web_search": "0.014",
-        "internal_reasoning": "0.000012",
-        "input_cache_read": "0.0000002",
-        "input_cache_write": "0.000000375"
-      },
-      "canonical_slug": "google/gemini-3-pro-image-preview-20251120",
-      "top_provider": {
-        "context_length": 65536,
-        "max_completion_tokens": 32768,
-        "is_moderated": false
-      },
-      "tags": [
-        "preview"
-      ],
-      "is_free": false,
-      "provider": "google"
-    },
     "openai/gpt-5.1": {
       "id": "openai/gpt-5.1",
       "name": "OpenAI: GPT-5.1",
@@ -23527,60 +23355,6 @@
       "is_free": false,
       "provider": "anthropic"
     },
-    "anthropic/claude-opus-4.1:batch": {
-      "id": "anthropic/claude-opus-4.1:batch",
-      "name": "Anthropic: Claude Opus 4.1 (batch)",
-      "created": 1754411591,
-      "prompt_price": 0.0000075,
-      "completion_price": 0.0000375,
-      "context_length": 200000,
-      "modalities": "text+image+file->text",
-      "description": "Claude Opus 4.1 is an updated version of Anthropic’s flagship model, offering improved performance in coding, reasoning, and agentic tasks. It achieves 74.5% on SWE-bench Verified and shows notable gains...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "新模型上架",
-      "first_seen": 1790165464834,
-      "expiration_date": "2026-12-28",
-      "description_hash": "110a81b0fab5ab05d0de28a642f1b53393819b0c23b944eb929d4da03d74d638",
-      "input_modalities": [
-        "image",
-        "text",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools"
-      ],
-      "pricing": {
-        "prompt": "0.0000075",
-        "completion": "0.0000375",
-        "web_search": "0.01",
-        "input_cache_read": "0.00000075",
-        "input_cache_write": "0.000009375",
-        "input_cache_write_1h": "0.000015"
-      },
-      "canonical_slug": "anthropic/claude-4.1-opus-20250805",
-      "top_provider": {
-        "context_length": 200000,
-        "max_completion_tokens": 32000,
-        "is_moderated": true
-      },
-      "tags": [
-        "batch"
-      ],
-      "is_free": false,
-      "provider": "anthropic"
-    },
     "mistralai/codestral-2508": {
       "id": "mistralai/codestral-2508",
       "name": "Mistral: Codestral 2508",
@@ -23689,14 +23463,14 @@
       "id": "qwen/qwen3-coder-30b-a3b-instruct",
       "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
       "created": 1753972379,
-      "prompt_price": 1.5e-7,
-      "completion_price": 6e-7,
+      "prompt_price": 7e-8,
+      "completion_price": 2.8e-7,
       "context_length": 262144,
       "modalities": "text->text",
       "description": "Qwen3-Coder-30B-A3B-Instruct is a 30.5B parameter Mixture-of-Experts (MoE) model with 128 experts (8 active per forward pass), designed for advanced code generation, repository-scale understanding, and agentic tool use. Built on the...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "價格調漲 📈",
+      "last_updated": 1798492456421,
+      "last_updated_str": "2026-12-29 05:14:16 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
       "description_hash": "6554116540ed746bfa273927b2eb98d46a9b604a491a78fe2e4733262646674e",
@@ -23719,14 +23493,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006"
+        "prompt": "0.00000007",
+        "completion": "0.00000028"
       },
       "canonical_slug": "qwen/qwen3-coder-30b-a3b-instruct",
       "top_provider": {
         "context_length": 262144,
         "max_completion_tokens": 235929,
-        "is_moderated": true
+        "is_moderated": false
       },
       "tags": [],
       "is_free": false,
@@ -24109,13 +23883,13 @@
       "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
       "name": "Venice: Uncensored",
       "created": 1752094966,
-      "prompt_price": 2e-7,
-      "completion_price": 9e-7,
+      "prompt_price": 1e-7,
+      "completion_price": 4.5e-7,
       "context_length": 128000,
       "modalities": "text->text",
       "description": "Venice Uncensored Dolphin Mistral 24B Venice Edition is a fine-tuned variant of Mistral-Small-24B-Instruct-2501, developed by dphn.ai in collaboration with Venice.ai. This model is designed as an “uncensored” instruct-tuned LLM, preserving...",
-      "last_updated": 1798455142702,
-      "last_updated_str": "2026-12-28 18:52:22 (Asia/Taipei)",
+      "last_updated": 1798492456421,
+      "last_updated_str": "2026-12-29 05:14:16 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -24137,8 +23911,8 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.0000002",
-        "completion": "0.0000009"
+        "prompt": "0.0000001",
+        "completion": "0.00000045"
       },
       "canonical_slug": "venice/uncensored",
       "top_provider": {
@@ -24391,76 +24165,6 @@
       "tags": [],
       "is_free": false,
       "provider": "mistralai"
-    },
-    "google/gemini-2.5-pro-preview": {
-      "id": "google/gemini-2.5-pro-preview",
-      "name": "Google: Gemini 2.5 Pro Preview 06-05",
-      "created": 1749137257,
-      "prompt_price": 0.00000125,
-      "completion_price": 0.00001,
-      "context_length": 1048576,
-      "modalities": "text+image+file+audio->text",
-      "description": "Gemini 2.5 Pro is Google’s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientific tasks. It employs “thinking” capabilities, enabling it to reason through responses with enhanced accuracy...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "新模型上架",
-      "first_seen": 1790165464834,
-      "expiration_date": "2026-12-28",
-      "description_hash": "167de4e707f2d382ca0cd42250437183782196adfa44f5f0abac9944958a0fac",
-      "input_modalities": [
-        "file",
-        "image",
-        "text",
-        "audio"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "pricing": {
-        "prompt": "0.00000125",
-        "completion": "0.00001",
-        "image": "0.00000125",
-        "audio": "0.00000125",
-        "input_audio_cache": "0.000000125",
-        "web_search": "0.014",
-        "internal_reasoning": "0.00001",
-        "input_cache_read": "0.000000125",
-        "input_cache_write": "0.000000375",
-        "overrides": [
-          {
-            "min_prompt_tokens": 200000,
-            "prompt": "0.0000025",
-            "completion": "0.000015",
-            "audio": "0.0000025",
-            "input_audio_cache": "0.00000025",
-            "input_cache_read": "0.00000025"
-          }
-        ]
-      },
-      "canonical_slug": "google/gemini-2.5-pro-preview-06-05",
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 65536,
-        "is_moderated": false
-      },
-      "tags": [
-        "preview"
-      ],
-      "is_free": false,
-      "provider": "google"
     },
     "deepseek/deepseek-r1-0528": {
       "id": "deepseek/deepseek-r1-0528",
@@ -25546,6 +25250,7 @@
         "max_tokens",
         "presence_penalty",
         "reasoning",
+        "structured_outputs",
         "temperature",
         "top_k",
         "top_p",
@@ -25639,6 +25344,7 @@
         "max_tokens",
         "presence_penalty",
         "reasoning",
+        "structured_outputs",
         "temperature",
         "top_k",
         "top_p",
@@ -25892,6 +25598,7 @@
         "frequency_penalty",
         "max_tokens",
         "presence_penalty",
+        "structured_outputs",
         "temperature",
         "top_k",
         "top_p",
