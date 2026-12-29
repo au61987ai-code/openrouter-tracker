@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026-12-29T11:46:48.381Z",
-  "timestamp": 1798544808381,
+  "savedAt": "2026-12-29T19:17:08.225Z",
+  "timestamp": 1798571828225,
   "models": {
     "moonshotai/kimi-k3.2-flash": {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -5796,13 +5796,13 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "created": 1792379569,
-      "prompt_price": 1.5e-7,
-      "completion_price": 6e-7,
+      "prompt_price": 7.5e-8,
+      "completion_price": 3e-7,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
-      "last_updated": 1798516070114,
-      "last_updated_str": "2026-12-29 11:47:50 (Asia/Taipei)",
+      "last_updated": 1798571828225,
+      "last_updated_str": "2026-12-30 03:17:08 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1792689747898,
       "expiration_date": null,
@@ -5839,9 +5839,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075",
         "overrides": [
           {
             "utc_start": 1500,
@@ -16945,13 +16945,13 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "created": 1777000679,
-      "prompt_price": 8.9e-7,
+      "prompt_price": 8.7894e-7,
       "completion_price": 0.0000015069,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
-      "last_updated": 1798516070114,
-      "last_updated_str": "2026-12-29 11:47:50 (Asia/Taipei)",
+      "last_updated": 1798571828225,
+      "last_updated_str": "2026-12-30 03:17:08 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -16985,7 +16985,7 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000089",
+        "prompt": "0.00000087894",
         "completion": "0.0000015069",
         "input_cache_read": "0.0000002"
       },
@@ -17455,13 +17455,13 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "created": 1775227989,
-      "prompt_price": 7.5e-8,
-      "completion_price": 2.25e-7,
+      "prompt_price": 6.375e-8,
+      "completion_price": 1.9125e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
-      "last_updated": 1798544808381,
-      "last_updated_str": "2026-12-29 19:46:48 (Asia/Taipei)",
+      "last_updated": 1798571828225,
+      "last_updated_str": "2026-12-30 03:17:08 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17498,9 +17498,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.000000225",
-        "input_cache_read": "0.0000000375"
+        "prompt": "0.00000006375",
+        "completion": "0.00000019125",
+        "input_cache_read": "0.000000031875"
       },
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
       "top_provider": {

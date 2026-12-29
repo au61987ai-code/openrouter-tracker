@@ -10,7 +10,7 @@
     "mistralai/codestral-2508:batch:2026-12-31T00:00:00.000Z": 1798516070114,
     "microsoft/phi-4:2026-12-31T00:00:00.000Z": 1798516070114
   },
-  "last_run_at": 1798544808381,
+  "last_run_at": 1798571828225,
   "price_state": {
     "mistralai/mistral-5-flash": "low",
     "mistralai/mistral-5-nano": "low",
@@ -27,7 +27,7 @@
     "radixark/daisyrose-27b": "low",
     "thinkingmachines/inkling-2-small": "high",
     "moonshotai/kimi-k3.1-pro": "high",
-    "minimax/minimax-m3.1-flash": "high",
+    "minimax/minimax-m3.1-flash": "low",
     "deepseek/deepseek-v4.1-flash-1017": "low",
     "reflection/beam-1.0-501b-a23b": "low",
     "~deepseek/deepseek-pro-latest": "high",
@@ -46,14 +46,14 @@
     "thinkingmachines/inkling": "low",
     "moonshotai/kimi-k3": "low",
     "openai/gpt-5.6-sol": "high",
-    "nvidia/nemotron-3-ultra-550b-a55b": "mid",
+    "nvidia/nemotron-3-ultra-550b-a55b": "high",
     "qwen/qwen3.7-plus": "high",
     "qwen/qwen3.6-35b-a3b": "high",
     "qwen/qwen3.6-27b": "low",
-    "deepseek/deepseek-v4-pro": "high",
+    "deepseek/deepseek-v4-pro": "mid",
     "z-ai/glm-5.1": "high",
     "z-ai/glm-5.1:tee": "high",
-    "google/gemma-4-26b-a4b-it": "high",
+    "google/gemma-4-26b-a4b-it": "low",
     "google/gemma-4-26b-a4b-it:tee": "low",
     "google/gemma-4-31b-it": "mid",
     "google/gemma-4-31b-it:tee": "low",
@@ -77,7 +77,7 @@
     "deepseek/deepseek-v4.1-flash-1017:tee": "high",
     "~moonshotai/kimi-pro-latest:tee": "high",
     "moonshotai/kimi-k3.1-pro:tee": "high",
-    "inclusionai/ling-3.1-flash": "high",
+    "inclusionai/ling-3.1-flash": "low",
     "meta/muse-glimmer-1.5": "high"
   },
   "regime_stopped": {},
@@ -104,5 +104,5 @@
     }
   ],
   "version": 1,
-  "updated_at": 1798544808381
+  "updated_at": 1798571828225
 }
