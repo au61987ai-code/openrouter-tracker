@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026-12-28T21:14:16.421Z",
-  "timestamp": 1798492456421,
+  "savedAt": "2026-12-29T03:47:50.114Z",
+  "timestamp": 1798516070114,
   "models": {
     "moonshotai/kimi-k3.2-flash": {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -2621,8 +2621,8 @@
       },
       "canonical_slug": "stepfun/step-5-20261130",
       "top_provider": {
-        "context_length": 1000000,
-        "max_completion_tokens": 64000,
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "tags": [],
@@ -5797,13 +5797,13 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "created": 1792379569,
-      "prompt_price": 7.5e-8,
-      "completion_price": 3e-7,
+      "prompt_price": 1.5e-7,
+      "completion_price": 6e-7,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
-      "last_updated": 1798492456421,
-      "last_updated_str": "2026-12-29 05:14:16 (Asia/Taipei)",
+      "last_updated": 1798516070114,
+      "last_updated_str": "2026-12-29 11:47:50 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1792689747898,
       "expiration_date": null,
@@ -5840,9 +5840,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000075",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015",
         "overrides": [
           {
             "utc_start": 1500,
@@ -6732,13 +6732,14 @@
       "pricing": {
         "prompt": "0.000004",
         "completion": "0.00002",
+        "web_search": "0.0025",
         "input_cache_read": "0.0000002"
       },
       "canonical_slug": "meta/muse-wonder-20261012",
       "top_provider": {
         "context_length": 1048576,
         "max_completion_tokens": 943718,
-        "is_moderated": false
+        "is_moderated": true
       },
       "tags": [],
       "is_free": false,
@@ -16945,13 +16946,13 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "created": 1777000679,
-      "prompt_price": 8.5866e-7,
-      "completion_price": 0.0000015217,
+      "prompt_price": 8.9e-7,
+      "completion_price": 0.0000015069,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
-      "last_updated": 1798492456421,
-      "last_updated_str": "2026-12-29 05:14:16 (Asia/Taipei)",
+      "last_updated": 1798516070114,
+      "last_updated_str": "2026-12-29 11:47:50 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -16985,8 +16986,8 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000085866",
-        "completion": "0.0000015217",
+        "prompt": "0.00000089",
+        "completion": "0.0000015069",
         "input_cache_read": "0.0000002"
       },
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
@@ -17624,13 +17625,13 @@
       "id": "google/gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
       "created": 1775148486,
-      "prompt_price": 2e-7,
-      "completion_price": 4e-7,
+      "prompt_price": 8e-8,
+      "completion_price": 1.33e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
-      "last_updated": 1798492456421,
-      "last_updated_str": "2026-12-29 05:14:16 (Asia/Taipei)",
+      "last_updated": 1798516070114,
+      "last_updated_str": "2026-12-29 11:47:50 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17667,8 +17668,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.0000002",
-        "completion": "0.0000004"
+        "prompt": "0.00000008",
+        "completion": "0.000000133",
+        "input_cache_read": "0.00000004"
       },
       "canonical_slug": "google/gemma-4-31b-it-20260402",
       "top_provider": {
@@ -23827,13 +23829,13 @@
       "id": "qwen/qwen3-235b-a22b-2507",
       "name": "Qwen: Qwen3 235B A22B Instruct 2507",
       "created": 1753119555,
-      "prompt_price": 1.4e-7,
-      "completion_price": 8e-7,
+      "prompt_price": 9e-8,
+      "completion_price": 5.5e-7,
       "context_length": 262144,
       "modalities": "text->text",
       "description": "Qwen3-235B-A22B-Instruct-2507 is a multilingual, instruction-tuned mixture-of-experts language model based on the Qwen3-235B architecture, with 22B active parameters per forward pass. It is optimized for general-purpose text generation, including instruction following,...",
-      "last_updated": 1797816186523,
-      "last_updated_str": "2026-12-21 09:23:06 (Asia/Taipei)",
+      "last_updated": 1798516070114,
+      "last_updated_str": "2026-12-29 11:47:50 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -23865,14 +23867,13 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000014",
-        "completion": "0.0000008",
-        "input_cache_read": "0.00000005"
+        "prompt": "0.00000009",
+        "completion": "0.00000055"
       },
       "canonical_slug": "qwen/qwen3-235b-a22b-07-25",
       "top_provider": {
         "context_length": 262144,
-        "max_completion_tokens": 235929,
+        "max_completion_tokens": 16384,
         "is_moderated": false
       },
       "tags": [],
