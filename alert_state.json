@@ -8,16 +8,17 @@
     "google/gemini-2.5-pro-preview:2026-12-28T00:00:00.000Z": 1798246090410,
     "mistralai/codestral-2508:2026-12-31T00:00:00.000Z": 1798516070114,
     "mistralai/codestral-2508:batch:2026-12-31T00:00:00.000Z": 1798516070114,
-    "microsoft/phi-4:2026-12-31T00:00:00.000Z": 1798516070114
+    "microsoft/phi-4:2026-12-31T00:00:00.000Z": 1798516070114,
+    "langchain/raven-1:free:2027-01-01T00:00:00.000Z": 1798591904689
   },
-  "last_run_at": 1798571828225,
+  "last_run_at": 1798591904689,
   "price_state": {
     "mistralai/mistral-5-flash": "low",
     "mistralai/mistral-5-nano": "low",
     "juice/juice-1": "high",
-    "deepseek/deepseek-v4.1-flash-1214": "low",
+    "deepseek/deepseek-v4.1-flash-1214": "high",
     "deepseek/deepseek-v4.1-flash-1214:batch": "high",
-    "qwen/qwen4-35b-a3b": "low",
+    "qwen/qwen4-35b-a3b": "high",
     "qwen/qwen4-35b-a3b:tee": "low",
     "amazon/ergo-1.0": "high",
     "amazon/ergo-1.0:tee": "high",
@@ -31,7 +32,7 @@
     "deepseek/deepseek-v4.1-flash-1017": "low",
     "reflection/beam-1.0-501b-a23b": "low",
     "~deepseek/deepseek-pro-latest": "high",
-    "~deepseek/deepseek-flash-latest": "low",
+    "~deepseek/deepseek-flash-latest": "high",
     "~deepseek/deepseek-flash-latest:tee": "low",
     "deepseek/deepseek-v4.1-flash": "low",
     "~z-ai/glm-flash-latest": "high",
@@ -50,7 +51,7 @@
     "qwen/qwen3.7-plus": "high",
     "qwen/qwen3.6-35b-a3b": "high",
     "qwen/qwen3.6-27b": "low",
-    "deepseek/deepseek-v4-pro": "mid",
+    "deepseek/deepseek-v4-pro": "high",
     "z-ai/glm-5.1": "high",
     "z-ai/glm-5.1:tee": "high",
     "google/gemma-4-26b-a4b-it": "low",
@@ -78,7 +79,8 @@
     "~moonshotai/kimi-pro-latest:tee": "high",
     "moonshotai/kimi-k3.1-pro:tee": "high",
     "inclusionai/ling-3.1-flash": "low",
-    "meta/muse-glimmer-1.5": "high"
+    "meta/muse-glimmer-1.5": "high",
+    "tencent/hy4-flash": "high"
   },
   "regime_stopped": {},
   "stealth_entries": [
@@ -104,5 +106,5 @@
     }
   ],
   "version": 1,
-  "updated_at": 1798571828225
+  "updated_at": 1798591904689
 }

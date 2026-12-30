@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026-12-29T19:17:08.225Z",
-  "timestamp": 1798571828225,
+  "savedAt": "2026-12-30T00:51:44.689Z",
+  "timestamp": 1798591904689,
   "models": {
     "moonshotai/kimi-k3.2-flash": {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -1241,13 +1241,13 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "created": 1797250980,
-      "prompt_price": 1.5e-8,
-      "completion_price": 6e-8,
+      "prompt_price": 1.5e-7,
+      "completion_price": 6e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "last_updated": 1798544808381,
-      "last_updated_str": "2026-12-29 19:46:48 (Asia/Taipei)",
+      "last_updated": 1798591904689,
+      "last_updated_str": "2026-12-30 08:51:44 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797284775543,
       "expiration_date": null,
@@ -1285,9 +1285,90 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000015",
-        "completion": "0.00000006",
-        "input_cache_read": "0.0000000003"
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000003",
+        "overrides": [
+          {
+            "utc_days": [
+              "saturday",
+              "sunday"
+            ],
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 0,
+            "utc_end": 100,
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 100,
+            "utc_end": 400,
+            "prompt": "0.0000003",
+            "completion": "0.0000012",
+            "input_cache_read": "0.000000006"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 400,
+            "utc_end": 600,
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 600,
+            "utc_end": 1000,
+            "prompt": "0.0000003",
+            "completion": "0.0000012",
+            "input_cache_read": "0.000000006"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 1000,
+            "utc_end": 0,
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          }
+        ]
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
       "top_provider": {
@@ -1708,14 +1789,14 @@
       "id": "qwen/qwen4-35b-a3b",
       "name": "Qwen: Qwen4 35B A3B",
       "created": 1796350868,
-      "prompt_price": 2e-8,
-      "completion_price": 1.5e-7,
+      "prompt_price": 6e-8,
+      "completion_price": 3.6e-7,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
-      "last_updated": 1796421825766,
-      "last_updated_str": "2026-12-05 06:03:45 (Asia/Taipei)",
-      "last_change_reason": "價格調降 📉",
+      "last_updated": 1798591904689,
+      "last_updated_str": "2026-12-30 08:51:44 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1796421825766,
       "expiration_date": null,
       "description_hash": "5bd2fc993059f39162e0556e8497e3b7118ce69a35aa522721fa917d5afe2578",
@@ -1752,12 +1833,13 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000002",
-        "completion": "0.00000015"
+        "prompt": "0.00000006",
+        "completion": "0.00000036",
+        "input_cache_read": "0.000000003"
       },
       "canonical_slug": "qwen/qwen4-35b-a3b-20261203",
       "top_provider": {
-        "context_length": 500000,
+        "context_length": 1048576,
         "max_completion_tokens": 65536,
         "is_moderated": false
       },
@@ -2171,13 +2253,13 @@
       "id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
       "created": 1796147413,
-      "prompt_price": 5e-7,
-      "completion_price": 0.000001337,
+      "prompt_price": 4.89e-7,
+      "completion_price": 0.000001467,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
-      "last_updated": 1798398918252,
-      "last_updated_str": "2026-12-28 03:15:18 (Asia/Taipei)",
+      "last_updated": 1798591904689,
+      "last_updated_str": "2026-12-30 08:51:44 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797644728316,
       "expiration_date": null,
@@ -2209,8 +2291,8 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.0000005",
-        "completion": "0.000001337",
+        "prompt": "0.000000489",
+        "completion": "0.000001467",
         "input_cache_read": "0.000000015"
       },
       "canonical_slug": "amazon/ergo-1.0-20261201",
@@ -3741,13 +3823,13 @@
       "id": "tencent/hy4-flash",
       "name": "Tencent: Hy4 flash",
       "created": 1794838706,
-      "prompt_price": 3.5e-8,
-      "completion_price": 1.405e-7,
+      "prompt_price": 5e-8,
+      "completion_price": 2e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "Hy4 flash is a cost-efficient variant of [Hy4](https://openrouter.ai/tencent/hy4) from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency and cost. It targets code assistance, agent...",
-      "last_updated": 1798104821840,
-      "last_updated_str": "2026-12-24 17:33:41 (Asia/Taipei)",
+      "last_updated": 1798591904689,
+      "last_updated_str": "2026-12-30 08:51:44 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1794846710049,
       "expiration_date": null,
@@ -3782,14 +3864,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000035",
-        "completion": "0.0000001405",
-        "input_cache_read": "0.0000000015"
+        "prompt": "0.00000005",
+        "completion": "0.0000002",
+        "input_cache_read": "0.000000003"
       },
       "canonical_slug": "tencent/hy4-flash-20261116",
       "top_provider": {
-        "context_length": 524288,
-        "max_completion_tokens": 471859,
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "tags": [],
@@ -8967,13 +9049,13 @@
       "id": "~deepseek/deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
       "created": 1789399150,
-      "prompt_price": 1.5e-8,
-      "completion_price": 6e-8,
+      "prompt_price": 1.5e-7,
+      "completion_price": 6e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
-      "last_updated": 1798544808381,
-      "last_updated_str": "2026-12-29 19:46:48 (Asia/Taipei)",
+      "last_updated": 1798591904689,
+      "last_updated_str": "2026-12-30 08:51:44 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -9011,9 +9093,90 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000015",
-        "completion": "0.00000006",
-        "input_cache_read": "0.0000000003"
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000003",
+        "overrides": [
+          {
+            "utc_days": [
+              "saturday",
+              "sunday"
+            ],
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 0,
+            "utc_end": 100,
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 100,
+            "utc_end": 400,
+            "prompt": "0.0000003",
+            "completion": "0.0000012",
+            "input_cache_read": "0.000000006"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 400,
+            "utc_end": 600,
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 600,
+            "utc_end": 1000,
+            "prompt": "0.0000003",
+            "completion": "0.0000012",
+            "input_cache_read": "0.000000006"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 1000,
+            "utc_end": 0,
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          }
+        ]
       },
       "canonical_slug": "~deepseek/deepseek-flash-latest",
       "top_provider": {
@@ -11112,13 +11275,13 @@
       "id": "z-ai/glm-5.3",
       "name": "Z.ai: GLM 5.3",
       "created": 1787086655,
-      "prompt_price": 4.5e-7,
-      "completion_price": 0.000002,
+      "prompt_price": 7.74e-8,
+      "completion_price": 0.000001554,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
-      "last_updated": 1798148538386,
-      "last_updated_str": "2026-12-25 05:42:18 (Asia/Taipei)",
+      "last_updated": 1798591904689,
+      "last_updated_str": "2026-12-30 08:51:44 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -11154,9 +11317,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000045",
-        "completion": "0.000002",
-        "input_cache_read": "0"
+        "prompt": "0.0000000774",
+        "completion": "0.000001554",
+        "input_cache_read": "0.0000000765"
       },
       "canonical_slug": "z-ai/glm-5.3-20260816",
       "top_provider": {
@@ -14554,14 +14717,14 @@
       "id": "z-ai/glm-5.2",
       "name": "Z.ai: GLM 5.2",
       "created": 1781631930,
-      "prompt_price": 6.2e-7,
-      "completion_price": 0.00000242,
+      "prompt_price": 6.5e-8,
+      "completion_price": 0.0000052,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "價格調降 📉",
+      "last_updated": 1798591904689,
+      "last_updated_str": "2026-12-30 08:51:44 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
       "description_hash": "1ee07116c8330db02561dca2fdd9924ecabb0401595c2f145c71c3bb994d18f7",
@@ -14595,9 +14758,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000062",
-        "completion": "0.00000242",
-        "input_cache_read": "0.00000014"
+        "prompt": "0.000000065",
+        "completion": "0.0000052",
+        "input_cache_read": "0.000000055"
       },
       "canonical_slug": "z-ai/glm-5.2-20260616",
       "top_provider": {
@@ -16945,13 +17108,13 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "created": 1777000679,
-      "prompt_price": 8.7894e-7,
+      "prompt_price": 8.9e-7,
       "completion_price": 0.0000015069,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
-      "last_updated": 1798571828225,
-      "last_updated_str": "2026-12-30 03:17:08 (Asia/Taipei)",
+      "last_updated": 1798591904689,
+      "last_updated_str": "2026-12-30 08:51:44 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -16966,6 +17129,7 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
+        "logprobs",
         "max_completion_tokens",
         "max_tokens",
         "min_p",
@@ -16982,10 +17146,11 @@
         "tool_choice",
         "tools",
         "top_k",
+        "top_logprobs",
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000087894",
+        "prompt": "0.00000089",
         "completion": "0.0000015069",
         "input_cache_read": "0.0000002"
       },
@@ -22399,11 +22564,11 @@
       "context_length": 1000000,
       "modalities": "text+image+file->text",
       "description": "Claude Sonnet 4.5 is Anthropic’s most advanced Sonnet model to date, optimized for real-world agents and coding workflows. It delivers state-of-the-art performance on coding benchmarks such as SWE-bench Verified, with...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "新模型上架",
+      "last_updated": 1798591904689,
+      "last_updated_str": "2026-12-30 08:51:44 (Asia/Taipei)",
+      "last_change_reason": "expiration_change",
       "first_seen": 1790165464834,
-      "expiration_date": null,
+      "expiration_date": "2027-03-30",
       "description_hash": "d8a041f17293f896813759cbb34412b9a916e04215effcfeebb5f168c92e769a",
       "input_modalities": [
         "text",
