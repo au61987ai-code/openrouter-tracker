@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026-12-30T15:22:34.241Z",
-  "timestamp": 1798644154241,
+  "savedAt": "2026-12-30T21:29:52.904Z",
+  "timestamp": 1798666192904,
   "models": {
     "moonshotai/kimi-k3.2-flash": {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -17110,13 +17110,13 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "created": 1777000679,
-      "prompt_price": 9e-7,
-      "completion_price": 0.0000017,
+      "prompt_price": 8.9908e-7,
+      "completion_price": 0.00000179816,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
-      "last_updated": 1798615578416,
-      "last_updated_str": "2026-12-30 15:26:18 (Asia/Taipei)",
+      "last_updated": 1798666192904,
+      "last_updated_str": "2026-12-31 05:29:52 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17150,9 +17150,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.0000009",
-        "completion": "0.0000017",
-        "input_cache_read": "0.00000008"
+        "prompt": "0.00000089908",
+        "completion": "0.00000179816",
+        "input_cache_read": "0.00000007448"
       },
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
       "top_provider": {
@@ -17789,13 +17789,13 @@
       "id": "google/gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
       "created": 1775148486,
-      "prompt_price": 6.1e-8,
-      "completion_price": 1.03e-7,
+      "prompt_price": 8.7e-8,
+      "completion_price": 1.46e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
-      "last_updated": 1798644154241,
-      "last_updated_str": "2026-12-30 23:22:34 (Asia/Taipei)",
+      "last_updated": 1798666192904,
+      "last_updated_str": "2026-12-31 05:29:52 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17832,9 +17832,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000061",
-        "completion": "0.000000103",
-        "input_cache_read": "0.000000031"
+        "prompt": "0.000000087",
+        "completion": "0.000000146",
+        "input_cache_read": "0.000000044"
       },
       "canonical_slug": "google/gemma-4-31b-it-20260402",
       "top_provider": {
