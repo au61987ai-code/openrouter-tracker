@@ -11,7 +11,7 @@
     "microsoft/phi-4:2026-12-31T00:00:00.000Z": 1798516070114,
     "langchain/raven-1:free:2027-01-01T00:00:00.000Z": 1798591904689
   },
-  "last_run_at": 1798615578416,
+  "last_run_at": 1798644154241,
   "price_state": {
     "mistralai/mistral-5-flash": "low",
     "mistralai/mistral-5-nano": "low",
@@ -28,7 +28,7 @@
     "radixark/daisyrose-27b": "low",
     "thinkingmachines/inkling-2-small": "high",
     "moonshotai/kimi-k3.1-pro": "high",
-    "minimax/minimax-m3.1-flash": "high",
+    "minimax/minimax-m3.1-flash": "low",
     "deepseek/deepseek-v4.1-flash-1017": "low",
     "reflection/beam-1.0-501b-a23b": "low",
     "~deepseek/deepseek-pro-latest": "high",
@@ -54,7 +54,7 @@
     "deepseek/deepseek-v4-pro": "high",
     "z-ai/glm-5.1": "high",
     "z-ai/glm-5.1:tee": "high",
-    "google/gemma-4-26b-a4b-it": "high",
+    "google/gemma-4-26b-a4b-it": "low",
     "google/gemma-4-26b-a4b-it:tee": "low",
     "google/gemma-4-31b-it": "low",
     "google/gemma-4-31b-it:tee": "low",
@@ -73,14 +73,15 @@
     "z-ai/glm-5.3": "mid",
     "openai/gpt-oss-120b": "high",
     "cognitivecomputations/dolphin-mistral-24b-venice-edition": "low",
-    "amazon/ergo-1.0:batch": "mid",
+    "amazon/ergo-1.0:batch": "high",
     "deepseek/deepseek-v4.1-flash-1214:tee": "low",
     "deepseek/deepseek-v4.1-flash-1017:tee": "high",
     "~moonshotai/kimi-pro-latest:tee": "high",
     "moonshotai/kimi-k3.1-pro:tee": "high",
     "inclusionai/ling-3.1-flash": "low",
     "meta/muse-glimmer-1.5": "high",
-    "tencent/hy4-flash": "high"
+    "tencent/hy4-flash": "high",
+    "qwen/qwen3-30b-a3b-instruct-2507": "high"
   },
   "regime_stopped": {},
   "stealth_entries": [
@@ -106,5 +107,5 @@
     }
   ],
   "version": 1,
-  "updated_at": 1798615578416
+  "updated_at": 1798644154241
 }
