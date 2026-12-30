@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026-12-30T00:51:44.689Z",
-  "timestamp": 1798591904689,
+  "savedAt": "2026-12-30T07:26:18.416Z",
+  "timestamp": 1798615578416,
   "models": {
     "moonshotai/kimi-k3.2-flash": {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -30,6 +30,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -1241,13 +1242,13 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "created": 1797250980,
-      "prompt_price": 1.5e-7,
-      "completion_price": 6e-7,
+      "prompt_price": 3e-7,
+      "completion_price": 0.0000012,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "last_updated": 1798591904689,
-      "last_updated_str": "2026-12-30 08:51:44 (Asia/Taipei)",
+      "last_updated": 1798615578416,
+      "last_updated_str": "2026-12-30 15:26:18 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797284775543,
       "expiration_date": null,
@@ -1285,9 +1286,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000003",
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "input_cache_read": "0.000000006",
         "overrides": [
           {
             "utc_days": [
@@ -1384,13 +1385,13 @@
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "created": 1797250980,
-      "prompt_price": 3.8e-8,
-      "completion_price": 1.35e-7,
+      "prompt_price": 5e-8,
+      "completion_price": 1.5e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "last_updated": 1798544808381,
-      "last_updated_str": "2026-12-29 19:46:48 (Asia/Taipei)",
+      "last_updated": 1798615578416,
+      "last_updated_str": "2026-12-30 15:26:18 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797349731796,
       "expiration_date": null,
@@ -1424,14 +1425,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000038",
-        "completion": "0.000000135",
-        "input_cache_read": "0.000000002"
+        "prompt": "0.00000005",
+        "completion": "0.00000015",
+        "input_cache_read": "0"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "max_completion_tokens": 384000,
         "is_moderated": false
       },
       "tags": [
@@ -2253,13 +2254,13 @@
       "id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
       "created": 1796147413,
-      "prompt_price": 4.89e-7,
-      "completion_price": 0.000001467,
+      "prompt_price": 4.67e-7,
+      "completion_price": 0.000001366,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
-      "last_updated": 1798591904689,
-      "last_updated_str": "2026-12-30 08:51:44 (Asia/Taipei)",
+      "last_updated": 1798615578416,
+      "last_updated_str": "2026-12-30 15:26:18 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797644728316,
       "expiration_date": null,
@@ -2291,8 +2292,8 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000489",
-        "completion": "0.000001467",
+        "prompt": "0.000000467",
+        "completion": "0.000001366",
         "input_cache_read": "0.000000015"
       },
       "canonical_slug": "amazon/ergo-1.0-20261201",
@@ -5878,13 +5879,13 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "created": 1792379569,
-      "prompt_price": 7.5e-8,
-      "completion_price": 3e-7,
+      "prompt_price": 1.5e-7,
+      "completion_price": 6e-7,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
-      "last_updated": 1798571828225,
-      "last_updated_str": "2026-12-30 03:17:08 (Asia/Taipei)",
+      "last_updated": 1798615578416,
+      "last_updated_str": "2026-12-30 15:26:18 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1792689747898,
       "expiration_date": null,
@@ -5921,9 +5922,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000075",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015",
         "overrides": [
           {
             "utc_start": 1500,
@@ -9049,13 +9050,13 @@
       "id": "~deepseek/deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
       "created": 1789399150,
-      "prompt_price": 1.5e-7,
-      "completion_price": 6e-7,
+      "prompt_price": 3e-7,
+      "completion_price": 0.0000012,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
-      "last_updated": 1798591904689,
-      "last_updated_str": "2026-12-30 08:51:44 (Asia/Taipei)",
+      "last_updated": 1798615578416,
+      "last_updated_str": "2026-12-30 15:26:18 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -9093,9 +9094,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000003",
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "input_cache_read": "0.000000006",
         "overrides": [
           {
             "utc_days": [
@@ -9742,6 +9743,7 @@
         "include_reasoning",
         "logit_bias",
         "logprobs",
+        "max_completion_tokens",
         "max_tokens",
         "min_p",
         "parallel_tool_calls",
@@ -17108,13 +17110,13 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "created": 1777000679,
-      "prompt_price": 8.9e-7,
-      "completion_price": 0.0000015069,
+      "prompt_price": 9e-7,
+      "completion_price": 0.0000017,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
-      "last_updated": 1798591904689,
-      "last_updated_str": "2026-12-30 08:51:44 (Asia/Taipei)",
+      "last_updated": 1798615578416,
+      "last_updated_str": "2026-12-30 15:26:18 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17129,7 +17131,6 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
-        "logprobs",
         "max_completion_tokens",
         "max_tokens",
         "min_p",
@@ -17146,13 +17147,12 @@
         "tool_choice",
         "tools",
         "top_k",
-        "top_logprobs",
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000089",
-        "completion": "0.0000015069",
-        "input_cache_read": "0.0000002"
+        "prompt": "0.0000009",
+        "completion": "0.0000017",
+        "input_cache_read": "0.00000008"
       },
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
       "top_provider": {
@@ -17620,13 +17620,13 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "created": 1775227989,
-      "prompt_price": 6.375e-8,
-      "completion_price": 1.9125e-7,
+      "prompt_price": 7.5e-8,
+      "completion_price": 2.25e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
-      "last_updated": 1798571828225,
-      "last_updated_str": "2026-12-30 03:17:08 (Asia/Taipei)",
+      "last_updated": 1798615578416,
+      "last_updated_str": "2026-12-30 15:26:18 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17663,9 +17663,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000006375",
-        "completion": "0.00000019125",
-        "input_cache_read": "0.000000031875"
+        "prompt": "0.000000075",
+        "completion": "0.000000225",
+        "input_cache_read": "0.0000000375"
       },
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
       "top_provider": {
@@ -17789,13 +17789,13 @@
       "id": "google/gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
       "created": 1775148486,
-      "prompt_price": 8.3e-8,
-      "completion_price": 1.39e-7,
+      "prompt_price": 5.5e-8,
+      "completion_price": 9.3e-8,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
-      "last_updated": 1798544808381,
-      "last_updated_str": "2026-12-29 19:46:48 (Asia/Taipei)",
+      "last_updated": 1798615578416,
+      "last_updated_str": "2026-12-30 15:26:18 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17832,9 +17832,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000083",
-        "completion": "0.000000139",
-        "input_cache_read": "0.000000042"
+        "prompt": "0.000000055",
+        "completion": "0.000000093",
+        "input_cache_read": "0.000000028"
       },
       "canonical_slug": "google/gemma-4-31b-it-20260402",
       "top_provider": {
