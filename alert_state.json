@@ -11,7 +11,7 @@
     "microsoft/phi-4:2026-12-31T00:00:00.000Z": 1798516070114,
     "langchain/raven-1:free:2027-01-01T00:00:00.000Z": 1798591904689
   },
-  "last_run_at": 1798735830490,
+  "last_run_at": 1798755690689,
   "price_state": {
     "mistralai/mistral-5-flash": "low",
     "mistralai/mistral-5-nano": "low",
@@ -35,9 +35,9 @@
     "~deepseek/deepseek-flash-latest": "high",
     "~deepseek/deepseek-flash-latest:tee": "low",
     "deepseek/deepseek-v4.1-flash": "high",
-    "~z-ai/glm-flash-latest": "high",
+    "~z-ai/glm-flash-latest": "mid",
     "qwen/qwen3.8-flash": "high",
-    "z-ai/glm-5.3-flash": "high",
+    "z-ai/glm-5.3-flash": "mid",
     "qwen/qwen3.8-27b": "high",
     "qwen/qwen3.8-27b:tee": "low",
     "deepseek/deepseek-v4-pro-0813": "high",
@@ -107,5 +107,5 @@
     }
   ],
   "version": 1,
-  "updated_at": 1798735830490
+  "updated_at": 1798755690689
 }
