@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026-12-31T08:41:36.851Z",
-  "timestamp": 1798706496851,
+  "savedAt": "2026-12-31T16:50:30.490Z",
+  "timestamp": 1798735830490,
   "models": {
     "moonshotai/kimi-k3.2-flash": {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -1242,13 +1242,13 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "created": 1797250980,
-      "prompt_price": 3e-7,
-      "completion_price": 0.0000012,
+      "prompt_price": 1.5e-7,
+      "completion_price": 6e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "last_updated": 1798681824590,
-      "last_updated_str": "2026-12-31 09:50:24 (Asia/Taipei)",
+      "last_updated": 1798735830490,
+      "last_updated_str": "2027-01-01 00:50:30 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797284775543,
       "expiration_date": null,
@@ -1286,9 +1286,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000012",
-        "input_cache_read": "0.000000006",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000003",
         "overrides": [
           {
             "utc_days": [
@@ -2190,6 +2190,65 @@
       "is_free": false,
       "provider": "z-ai"
     },
+    "z-ai/glm-5.4:tee": {
+      "id": "z-ai/glm-5.4:tee",
+      "name": "Z.ai: GLM 5.4 (TEE)",
+      "created": 1796186836,
+      "prompt_price": 0.0000014,
+      "completion_price": 0.0000044,
+      "context_length": 262144,
+      "modalities": "text+image+video->text",
+      "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
+      "last_updated": 1798735830490,
+      "last_updated_str": "2027-01-01 00:50:30 (Asia/Taipei)",
+      "last_change_reason": "new_model",
+      "first_seen": 1798735830490,
+      "expiration_date": null,
+      "description_hash": "6dc4cd57f822b393ccc8f0b948f8ba66f690517c154d59cd8bbb6a80486d02fd",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "pricing": {
+        "prompt": "0.0000014",
+        "completion": "0.0000044",
+        "input_cache_read": "0.00000025998"
+      },
+      "canonical_slug": "z-ai/glm-5.4-20261202",
+      "top_provider": {
+        "context_length": 262144,
+        "max_completion_tokens": 131072,
+        "is_moderated": false
+      },
+      "tags": [],
+      "is_free": false,
+      "provider": "z-ai"
+    },
     "amazon/ergo-1.0": {
       "id": "amazon/ergo-1.0",
       "name": "Amazon Ergo",
@@ -2253,13 +2312,13 @@
       "id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
       "created": 1796147413,
-      "prompt_price": 5e-7,
-      "completion_price": 0.000001498,
+      "prompt_price": 4.4e-7,
+      "completion_price": 0.000001317,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
-      "last_updated": 1798706496851,
-      "last_updated_str": "2026-12-31 16:41:36 (Asia/Taipei)",
+      "last_updated": 1798735830490,
+      "last_updated_str": "2027-01-01 00:50:30 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797644728316,
       "expiration_date": null,
@@ -2291,8 +2350,8 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.0000005",
-        "completion": "0.000001498",
+        "prompt": "0.00000044",
+        "completion": "0.000001317",
         "input_cache_read": "0.000000015"
       },
       "canonical_slug": "amazon/ergo-1.0-20261201",
@@ -5878,13 +5937,13 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "created": 1792379569,
-      "prompt_price": 1.5e-7,
-      "completion_price": 6e-7,
+      "prompt_price": 7.5e-8,
+      "completion_price": 3e-7,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
-      "last_updated": 1798681824590,
-      "last_updated_str": "2026-12-31 09:50:24 (Asia/Taipei)",
+      "last_updated": 1798735830490,
+      "last_updated_str": "2027-01-01 00:50:30 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1792689747898,
       "expiration_date": null,
@@ -5921,9 +5980,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075",
         "overrides": [
           {
             "utc_start": 1500,
@@ -6188,14 +6247,14 @@
       "id": "reflection/beam-1.0-501b-a23b",
       "name": "Reflection: Beam 1.0 501B A23B",
       "created": 1792160499,
-      "prompt_price": 1.25e-7,
-      "completion_price": 4e-7,
+      "prompt_price": 2.6e-7,
+      "completion_price": 0.000001,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a...",
-      "last_updated": 1792174519228,
-      "last_updated_str": "2026-10-17 02:15:19 (Asia/Taipei)",
-      "last_change_reason": "價格調降 📉",
+      "last_updated": 1798735830490,
+      "last_updated_str": "2027-01-01 00:50:30 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1792174519228,
       "expiration_date": null,
       "description_hash": "a91f037685f54ba9c9c5fe626252f511249db23ffcf372c9c74b84d6be9c42a0",
@@ -6228,14 +6287,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000125",
-        "completion": "0.0000004",
-        "input_cache_read": "0.000000015"
+        "prompt": "0.00000026",
+        "completion": "0.000001",
+        "input_cache_read": "0.00000004"
       },
       "canonical_slug": "reflection/beam-1.0-501b-a23b-20261016",
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 131072,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "tags": [],
@@ -9049,13 +9108,13 @@
       "id": "~deepseek/deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
       "created": 1789399150,
-      "prompt_price": 3e-7,
-      "completion_price": 0.0000012,
+      "prompt_price": 1.5e-7,
+      "completion_price": 6e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
-      "last_updated": 1798681824590,
-      "last_updated_str": "2026-12-31 09:50:24 (Asia/Taipei)",
+      "last_updated": 1798735830490,
+      "last_updated_str": "2027-01-01 00:50:30 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -9093,9 +9152,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000012",
-        "input_cache_read": "0.000000006",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000003",
         "overrides": [
           {
             "utc_days": [
@@ -9719,13 +9778,13 @@
       "id": "deepseek/deepseek-v4.1-flash",
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "created": 1789021285,
-      "prompt_price": 5e-8,
-      "completion_price": 2.4e-7,
+      "prompt_price": 1.3e-7,
+      "completion_price": 5.9e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
-      "last_updated": 1798293042299,
-      "last_updated_str": "2026-12-26 21:50:42 (Asia/Taipei)",
+      "last_updated": 1798735830490,
+      "last_updated_str": "2027-01-01 00:50:30 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -9762,9 +9821,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000005",
-        "completion": "0.00000024",
-        "input_cache_read": "0.000000024"
+        "prompt": "0.00000013",
+        "completion": "0.00000059",
+        "input_cache_read": "0.000000002"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20260910",
       "top_provider": {
@@ -11182,45 +11241,55 @@
       "id": "~z-ai/glm-latest:tee",
       "name": "Z.ai: GLM Latest (TEE)",
       "created": 1787151053,
-      "prompt_price": 0.0000018,
-      "completion_price": 0.00000575,
-      "context_length": 1048576,
-      "modalities": "text->text",
+      "prompt_price": 0.0000014,
+      "completion_price": 0.0000044,
+      "context_length": 262144,
+      "modalities": "text+image+video->text",
       "description": "This model always redirects to the latest GLM model from Z.ai.",
-      "last_updated": 1797872407654,
-      "last_updated_str": "2026-12-22 01:00:07 (Asia/Taipei)",
-      "last_change_reason": "new_model",
+      "last_updated": 1798735830490,
+      "last_updated_str": "2027-01-01 00:50:30 (Asia/Taipei)",
+      "last_change_reason": "price_change+context_change",
       "first_seen": 1797872407654,
       "expiration_date": null,
       "description_hash": "c890f7bccc2f33b64c36ece2d9da2e080409a1c830e56882a1d3f9df13811574",
       "input_modalities": [
-        "text"
+        "text",
+        "image",
+        "video"
       ],
       "output_modalities": [
         "text"
       ],
       "supported_parameters": [
+        "frequency_penalty",
         "include_reasoning",
         "logprobs",
         "max_tokens",
         "parallel_tool_calls",
+        "presence_penalty",
         "reasoning",
         "reasoning_effort",
+        "repetition_penalty",
         "response_format",
+        "seed",
+        "stop",
         "structured_outputs",
+        "temperature",
         "tool_choice",
         "tools",
-        "top_logprobs"
+        "top_k",
+        "top_logprobs",
+        "top_p"
       ],
       "pricing": {
-        "prompt": "0.0000018",
-        "completion": "0.00000575",
-        "input_cache_read": "0.00000045"
+        "prompt": "0.0000014",
+        "completion": "0.0000044",
+        "input_cache_read": "0.00000025998"
       },
       "canonical_slug": "~z-ai/glm-latest",
       "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "context_length": 262144,
+        "max_completion_tokens": 131072,
         "is_moderated": false
       },
       "tags": [
@@ -23522,110 +23591,6 @@
       "is_free": false,
       "provider": "anthropic"
     },
-    "mistralai/codestral-2508": {
-      "id": "mistralai/codestral-2508",
-      "name": "Mistral: Codestral 2508",
-      "created": 1754079630,
-      "prompt_price": 3e-7,
-      "completion_price": 9e-7,
-      "context_length": 256000,
-      "modalities": "text+file->text",
-      "description": "Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation.\n\n[Blog Post](https://mistral.ai/news/codestral-25-08)",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "新模型上架",
-      "first_seen": 1790165464834,
-      "expiration_date": "2026-12-31",
-      "description_hash": "cf9471a2024eef75577d911ee010853571bcf6d0652cb8cf2c424a9fb3caa4c7",
-      "input_modalities": [
-        "text",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "max_tokens",
-        "prediction",
-        "presence_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000009",
-        "input_cache_read": "0.00000003"
-      },
-      "canonical_slug": "mistralai/codestral-2508",
-      "top_provider": {
-        "context_length": 256000,
-        "max_completion_tokens": 204800,
-        "is_moderated": false
-      },
-      "tags": [],
-      "is_free": false,
-      "provider": "mistralai"
-    },
-    "mistralai/codestral-2508:batch": {
-      "id": "mistralai/codestral-2508:batch",
-      "name": "Mistral: Codestral 2508 (batch)",
-      "created": 1754079630,
-      "prompt_price": 1.5e-7,
-      "completion_price": 4.5e-7,
-      "context_length": 256000,
-      "modalities": "text+file->text",
-      "description": "Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation.\n\n[Blog Post](https://mistral.ai/news/codestral-25-08)",
-      "last_updated": 1795660249370,
-      "last_updated_str": "2026-11-26 10:30:49 (Asia/Taipei)",
-      "last_change_reason": "新模型上架",
-      "first_seen": 1795660249370,
-      "expiration_date": "2026-12-31",
-      "description_hash": "cf9471a2024eef75577d911ee010853571bcf6d0652cb8cf2c424a9fb3caa4c7",
-      "input_modalities": [
-        "text",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "max_tokens",
-        "prediction",
-        "presence_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.00000045",
-        "input_cache_read": "0.000000015"
-      },
-      "canonical_slug": "mistralai/codestral-2508",
-      "top_provider": {
-        "context_length": 256000,
-        "max_completion_tokens": 204800,
-        "is_moderated": false
-      },
-      "tags": [
-        "batch"
-      ],
-      "is_free": false,
-      "provider": "mistralai"
-    },
     "qwen/qwen3-coder-30b-a3b-instruct": {
       "id": "qwen/qwen3-coder-30b-a3b-instruct",
       "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
@@ -25078,13 +25043,13 @@
       "id": "google/gemma-3-4b-it",
       "name": "Google: Gemma 3 4B",
       "created": 1741905510,
-      "prompt_price": 4e-8,
-      "completion_price": 5e-8,
+      "prompt_price": 5e-8,
+      "completion_price": 1e-7,
       "context_length": 131072,
       "modalities": "text+image->text",
       "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
-      "last_updated": 1798681824590,
-      "last_updated_str": "2026-12-31 09:50:24 (Asia/Taipei)",
+      "last_updated": 1798735830490,
+      "last_updated_str": "2027-01-01 00:50:30 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -25114,14 +25079,13 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000004",
-        "completion": "0.00000005",
-        "input_cache_read": "0.00000002"
+        "prompt": "0.00000005",
+        "completion": "0.0000001"
       },
       "canonical_slug": "google/gemma-3-4b-it",
       "top_provider": {
         "context_length": 131072,
-        "max_completion_tokens": 117964,
+        "max_completion_tokens": 16384,
         "is_moderated": false
       },
       "tags": [],
@@ -25786,56 +25750,6 @@
       "tags": [],
       "is_free": false,
       "provider": "perplexity"
-    },
-    "microsoft/phi-4": {
-      "id": "microsoft/phi-4",
-      "name": "Microsoft: Phi 4",
-      "created": 1736489872,
-      "prompt_price": 7e-8,
-      "completion_price": 1.4e-7,
-      "context_length": 16384,
-      "modalities": "text->text",
-      "description": "[Microsoft Research](/microsoft) Phi-4 is designed to perform well in complex reasoning tasks and can operate efficiently in situations with limited memory or where quick responses are needed. At 14 billion...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "新模型上架",
-      "first_seen": 1790165464834,
-      "expiration_date": "2026-12-31",
-      "description_hash": "0e21e6b241f9627c9b66cc5080bb8909ab2ca85b7f7a90fc332e424697139cf6",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "logit_bias",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "top_k",
-        "top_p"
-      ],
-      "pricing": {
-        "prompt": "0.00000007",
-        "completion": "0.00000014"
-      },
-      "canonical_slug": "microsoft/phi-4",
-      "top_provider": {
-        "context_length": 16384,
-        "max_completion_tokens": 14745,
-        "is_moderated": false
-      },
-      "tags": [],
-      "is_free": false,
-      "provider": "microsoft"
     },
     "deepseek/deepseek-chat": {
       "id": "deepseek/deepseek-chat",
