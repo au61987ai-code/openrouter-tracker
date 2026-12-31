@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026-12-31T01:50:24.590Z",
-  "timestamp": 1798681824590,
+  "savedAt": "2026-12-31T08:41:36.851Z",
+  "timestamp": 1798706496851,
   "models": {
     "moonshotai/kimi-k3.2-flash": {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -1790,13 +1790,13 @@
       "id": "qwen/qwen4-35b-a3b",
       "name": "Qwen: Qwen4 35B A3B",
       "created": 1796350868,
-      "prompt_price": 6e-8,
-      "completion_price": 3.6e-7,
+      "prompt_price": 2e-8,
+      "completion_price": 1.5e-7,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
-      "last_updated": 1798591904689,
-      "last_updated_str": "2026-12-30 08:51:44 (Asia/Taipei)",
+      "last_updated": 1798706496851,
+      "last_updated_str": "2026-12-31 16:41:36 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1796421825766,
       "expiration_date": null,
@@ -1834,13 +1834,12 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000006",
-        "completion": "0.00000036",
-        "input_cache_read": "0.000000003"
+        "prompt": "0.00000002",
+        "completion": "0.00000015"
       },
       "canonical_slug": "qwen/qwen4-35b-a3b-20261203",
       "top_provider": {
-        "context_length": 1048576,
+        "context_length": 500000,
         "max_completion_tokens": 65536,
         "is_moderated": false
       },
@@ -2254,13 +2253,13 @@
       "id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
       "created": 1796147413,
-      "prompt_price": 4.58e-7,
-      "completion_price": 0.000001338,
+      "prompt_price": 5e-7,
+      "completion_price": 0.000001498,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
-      "last_updated": 1798681824590,
-      "last_updated_str": "2026-12-31 09:50:24 (Asia/Taipei)",
+      "last_updated": 1798706496851,
+      "last_updated_str": "2026-12-31 16:41:36 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797644728316,
       "expiration_date": null,
@@ -2292,8 +2291,8 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000458",
-        "completion": "0.000001338",
+        "prompt": "0.0000005",
+        "completion": "0.000001498",
         "input_cache_read": "0.000000015"
       },
       "canonical_slug": "amazon/ergo-1.0-20261201",
@@ -17110,13 +17109,13 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "created": 1777000679,
-      "prompt_price": 9e-7,
-      "completion_price": 0.0000017,
+      "prompt_price": 0.0000013,
+      "completion_price": 0.0000026,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
-      "last_updated": 1798681824590,
-      "last_updated_str": "2026-12-31 09:50:24 (Asia/Taipei)",
+      "last_updated": 1798706496851,
+      "last_updated_str": "2026-12-31 16:41:36 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17150,14 +17149,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.0000009",
-        "completion": "0.0000017",
-        "input_cache_read": "0.00000008"
+        "prompt": "0.0000013",
+        "completion": "0.0000026",
+        "input_cache_read": "0.0000001"
       },
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 393216,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "tags": [],
@@ -17789,13 +17788,13 @@
       "id": "google/gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
       "created": 1775148486,
-      "prompt_price": 8.7e-8,
-      "completion_price": 1.46e-7,
+      "prompt_price": 5.9e-8,
+      "completion_price": 9.8e-8,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
-      "last_updated": 1798666192904,
-      "last_updated_str": "2026-12-31 05:29:52 (Asia/Taipei)",
+      "last_updated": 1798706496851,
+      "last_updated_str": "2026-12-31 16:41:36 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17832,9 +17831,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000087",
-        "completion": "0.000000146",
-        "input_cache_read": "0.000000044"
+        "prompt": "0.000000059",
+        "completion": "0.000000098",
+        "input_cache_read": "0.000000029"
       },
       "canonical_slug": "google/gemma-4-31b-it-20260402",
       "top_provider": {
