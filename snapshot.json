@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026-12-30T21:29:52.904Z",
-  "timestamp": 1798666192904,
+  "savedAt": "2026-12-31T01:50:24.590Z",
+  "timestamp": 1798681824590,
   "models": {
     "moonshotai/kimi-k3.2-flash": {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -1242,13 +1242,13 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "created": 1797250980,
-      "prompt_price": 1.5e-7,
-      "completion_price": 6e-7,
+      "prompt_price": 3e-7,
+      "completion_price": 0.0000012,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "last_updated": 1798644154241,
-      "last_updated_str": "2026-12-30 23:22:34 (Asia/Taipei)",
+      "last_updated": 1798681824590,
+      "last_updated_str": "2026-12-31 09:50:24 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797284775543,
       "expiration_date": null,
@@ -1286,9 +1286,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000003",
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "input_cache_read": "0.000000006",
         "overrides": [
           {
             "utc_days": [
@@ -2254,13 +2254,13 @@
       "id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
       "created": 1796147413,
-      "prompt_price": 4.96e-7,
-      "completion_price": 0.000001451,
+      "prompt_price": 4.58e-7,
+      "completion_price": 0.000001338,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
-      "last_updated": 1798644154241,
-      "last_updated_str": "2026-12-30 23:22:34 (Asia/Taipei)",
+      "last_updated": 1798681824590,
+      "last_updated_str": "2026-12-31 09:50:24 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1797644728316,
       "expiration_date": null,
@@ -2292,8 +2292,8 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000496",
-        "completion": "0.000001451",
+        "prompt": "0.000000458",
+        "completion": "0.000001338",
         "input_cache_read": "0.000000015"
       },
       "canonical_slug": "amazon/ergo-1.0-20261201",
@@ -4491,7 +4491,7 @@
       "top_provider": {
         "context_length": 1000000,
         "max_completion_tokens": 128000,
-        "is_moderated": false
+        "is_moderated": true
       },
       "tags": [],
       "is_free": false,
@@ -5879,13 +5879,13 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "created": 1792379569,
-      "prompt_price": 7.5e-8,
-      "completion_price": 3e-7,
+      "prompt_price": 1.5e-7,
+      "completion_price": 6e-7,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
-      "last_updated": 1798644154241,
-      "last_updated_str": "2026-12-30 23:22:34 (Asia/Taipei)",
+      "last_updated": 1798681824590,
+      "last_updated_str": "2026-12-31 09:50:24 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1792689747898,
       "expiration_date": null,
@@ -5922,9 +5922,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000075",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015",
         "overrides": [
           {
             "utc_start": 1500,
@@ -9050,13 +9050,13 @@
       "id": "~deepseek/deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
       "created": 1789399150,
-      "prompt_price": 1.5e-7,
-      "completion_price": 6e-7,
+      "prompt_price": 3e-7,
+      "completion_price": 0.0000012,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
-      "last_updated": 1798644154241,
-      "last_updated_str": "2026-12-30 23:22:34 (Asia/Taipei)",
+      "last_updated": 1798681824590,
+      "last_updated_str": "2026-12-31 09:50:24 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -9094,9 +9094,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000003",
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "input_cache_read": "0.000000006",
         "overrides": [
           {
             "utc_days": [
@@ -9765,7 +9765,7 @@
       "pricing": {
         "prompt": "0.00000005",
         "completion": "0.00000024",
-        "input_cache_read": "0.000000018"
+        "input_cache_read": "0.000000024"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20260910",
       "top_provider": {
@@ -9895,7 +9895,7 @@
       "top_provider": {
         "context_length": 1050000,
         "max_completion_tokens": 128000,
-        "is_moderated": true
+        "is_moderated": false
       },
       "tags": [],
       "is_free": false,
@@ -11567,14 +11567,14 @@
       "id": "qwen/qwen3.8-27b:batch",
       "name": "Qwen: Qwen3.8 27B (batch)",
       "created": 1786722910,
-      "prompt_price": 1.6e-7,
-      "completion_price": 0.000002,
+      "prompt_price": 1.2e-7,
+      "completion_price": 0.0000015,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
-      "last_updated": 1794001166929,
-      "last_updated_str": "2026-11-07 05:39:26 (Asia/Taipei)",
-      "last_change_reason": "新模型上架",
+      "last_updated": 1798681824590,
+      "last_updated_str": "2026-12-31 09:50:24 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1794001166929,
       "expiration_date": null,
       "description_hash": "c6ab259fb7ac1f27bb33acf8bafd14ba4da620a94cead5f765c27bb31a26f34d",
@@ -11608,9 +11608,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000016",
-        "completion": "0.000002",
-        "input_cache_read": "0.00000004"
+        "prompt": "0.00000012",
+        "completion": "0.0000015",
+        "input_cache_read": "0.00000003"
       },
       "canonical_slug": "qwen/qwen3.8-27b-20260814",
       "top_provider": {
@@ -14882,7 +14882,7 @@
       "top_provider": {
         "context_length": 1000000,
         "max_completion_tokens": 128000,
-        "is_moderated": false
+        "is_moderated": true
       },
       "tags": [
         "alias"
@@ -17110,13 +17110,13 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "created": 1777000679,
-      "prompt_price": 8.9908e-7,
-      "completion_price": 0.00000179816,
+      "prompt_price": 9e-7,
+      "completion_price": 0.0000017,
       "context_length": 1048576,
       "modalities": "text->text",
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
-      "last_updated": 1798666192904,
-      "last_updated_str": "2026-12-31 05:29:52 (Asia/Taipei)",
+      "last_updated": 1798681824590,
+      "last_updated_str": "2026-12-31 09:50:24 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17150,9 +17150,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000089908",
-        "completion": "0.00000179816",
-        "input_cache_read": "0.00000007448"
+        "prompt": "0.0000009",
+        "completion": "0.0000017",
+        "input_cache_read": "0.00000008"
       },
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
       "top_provider": {
@@ -23284,7 +23284,8 @@
       ],
       "pricing": {
         "prompt": "0.0000000296",
-        "completion": "0.000000136"
+        "completion": "0.000000136",
+        "input_cache_read": "0.0000000148"
       },
       "canonical_slug": "openai/gpt-oss-120b",
       "top_provider": {
@@ -23455,7 +23456,8 @@
       ],
       "pricing": {
         "prompt": "0.000000024",
-        "completion": "0.000000112"
+        "completion": "0.000000112",
+        "input_cache_read": "0.000000012"
       },
       "canonical_slug": "openai/gpt-oss-20b",
       "top_provider": {
@@ -25077,13 +25079,13 @@
       "id": "google/gemma-3-4b-it",
       "name": "Google: Gemma 3 4B",
       "created": 1741905510,
-      "prompt_price": 5e-8,
-      "completion_price": 1e-7,
+      "prompt_price": 4e-8,
+      "completion_price": 5e-8,
       "context_length": 131072,
       "modalities": "text+image->text",
       "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
-      "last_updated": 1798047546492,
-      "last_updated_str": "2026-12-24 01:39:06 (Asia/Taipei)",
+      "last_updated": 1798681824590,
+      "last_updated_str": "2026-12-31 09:50:24 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -25113,13 +25115,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000005",
-        "completion": "0.0000001"
+        "prompt": "0.00000004",
+        "completion": "0.00000005",
+        "input_cache_read": "0.00000002"
       },
       "canonical_slug": "google/gemma-3-4b-it",
       "top_provider": {
         "context_length": 131072,
-        "max_completion_tokens": 16384,
+        "max_completion_tokens": 117964,
         "is_moderated": false
       },
       "tags": [],
