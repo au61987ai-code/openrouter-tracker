@@ -1,7 +1,51 @@
 {
-  "savedAt": "2027-01-01T10:28:58.055Z",
-  "timestamp": 1798799338055,
+  "savedAt": "2027-01-01T18:23:47.462Z",
+  "timestamp": 1798827827462,
   "models": {
+    "river/river-1-base": {
+      "id": "river/river-1-base",
+      "name": "River: River-1 Base",
+      "created": 1798811598,
+      "prompt_price": 0.000001,
+      "completion_price": 0.000005,
+      "context_length": 1048576,
+      "modalities": "text->text",
+      "description": "River-1 Base is a pretrained base model, not a chat or instruction-tuned model. It predicts the continuation of raw text or code, so it won't reliably answer questions or follow...",
+      "last_updated": 1798827827462,
+      "last_updated_str": "2027-01-02 02:23:47 (Asia/Taipei)",
+      "last_change_reason": "new_model",
+      "first_seen": 1798827827462,
+      "expiration_date": null,
+      "description_hash": "634a5f36fb649fbcaeeb40ea1a894055ffe618bbfb40772a3f58bd1cc8d9cbdd",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "max_tokens",
+        "seed",
+        "stop",
+        "temperature",
+        "top_k",
+        "top_p"
+      ],
+      "pricing": {
+        "prompt": "0.000001",
+        "completion": "0.000005",
+        "input_cache_read": "0.0000001"
+      },
+      "canonical_slug": "river/river-1-base-20261231",
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 131072,
+        "is_moderated": false
+      },
+      "tags": [],
+      "is_free": false,
+      "provider": "river"
+    },
     "moonshotai/kimi-k3.2-flash": {
       "id": "moonshotai/kimi-k3.2-flash",
       "name": "MoonshotAI: Kimi K3.2 Flash",
@@ -916,14 +960,14 @@
       "id": "mistralai/mistral-5-flash",
       "name": "Mistral: Mistral 5 Flash",
       "created": 1797522689,
-      "prompt_price": 8.4e-8,
-      "completion_price": 2.4e-7,
+      "prompt_price": 1.68e-7,
+      "completion_price": 4.8e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window...",
-      "last_updated": 1797532993756,
-      "last_updated_str": "2026-12-18 02:43:13 (Asia/Taipei)",
-      "last_change_reason": "價格調降 📉",
+      "last_updated": 1798827827462,
+      "last_updated_str": "2027-01-02 02:23:47 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1797532993756,
       "expiration_date": null,
       "description_hash": "d7eb224bfeb19c541c03f0ab09251b8b1bd9c28353cc64f83b7e03227b143828",
@@ -953,9 +997,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000084",
-        "completion": "0.00000024",
-        "input_cache_read": "0.00000001"
+        "prompt": "0.000000168",
+        "completion": "0.00000048",
+        "input_cache_read": "0.00000002"
       },
       "canonical_slug": "mistralai/mistral-5-flash-20261217",
       "top_provider": {
@@ -971,14 +1015,14 @@
       "id": "mistralai/mistral-5-nano",
       "name": "Mistral: Mistral 5 Nano",
       "created": 1797522689,
-      "prompt_price": 4.2e-8,
-      "completion_price": 1.2e-7,
+      "prompt_price": 8.4e-8,
+      "completion_price": 2.4e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
-      "last_updated": 1797532993756,
-      "last_updated_str": "2026-12-18 02:43:13 (Asia/Taipei)",
-      "last_change_reason": "價格調降 📉",
+      "last_updated": 1798827827462,
+      "last_updated_str": "2027-01-02 02:23:47 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1797532993756,
       "expiration_date": null,
       "description_hash": "e117d07dc045443db3d3cab87a80f801233a6c4498566b32475503cf3e3a9e1e",
@@ -1008,9 +1052,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000042",
-        "completion": "0.00000012",
-        "input_cache_read": "0.000000005"
+        "prompt": "0.000000084",
+        "completion": "0.00000024",
+        "input_cache_read": "0.00000001"
       },
       "canonical_slug": "mistralai/mistral-5-nano-20261217",
       "top_provider": {
@@ -1103,7 +1147,7 @@
       "pricing": {
         "prompt": "0.000000001875",
         "completion": "0",
-        "request": "0.00075",
+        "request": "0.0005625",
         "overrides": [
           {
             "min_unit_index": 200000,
@@ -5944,13 +5988,13 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "created": 1792379569,
-      "prompt_price": 1.5e-7,
-      "completion_price": 6e-7,
+      "prompt_price": 7.5e-8,
+      "completion_price": 3e-7,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
-      "last_updated": 1798772194406,
-      "last_updated_str": "2027-01-01 10:56:34 (Asia/Taipei)",
+      "last_updated": 1798827827462,
+      "last_updated_str": "2027-01-02 02:23:47 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1792689747898,
       "expiration_date": null,
@@ -5987,9 +6031,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075",
         "overrides": [
           {
             "utc_start": 1500,
@@ -17863,13 +17907,13 @@
       "id": "google/gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
       "created": 1775148486,
-      "prompt_price": 5.9e-8,
-      "completion_price": 9.8e-8,
+      "prompt_price": 7.9e-8,
+      "completion_price": 1.32e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
-      "last_updated": 1798799338055,
-      "last_updated_str": "2027-01-01 18:28:58 (Asia/Taipei)",
+      "last_updated": 1798827827462,
+      "last_updated_str": "2027-01-02 02:23:47 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17906,9 +17950,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000059",
-        "completion": "0.000000098",
-        "input_cache_read": "0.000000029"
+        "prompt": "0.000000079",
+        "completion": "0.000000132",
+        "input_cache_read": "0.000000039"
       },
       "canonical_slug": "google/gemma-4-31b-it-20260402",
       "top_provider": {
