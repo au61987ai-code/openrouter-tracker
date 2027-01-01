@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:56:34.406Z",
+  "generated_at": "2027-01-01T10:28:58.055Z",
   "tasks": {
     "classification_summary": {
       "free": [
@@ -429,25 +429,25 @@
           "expiration_date": null
         },
         {
-          "model_id": "openai/gpt-6-luna",
-          "name": "OpenAI: GPT-6 Luna",
-          "prompt_per_m": 0.09999999999999999,
-          "completion_per_m": 0.5,
-          "context_length": 1050000,
+          "model_id": "openai/gpt-oss-safeguard-20b",
+          "name": "OpenAI: gpt-oss-safeguard-20b",
+          "prompt_per_m": 0.07,
+          "completion_per_m": 0.19999999999999998,
+          "context_length": 131072,
           "tools": true,
           "price_state": "unknown",
-          "median_14d_prompt_per_m": null,
+          "median_14d_prompt_per_m": 0.07,
           "quality_score": null,
           "quality_note": "未評測",
           "tags": [],
           "expiration_date": null
         },
         {
-          "model_id": "openai/gpt-oss-safeguard-20b",
-          "name": "OpenAI: gpt-oss-safeguard-20b",
-          "prompt_per_m": 0.16999999999999998,
-          "completion_per_m": 0.36,
-          "context_length": 131072,
+          "model_id": "openai/gpt-6-luna",
+          "name": "OpenAI: GPT-6 Luna",
+          "prompt_per_m": 0.09999999999999999,
+          "completion_per_m": 0.5,
+          "context_length": 1050000,
           "tools": true,
           "price_state": "unknown",
           "median_14d_prompt_per_m": null,
