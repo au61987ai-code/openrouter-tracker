@@ -1,6 +1,6 @@
 {
-  "savedAt": "2026-12-31T22:21:30.689Z",
-  "timestamp": 1798755690689,
+  "savedAt": "2027-01-01T02:56:34.406Z",
+  "timestamp": 1798772194406,
   "models": {
     "moonshotai/kimi-k3.2-flash": {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -1078,20 +1078,20 @@
       "is_free": false,
       "provider": "nex-agi"
     },
-    "langchain/raven-1:free": {
-      "id": "langchain/raven-1:free",
-      "name": "LangChain: raven-1 (free)",
+    "langchain/raven-1": {
+      "id": "langchain/raven-1",
+      "name": "LangChain: raven-1",
       "created": 1797448485,
-      "prompt_price": 0,
+      "prompt_price": 1.875e-9,
       "completion_price": 0,
       "context_length": 5000000,
       "modalities": "text->decisions",
       "description": "raven-1 is LangChain's trajectory model. It takes an agent trajectory (the messages, tool calls, and tool results from an agent run) and returns scores and labels for it rather than...",
-      "last_updated": 1797872407654,
-      "last_updated_str": "2026-12-22 01:00:07 (Asia/Taipei)",
-      "last_change_reason": "expiration_change",
-      "first_seen": 1797816186523,
-      "expiration_date": "2027-01-01T00:00:00Z",
+      "last_updated": 1798772194406,
+      "last_updated_str": "2027-01-01 10:56:34 (Asia/Taipei)",
+      "last_change_reason": "new_model",
+      "first_seen": 1798772194406,
+      "expiration_date": null,
       "description_hash": "8caa601aaef9838ad67b666613d1ebd93ba0b01b088e0df4d721067dba8b125d",
       "input_modalities": [
         "text"
@@ -1101,8 +1101,15 @@
       ],
       "supported_parameters": [],
       "pricing": {
-        "prompt": "0",
-        "completion": "0"
+        "prompt": "0.000000001875",
+        "completion": "0",
+        "request": "0.00075",
+        "overrides": [
+          {
+            "min_unit_index": 200000,
+            "prompt": "0.000000000375"
+          }
+        ]
       },
       "canonical_slug": "langchain/raven-1-20261208",
       "top_provider": {
@@ -1111,12 +1118,9 @@
         "is_moderated": false
       },
       "tags": [
-        "decision",
-        "limited-free",
-        "watchlist",
-        "beta"
+        "decision"
       ],
-      "is_free": true,
+      "is_free": false,
       "provider": "langchain"
     },
     "google/lyria-4": {
@@ -5940,13 +5944,13 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "created": 1792379569,
-      "prompt_price": 7.5e-8,
-      "completion_price": 3e-7,
+      "prompt_price": 1.5e-7,
+      "completion_price": 6e-7,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
-      "last_updated": 1798735830490,
-      "last_updated_str": "2027-01-01 00:50:30 (Asia/Taipei)",
+      "last_updated": 1798772194406,
+      "last_updated_str": "2027-01-01 10:56:34 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1792689747898,
       "expiration_date": null,
@@ -5983,9 +5987,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000075",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015",
         "overrides": [
           {
             "utc_start": 1500,
@@ -9781,13 +9785,13 @@
       "id": "deepseek/deepseek-v4.1-flash",
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "created": 1789021285,
-      "prompt_price": 1.3e-7,
-      "completion_price": 5.9e-7,
+      "prompt_price": 5e-8,
+      "completion_price": 2.4e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
-      "last_updated": 1798735830490,
-      "last_updated_str": "2027-01-01 00:50:30 (Asia/Taipei)",
+      "last_updated": 1798772194406,
+      "last_updated_str": "2027-01-01 10:56:34 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -9824,9 +9828,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000013",
-        "completion": "0.00000059",
-        "input_cache_read": "0.000000002"
+        "prompt": "0.00000005",
+        "completion": "0.00000024",
+        "input_cache_read": "0.000000024"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20260910",
       "top_provider": {
@@ -16824,14 +16828,14 @@
       "id": "qwen/qwen3.6-27b",
       "name": "Qwen: Qwen3.6 27B",
       "created": 1777255064,
-      "prompt_price": 4.5e-7,
+      "prompt_price": 3.2e-7,
       "completion_price": 0.0000032,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "價格調漲 📈",
+      "last_updated": 1798772194406,
+      "last_updated_str": "2027-01-01 10:56:34 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
       "description_hash": "3535b7a4fc051d91bae9d56ca705fab0a71eec5ae209599d086ebf7cc5c4d5db",
@@ -16866,14 +16870,13 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000045",
-        "completion": "0.0000032",
-        "input_cache_read": "0.0000001"
+        "prompt": "0.00000032",
+        "completion": "0.0000032"
       },
       "canonical_slug": "qwen/qwen3.6-27b-20260422",
       "top_provider": {
         "context_length": 262144,
-        "max_completion_tokens": 32768,
+        "max_completion_tokens": 81920,
         "is_moderated": false
       },
       "tags": [],
@@ -17691,13 +17694,13 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "created": 1775227989,
-      "prompt_price": 4.55e-8,
-      "completion_price": 2.21e-7,
+      "prompt_price": 3.2878e-8,
+      "completion_price": 1.20553e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
-      "last_updated": 1798644154241,
-      "last_updated_str": "2026-12-30 23:22:34 (Asia/Taipei)",
+      "last_updated": 1798772194406,
+      "last_updated_str": "2027-01-01 10:56:34 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17734,9 +17737,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.0000000455",
-        "completion": "0.000000221",
-        "input_cache_read": "0.00000002275"
+        "prompt": "0.000000032878",
+        "completion": "0.000000120553",
+        "input_cache_read": "0.000000009225"
       },
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
       "top_provider": {
@@ -17860,13 +17863,13 @@
       "id": "google/gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
       "created": 1775148486,
-      "prompt_price": 5.9e-8,
-      "completion_price": 9.8e-8,
+      "prompt_price": 7.9e-8,
+      "completion_price": 1.32e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
-      "last_updated": 1798706496851,
-      "last_updated_str": "2026-12-31 16:41:36 (Asia/Taipei)",
+      "last_updated": 1798772194406,
+      "last_updated_str": "2027-01-01 10:56:34 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17903,9 +17906,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000059",
-        "completion": "0.000000098",
-        "input_cache_read": "0.000000029"
+        "prompt": "0.000000079",
+        "completion": "0.000000132",
+        "input_cache_read": "0.000000039"
       },
       "canonical_slug": "google/gemma-4-31b-it-20260402",
       "top_provider": {
@@ -18466,11 +18469,11 @@
       "context_length": 400000,
       "modalities": "text+image+file->text",
       "description": "GPT-5.4 nano is the most lightweight and cost-efficient variant of the GPT-5.4 family, optimized for speed-critical and high-volume tasks. It supports text and image inputs and is designed for low-latency...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "新模型上架",
+      "last_updated": 1798772194406,
+      "last_updated_str": "2027-01-01 10:56:34 (Asia/Taipei)",
+      "last_change_reason": "expiration_change",
       "first_seen": 1790165464834,
-      "expiration_date": null,
+      "expiration_date": "2027-04-01",
       "description_hash": "5207625a91df5d36efcbf21730b89665d8e51f0c3cf3904316b221dc1c16a923",
       "input_modalities": [
         "file",
@@ -18519,11 +18522,11 @@
       "context_length": 400000,
       "modalities": "text+image+file->text",
       "description": "GPT-5.4 nano is the most lightweight and cost-efficient variant of the GPT-5.4 family, optimized for speed-critical and high-volume tasks. It supports text and image inputs and is designed for low-latency...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "新模型上架",
+      "last_updated": 1798772194406,
+      "last_updated_str": "2027-01-01 10:56:34 (Asia/Taipei)",
+      "last_change_reason": "expiration_change",
       "first_seen": 1790165464834,
-      "expiration_date": null,
+      "expiration_date": "2027-04-01",
       "description_hash": "5207625a91df5d36efcbf21730b89665d8e51f0c3cf3904316b221dc1c16a923",
       "input_modalities": [
         "file",
@@ -19315,14 +19318,14 @@
       "id": "qwen/qwen3.5-27b",
       "name": "Qwen: Qwen3.5-27B",
       "created": 1772053810,
-      "prompt_price": 2.6e-7,
-      "completion_price": 0.0000026,
+      "prompt_price": 1.95e-7,
+      "completion_price": 0.00000156,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "價格調漲 📈",
+      "last_updated": 1798772194406,
+      "last_updated_str": "2027-01-01 10:56:34 (Asia/Taipei)",
+      "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
       "description_hash": "fcc52d2946b5a9986316888830798c0e0b775af6c0dd6969be8d90caeaecd4a8",
@@ -19357,13 +19360,13 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000026",
-        "completion": "0.0000026"
+        "prompt": "0.000000195",
+        "completion": "0.00000156"
       },
       "canonical_slug": "qwen/qwen3.5-27b-20260224",
       "top_provider": {
         "context_length": 262144,
-        "max_completion_tokens": 81920,
+        "max_completion_tokens": 65536,
         "is_moderated": false
       },
       "tags": [],
@@ -19617,11 +19620,11 @@
       "context_length": 400000,
       "modalities": "text+image+file->text",
       "description": "GPT-5.3-Codex is OpenAI’s most advanced agentic coding model, combining the frontier software engineering performance of GPT-5.2-Codex with the broader reasoning and professional knowledge capabilities of GPT-5.2. It achieves state-of-the-art results...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "新模型上架",
+      "last_updated": 1798772194406,
+      "last_updated_str": "2027-01-01 10:56:34 (Asia/Taipei)",
+      "last_change_reason": "expiration_change",
       "first_seen": 1790165464834,
-      "expiration_date": null,
+      "expiration_date": "2027-04-01",
       "description_hash": "19a94e9e9df2012b1ce6ac36c374f4f94ee211c64971347c5574997381382c0d",
       "input_modalities": [
         "text",
@@ -21686,6 +21689,7 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
+        "logprobs",
         "max_tokens",
         "min_p",
         "parallel_tool_calls",
@@ -21700,6 +21704,7 @@
         "tool_choice",
         "tools",
         "top_k",
+        "top_logprobs",
         "top_p"
       ],
       "pricing": {
@@ -21893,11 +21898,11 @@
       "context_length": 400000,
       "modalities": "text+image+file->text",
       "description": "GPT-5.1 is the latest frontier-grade model in the GPT-5 series, offering stronger general-purpose reasoning, improved instruction adherence, and a more natural conversational style compared to GPT-5. It uses adaptive reasoning...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "新模型上架",
+      "last_updated": 1798772194406,
+      "last_updated_str": "2027-01-01 10:56:34 (Asia/Taipei)",
+      "last_change_reason": "expiration_change",
       "first_seen": 1790165464834,
-      "expiration_date": null,
+      "expiration_date": "2027-04-01",
       "description_hash": "8ce824ced3682b8d485865d55d183cd65fd10d1b77a469dee7b90fd7f49a7b64",
       "input_modalities": [
         "image",
@@ -21946,11 +21951,11 @@
       "context_length": 400000,
       "modalities": "text+image+file->text",
       "description": "GPT-5.1 is the latest frontier-grade model in the GPT-5 series, offering stronger general-purpose reasoning, improved instruction adherence, and a more natural conversational style compared to GPT-5. It uses adaptive reasoning...",
-      "last_updated": 1790165464834,
-      "last_updated_str": "2026-09-23 20:11:04 (Asia/Taipei)",
-      "last_change_reason": "新模型上架",
+      "last_updated": 1798772194406,
+      "last_updated_str": "2027-01-01 10:56:34 (Asia/Taipei)",
+      "last_change_reason": "expiration_change",
       "first_seen": 1790165464834,
-      "expiration_date": null,
+      "expiration_date": "2027-04-01",
       "description_hash": "8ce824ced3682b8d485865d55d183cd65fd10d1b77a469dee7b90fd7f49a7b64",
       "input_modalities": [
         "image",
@@ -25046,13 +25051,13 @@
       "id": "google/gemma-3-4b-it",
       "name": "Google: Gemma 3 4B",
       "created": 1741905510,
-      "prompt_price": 5e-8,
-      "completion_price": 1e-7,
+      "prompt_price": 4e-8,
+      "completion_price": 5e-8,
       "context_length": 131072,
       "modalities": "text+image->text",
       "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
-      "last_updated": 1798735830490,
-      "last_updated_str": "2027-01-01 00:50:30 (Asia/Taipei)",
+      "last_updated": 1798772194406,
+      "last_updated_str": "2027-01-01 10:56:34 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -25082,13 +25087,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000005",
-        "completion": "0.0000001"
+        "prompt": "0.00000004",
+        "completion": "0.00000005",
+        "input_cache_read": "0.00000002"
       },
       "canonical_slug": "google/gemma-3-4b-it",
       "top_provider": {
         "context_length": 131072,
-        "max_completion_tokens": 16384,
+        "max_completion_tokens": 117964,
         "is_moderated": false
       },
       "tags": [],
@@ -26556,13 +26562,13 @@
       "id": "meta-llama/llama-3.1-8b-instruct",
       "name": "Meta: Llama 3.1 8B Instruct",
       "created": 1721692800,
-      "prompt_price": 2e-8,
-      "completion_price": 4e-8,
+      "prompt_price": 5e-8,
+      "completion_price": 8e-8,
       "context_length": 131072,
       "modalities": "text->text",
       "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to...",
-      "last_updated": 1798104821840,
-      "last_updated_str": "2026-12-24 17:33:41 (Asia/Taipei)",
+      "last_updated": 1798772194406,
+      "last_updated_str": "2027-01-01 10:56:34 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -26593,13 +26599,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000002",
-        "completion": "0.00000004"
+        "prompt": "0.00000005",
+        "completion": "0.00000008",
+        "input_cache_read": "0.000000025"
       },
       "canonical_slug": "meta-llama/llama-3.1-8b-instruct",
       "top_provider": {
         "context_length": 131072,
-        "max_completion_tokens": 16384,
+        "max_completion_tokens": 117964,
         "is_moderated": false
       },
       "tags": [],

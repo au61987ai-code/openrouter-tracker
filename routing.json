@@ -1,27 +1,8 @@
 {
-  "generated_at": "2026-12-23T17:39:06.492Z",
+  "generated_at": "2027-01-01T02:56:34.406Z",
   "tasks": {
     "classification_summary": {
       "free": [
-        {
-          "model_id": "langchain/raven-1:free",
-          "name": "LangChain: raven-1 (free)",
-          "prompt_per_m": 0,
-          "completion_per_m": 0,
-          "context_length": 5000000,
-          "tools": false,
-          "price_state": "unknown",
-          "median_14d_prompt_per_m": null,
-          "quality_score": null,
-          "quality_note": "未評測",
-          "tags": [
-            "decision",
-            "limited-free",
-            "watchlist",
-            "beta"
-          ],
-          "expiration_date": "2027-01-01T00:00:00Z"
-        },
         {
           "model_id": "prime-intellect/intellect-4:free",
           "name": "Prime Intellect: INTELLECT-4 (free)",
@@ -43,6 +24,22 @@
         {
           "model_id": "particle-ai/particle-1:free",
           "name": "Particle AI: Particle-1 (free)",
+          "prompt_per_m": 0,
+          "completion_per_m": 0,
+          "context_length": 1048576,
+          "tools": true,
+          "price_state": "unknown",
+          "median_14d_prompt_per_m": null,
+          "quality_score": null,
+          "quality_note": "未評測",
+          "tags": [
+            "regular-free"
+          ],
+          "expiration_date": null
+        },
+        {
+          "model_id": "z-ai/glm-5.3:free",
+          "name": "Z.ai: GLM 5.3 (free)",
           "prompt_per_m": 0,
           "completion_per_m": 0,
           "context_length": 1048576,
@@ -413,11 +410,12 @@
       "schedule_advice": "長程 Agent 任務優先排台灣夜間批次啟動，避開高價時段；啟動前確認工具支援與上下文足夠，並設成本上限。"
     },
     "decision_scoring": {
-      "free": [
+      "free": [],
+      "paid": [
         {
-          "model_id": "langchain/raven-1:free",
-          "name": "LangChain: raven-1 (free)",
-          "prompt_per_m": 0,
+          "model_id": "langchain/raven-1",
+          "name": "LangChain: raven-1",
+          "prompt_per_m": 0.001875,
           "completion_per_m": 0,
           "context_length": 5000000,
           "tools": false,
@@ -426,15 +424,10 @@
           "quality_score": null,
           "quality_note": "未評測",
           "tags": [
-            "decision",
-            "limited-free",
-            "watchlist",
-            "beta"
+            "decision"
           ],
-          "expiration_date": "2027-01-01T00:00:00Z"
-        }
-      ],
-      "paid": [
+          "expiration_date": null
+        },
         {
           "model_id": "openai/gpt-6-luna",
           "name": "OpenAI: GPT-6 Luna",
@@ -456,20 +449,6 @@
           "completion_per_m": 0.36,
           "context_length": 131072,
           "tools": true,
-          "price_state": "unknown",
-          "median_14d_prompt_per_m": null,
-          "quality_score": null,
-          "quality_note": "未評測",
-          "tags": [],
-          "expiration_date": null
-        },
-        {
-          "model_id": "meta-llama/llama-guard-4-12b",
-          "name": "Meta: Llama Guard 4 12B",
-          "prompt_per_m": 0.18,
-          "completion_per_m": 0.18,
-          "context_length": 163840,
-          "tools": false,
           "price_state": "unknown",
           "median_14d_prompt_per_m": null,
           "quality_score": null,
