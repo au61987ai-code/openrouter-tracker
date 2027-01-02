@@ -1,6 +1,6 @@
 {
-  "savedAt": "2027-01-02T03:49:55.430Z",
-  "timestamp": 1798861795430,
+  "savedAt": "2027-01-02T10:56:08.719Z",
+  "timestamp": 1798887368719,
   "models": {
     "river/river-1-base": {
       "id": "river/river-1-base",
@@ -7960,6 +7960,54 @@
       "is_free": false,
       "provider": "aion-labs"
     },
+    "upstage/solar-mini4": {
+      "id": "upstage/solar-mini4",
+      "name": "Upstage: Solar Mini 4",
+      "created": 1790160358,
+      "prompt_price": 5e-8,
+      "completion_price": 2e-7,
+      "context_length": 524288,
+      "modalities": "text->text",
+      "description": "Solar Mini 4 is Upstage's compact, cost-efficient language model, a 35B-parameter mixture-of-experts with 3B active parameters and a 524K context window. It is built for agentic use cases where response...",
+      "last_updated": 1798887368719,
+      "last_updated_str": "2027-01-02 18:56:08 (Asia/Taipei)",
+      "last_change_reason": "new_model",
+      "first_seen": 1798887368719,
+      "expiration_date": null,
+      "description_hash": "34ba2d47443bf6c5b046ed6c23588f9e9d41662213a7d2c312448b7262925fbf",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "top_p"
+      ],
+      "pricing": {
+        "prompt": "0.00000005",
+        "completion": "0.0000002",
+        "input_cache_read": "0.000000005"
+      },
+      "canonical_slug": "upstage/solar-mini4-20260922",
+      "top_provider": {
+        "context_length": 524288,
+        "max_completion_tokens": 131072,
+        "is_moderated": false
+      },
+      "tags": [],
+      "is_free": false,
+      "provider": "upstage"
+    },
     "cohere/command-a-plus": {
       "id": "cohere/command-a-plus",
       "name": "Cohere: Command A+",
@@ -9829,13 +9877,13 @@
       "id": "deepseek/deepseek-v4.1-flash",
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "created": 1789021285,
-      "prompt_price": 5e-8,
-      "completion_price": 2.4e-7,
+      "prompt_price": 1.3e-7,
+      "completion_price": 5.9e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
-      "last_updated": 1798861795430,
-      "last_updated_str": "2027-01-02 11:49:55 (Asia/Taipei)",
+      "last_updated": 1798887368719,
+      "last_updated_str": "2027-01-02 18:56:08 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -9872,9 +9920,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000005",
-        "completion": "0.00000024",
-        "input_cache_read": "0.000000024"
+        "prompt": "0.00000013",
+        "completion": "0.00000059",
+        "input_cache_read": "0.000000002"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20260910",
       "top_provider": {
@@ -17251,6 +17299,7 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
+        "logprobs",
         "max_completion_tokens",
         "max_tokens",
         "min_p",
@@ -17267,6 +17316,7 @@
         "tool_choice",
         "tools",
         "top_k",
+        "top_logprobs",
         "top_p"
       ],
       "pricing": {
@@ -17909,13 +17959,13 @@
       "id": "google/gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
       "created": 1775148486,
-      "prompt_price": 5.9e-8,
-      "completion_price": 9.8e-8,
+      "prompt_price": 8.3e-8,
+      "completion_price": 1.4e-7,
       "context_length": 262144,
       "modalities": "text+image+video->text",
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
-      "last_updated": 1798847678063,
-      "last_updated_str": "2027-01-02 07:54:38 (Asia/Taipei)",
+      "last_updated": 1798887368719,
+      "last_updated_str": "2027-01-02 18:56:08 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17952,9 +18002,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000059",
-        "completion": "0.000000098",
-        "input_cache_read": "0.000000029"
+        "prompt": "0.000000083",
+        "completion": "0.00000014",
+        "input_cache_read": "0.000000042"
       },
       "canonical_slug": "google/gemma-4-31b-it-20260402",
       "top_provider": {
