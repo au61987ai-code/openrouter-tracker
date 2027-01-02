@@ -1,6 +1,6 @@
 {
-  "savedAt": "2027-01-01T23:54:38.063Z",
-  "timestamp": 1798847678063,
+  "savedAt": "2027-01-02T03:49:55.430Z",
+  "timestamp": 1798861795430,
   "models": {
     "river/river-1-base": {
       "id": "river/river-1-base",
@@ -1830,8 +1830,8 @@
       "canonical_slug": "meta/muse-ember-1.1-20261208",
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
-        "is_moderated": true
+        "max_completion_tokens": 524288,
+        "is_moderated": false
       },
       "tags": [],
       "is_free": false,
@@ -5988,13 +5988,13 @@
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "created": 1792379569,
-      "prompt_price": 7.5e-8,
-      "completion_price": 3e-7,
+      "prompt_price": 1.5e-7,
+      "completion_price": 6e-7,
       "context_length": 1048576,
       "modalities": "text+image+video->text",
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
-      "last_updated": 1798827827462,
-      "last_updated_str": "2027-01-02 02:23:47 (Asia/Taipei)",
+      "last_updated": 1798861795430,
+      "last_updated_str": "2027-01-02 11:49:55 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1792689747898,
       "expiration_date": null,
@@ -6031,9 +6031,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000075",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015",
         "overrides": [
           {
             "utc_start": 1500,
@@ -9829,13 +9829,13 @@
       "id": "deepseek/deepseek-v4.1-flash",
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "created": 1789021285,
-      "prompt_price": 1.3e-7,
-      "completion_price": 5.9e-7,
+      "prompt_price": 5e-8,
+      "completion_price": 2.4e-7,
       "context_length": 1048576,
       "modalities": "text+image->text",
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
-      "last_updated": 1798799338055,
-      "last_updated_str": "2027-01-01 18:28:58 (Asia/Taipei)",
+      "last_updated": 1798861795430,
+      "last_updated_str": "2027-01-02 11:49:55 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -9872,9 +9872,9 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000013",
-        "completion": "0.00000059",
-        "input_cache_read": "0.000000002"
+        "prompt": "0.00000005",
+        "completion": "0.00000024",
+        "input_cache_read": "0.000000024"
       },
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20260910",
       "top_provider": {
@@ -17628,13 +17628,13 @@
       "id": "z-ai/glm-5.1",
       "name": "Z.ai: GLM 5.1",
       "created": 1775578025,
-      "prompt_price": 0.00000195,
-      "completion_price": 0.0000062,
+      "prompt_price": 0.00000119,
+      "completion_price": 0.00000374,
       "context_length": 204800,
       "modalities": "text->text",
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
-      "last_updated": 1798358035986,
-      "last_updated_str": "2026-12-27 15:53:55 (Asia/Taipei)",
+      "last_updated": 1798861795430,
+      "last_updated_str": "2027-01-02 11:49:55 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -17666,14 +17666,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000195",
-        "completion": "0.0000062",
-        "input_cache_read": "0.000000312"
+        "prompt": "0.00000119",
+        "completion": "0.00000374",
+        "input_cache_read": "0.0000006"
       },
       "canonical_slug": "z-ai/glm-5.1-20260406",
       "top_provider": {
-        "context_length": 202752,
-        "max_completion_tokens": 65535,
+        "context_length": 204800,
+        "max_completion_tokens": 131072,
         "is_moderated": false
       },
       "tags": [],
@@ -21645,13 +21645,14 @@
       ],
       "pricing": {
         "prompt": "0.0000005",
-        "completion": "0.0000015"
+        "completion": "0.0000015",
+        "input_cache_read": "0.00000005"
       },
       "canonical_slug": "mistralai/mistral-large-2512",
       "top_provider": {
         "context_length": 262144,
         "max_completion_tokens": 209715,
-        "is_moderated": true
+        "is_moderated": false
       },
       "tags": [],
       "is_free": false,
@@ -23648,13 +23649,13 @@
       "id": "qwen/qwen3-coder-30b-a3b-instruct",
       "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
       "created": 1753972379,
-      "prompt_price": 7e-8,
-      "completion_price": 2.8e-7,
+      "prompt_price": 1.5e-7,
+      "completion_price": 6e-7,
       "context_length": 262144,
       "modalities": "text->text",
       "description": "Qwen3-Coder-30B-A3B-Instruct is a 30.5B parameter Mixture-of-Experts (MoE) model with 128 experts (8 active per forward pass), designed for advanced code generation, repository-scale understanding, and agentic tool use. Built on the...",
-      "last_updated": 1798492456421,
-      "last_updated_str": "2026-12-29 05:14:16 (Asia/Taipei)",
+      "last_updated": 1798861795430,
+      "last_updated_str": "2027-01-02 11:49:55 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -23678,14 +23679,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000007",
-        "completion": "0.00000028"
+        "prompt": "0.00000015",
+        "completion": "0.0000006"
       },
       "canonical_slug": "qwen/qwen3-coder-30b-a3b-instruct",
       "top_provider": {
         "context_length": 262144,
         "max_completion_tokens": 235929,
-        "is_moderated": false
+        "is_moderated": true
       },
       "tags": [],
       "is_free": false,
@@ -26607,13 +26608,13 @@
       "id": "meta-llama/llama-3.1-8b-instruct",
       "name": "Meta: Llama 3.1 8B Instruct",
       "created": 1721692800,
-      "prompt_price": 2e-8,
-      "completion_price": 4e-8,
+      "prompt_price": 5e-8,
+      "completion_price": 8e-8,
       "context_length": 131072,
       "modalities": "text->text",
       "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to...",
-      "last_updated": 1798799338055,
-      "last_updated_str": "2027-01-01 18:28:58 (Asia/Taipei)",
+      "last_updated": 1798861795430,
+      "last_updated_str": "2027-01-02 11:49:55 (Asia/Taipei)",
       "last_change_reason": "price_change",
       "first_seen": 1790165464834,
       "expiration_date": null,
@@ -26644,13 +26645,14 @@
         "top_p"
       ],
       "pricing": {
-        "prompt": "0.00000002",
-        "completion": "0.00000004"
+        "prompt": "0.00000005",
+        "completion": "0.00000008",
+        "input_cache_read": "0.000000025"
       },
       "canonical_slug": "meta-llama/llama-3.1-8b-instruct",
       "top_provider": {
         "context_length": 131072,
-        "max_completion_tokens": 16384,
+        "max_completion_tokens": 117964,
         "is_moderated": false
       },
       "tags": [],
